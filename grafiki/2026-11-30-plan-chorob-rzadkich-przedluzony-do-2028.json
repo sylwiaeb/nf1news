@@ -1,0 +1,11 @@
+{
+  "uklad": "liczby",
+  "motyw": "ciemny",
+  "etykieta": "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028",
+  "liczby": [
+    {"liczba": "0", "opis": "==ośrodków eksperckich ze statusem w zakresie NF==", "kolor": "czerwony"},
+    {"liczba": "26 miesięcy", "opis": "od końca opieki koordynowanej w NF (30.04.2026) do nowego terminu Planu", "kolor": "pomaranczowy"}
+  ],
+  "pytanie": "Powód według MZ: ustawa o ośrodkach i rejestr wciąż w pracach.",
+  "alt": "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028. 0 ośrodków eksperckich ze statusem w zakresie NF. 26 miesięcy od końca opieki koordynowanej w NF (30.04.2026) do nowego terminu Planu. Powód według MZ: ustawa o ośrodkach i rejestr wciąż w pracach."
+}
