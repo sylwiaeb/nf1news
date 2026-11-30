@@ -3,9 +3,17 @@
   "motyw": "ciemny",
   "etykieta": "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028",
   "liczby": [
-    {"liczba": "0", "opis": "==ośrodków eksperckich ze statusem w zakresie NF==", "kolor": "czerwony"},
-    {"liczba": "26 miesięcy", "opis": "od końca opieki koordynowanej w NF (30.04.2026) do nowego terminu Planu", "kolor": "pomaranczowy"}
+    {
+      "liczba": "0",
+      "opis": "==ośrodków eksperckich ze statusem w zakresie NF==",
+      "kolor": "czerwony"
+    },
+    {
+      "liczba": "213 dni",
+      "opis": "od końca pilotażu opieki koordynowanej w NF (30.04.2026)",
+      "kolor": "pomaranczowy"
+    }
   ],
-  "pytanie": "Powód według MZ: ustawa o ośrodkach i rejestr wciąż w pracach.",
-  "alt": "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028. 0 ośrodków eksperckich ze statusem w zakresie NF. 26 miesięcy od końca opieki koordynowanej w NF (30.04.2026) do nowego terminu Planu. Powód według MZ: ustawa o ośrodkach i rejestr wciąż w pracach."
+  "pytanie": "MZ o pacjentach z NF: „nic się nie zmieniło”.",
+  "alt": "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028. 0 ośrodków eksperckich ze statusem w zakresie NF. 213 dni od końca pilotażu opieki koordynowanej w NF (30.04.2026). MZ o pacjentach z NF: „nic się nie zmieniło”."
 }

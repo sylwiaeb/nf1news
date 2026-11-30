@@ -3,9 +3,9 @@ date: 2026-11-30 12:00:00 +0100
 title: "Plan dla Chorób Rzadkich na 2026 r. ma trwać do połowy 2028 r. Ministerstwo podaje powód: ustawa o ośrodkach eksperckich i rejestr nie są gotowe"
 description: "Ministerstwo Zdrowia chce przedłużyć Plan dla Chorób Rzadkich na 2026 r. o 18 miesięcy, do 30 czerwca 2028 r. W uzasadnieniu pisze, że ustawa o ośrodkach eksperckich i System dla Chorób Rzadkich nie są gotowe. Zestawiamy zapowiedzi na 2026 r. z tym, co się stało, i sprawdzamy, co to oznacza dla pacjentów z neurofibromatozami."
 image: /assets/grafiki/2026-11-30-plan-chorob-rzadkich-przedluzony-do-2028.png
-grafika_alt: "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028. 0 ośrodków eksperckich ze statusem w zakresie NF. 26 miesięcy od końca opieki koordynowanej w NF (30.04.2026) do nowego terminu Planu. Powód według MZ: ustawa o ośrodkach i rejestr wciąż w pracach."
+grafika_alt: "Plan dla Chorób Rzadkich przedłużony do 30 czerwca 2028. 0 ośrodków eksperckich ze statusem w zakresie NF. 213 dni od końca pilotażu opieki koordynowanej w NF (30.04.2026). MZ o pacjentach z NF: „nic się nie zmieniło”."
 tweet: false
-tweet_pozniej: "Ośrodków eksperckich dla NF nie ma. Dzieci z NF od 213 dni są bez opieki koordynowanej. A MZ przedłuża Plan dla Chorób Rzadkich do 30.06.2028, bo, jak samo pisze, ustawa o ośrodkach i rejestr nie są gotowe. @MZ_GOV_PL @PremierRP #NF1 #ChorobyRzadkie"
+tweet_pozniej: "Od końca pilotażu dla pacjentów z NF minęło 213 dni. Ośrodków eksperckich dla NF nie ma. MZ twierdzi, że „nic się nie zmieniło”, a Plan dla Chorób Rzadkich przedłuża do 30.06.2028, bo ustawa o ośrodkach i rejestr nie są gotowe. @MZ_GOV_PL @PremierRP #NF1 #ChorobyRzadkie"
 fb: "Ministerstwo Zdrowia chce przedłużyć Plan dla Chorób Rzadkich na 2026 r. do 30 czerwca 2028 r. W uzasadnieniu pisze, że ustawa o ośrodkach eksperckich wciąż jest w toku, a System dla Chorób Rzadkich z rejestrem i Kartą Pacjenta wymaga „dalszych prac legislacyjnych oraz organizacyjnych”. Do ośrodków eksperckich ministerstwo odesłało pacjentów z neurofibromatozami po zakończeniu pilotażu opieki koordynowanej 30 kwietnia. Żaden ośrodek ekspercki w Polsce nie ma statusu w zakresie neurofibromatoz. Projekt nie wymienia NF i nie przewiduje rozwiązań na czas przejściowy. Za projekt odpowiada wiceminister zdrowia Tomasz Maciejewski. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
@@ -63,14 +63,18 @@ Nowy wieloletni Plan ma dopiero zostać opracowany.
 
 **Ustawa o OECR nie przewiduje koordynacji opieki ani osobnego finansowania.** Wśród zadań ośrodka (art. 47q) nie ma koordynatora ani indywidualnego planu leczenia. Pilotaż dla pacjentów z NF je miał.
 
+**Ministerstwo twierdzi, że dla pacjentów z NF nic się nie zmieniło.** Na początku listopada resort napisał na Facebooku: „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło. Nadal mają oni możliwość leczenia w ramach tych samych ośrodków, które funkcjonowały w pilotażu – na podstawie kontraktów z NFZ i bez limitu”. Ministerstwo nie wycofało się z tych słów. W projekcie z 27 listopada to samo ministerstwo pisze, że ustawa o ośrodkach eksperckich i System dla Chorób Rzadkich nie są gotowe. [Więcej o tej wypowiedzi]({% post_url 2026-11-03-porady-to-nie-opieka-odpowiedz-mz %}).
+
 **Projekt przedłużenia nie wymienia neurofibromatoz** ani nie przewiduje rozwiązań na okres przejściowy. Plan na 2026 r. również ich nie wymieniał.
 
 | Data | Co |
 | --- | --- |
 | 30 kwietnia 2026 r. | Koniec pilotażu opieki koordynowanej. Skorzystało z niego 2 830 dzieci i młodych dorosłych do 30. roku życia. |
 | 23 października 2026 r. | MZ: „zakończono dalsze prace”, pacjenci mają szukać opieki w OECR. |
+| początek listopada 2026 r. | MZ na Facebooku: „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło”. |
 | 27 listopada 2026 r. | MZ: przedłużenie Planu, by rozwijać sieć OECR i budować „skoordynowaną opiekę”. |
-| 30 czerwca 2028 r. | Nowy termin Planu. **26 miesięcy po końcu pilotażu.** |
+| 30 listopada 2026 r. | **213 dni** od końca pilotażu. Żaden ośrodek ekspercki w Polsce nie ma statusu w zakresie NF. |
+| 30 czerwca 2028 r. | Nowy termin Planu, w którym ministerstwo chce rozwijać sieć OECR. |
 
 **<mark>Ministerstwo przedłuża Plan, by budować skoordynowaną opiekę dla chorób rzadkich. Skoordynowaną opiekę dla pacjentów z NF, działającą od 2020 r., zakończyło 30 kwietnia.</mark>**
 
