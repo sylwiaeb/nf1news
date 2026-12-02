@@ -43,11 +43,10 @@ Każdy podpis się liczy, nie tylko pacjentów i rodzin. Wyślij link bliskim, z
 
 ## 4. Wyślij wnioski o informację publiczną
 
-Każdy wniosek to pismo, na które urząd musi odpowiedzieć na piśmie, zwykle w ciągu 14 dni. Im więcej osób zapyta o to samo, tym trudniej udawać, że pytania nie ma. Na stronie [Do pobrania]({{ '/do-pobrania/' | relative_url }}) są trzy gotowe wnioski:
+Każdy wniosek to pismo, na które urząd musi odpowiedzieć na piśmie, zwykle w ciągu 14 dni. Im więcej osób zapyta o to samo, tym trudniej udawać, że pytania nie ma. Na stronie [Do pobrania]({{ '/do-pobrania/' | relative_url }}) są gotowe wnioski:
 
-- do **NFZ**: o dane z pilotażu i raport z jego ewaluacji,
-- do **Ministerstwa Zdrowia**: o uzasadnienie decyzji o zakończeniu prac,
-- do **Ministerstwa Zdrowia**: gdzie ma się zgłosić pacjent po pilotażu.
+- do **Ministerstwa Zdrowia**: o decyzję z 20 października 2026 r. i opiekę nad pacjentami po 30 kwietnia 2026 r.,
+- do **NFZ**: o finansowanie koordynacji opieki i zakończenie pilotażu.
 
 Wystarczy skopiować treść i wysłać e-mailem. Podpis ani imię i nazwisko nie są wymagane, wystarczy adres do odpowiedzi. Adresy NFZ i Ministerstwa są przy wnioskach.
 

@@ -13,12 +13,8 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 **Na tej stronie**
 
 1. [Gotowe wnioski](#gotowe-wnioski)
-   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) (nowy, grudzień 2026)
-   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) (nowy, grudzień 2026)
-   - [do NFZ: dane z pilotażu](#wniosek-nfz)
-   - [do Ministerstwa Zdrowia: uzasadnienie decyzji](#wniosek-mz-decyzja)
-   - [do Ministerstwa Zdrowia: gdzie ma się zgłosić pacjent po pilotażu](#wniosek-mz-pacjent)
-   - [do Ministerstwa Zdrowia: które ośrodki przyjmują pacjentów z NF](#wniosek-mz-osrodki)
+   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10)
+   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja)
 2. [Kontakty](#kontakty): Ministerstwo Zdrowia, NFZ, Rzecznik Praw Pacjenta
 3. [Anonimowo czy z podpisem?](#anonimowo-czy-z-podpisem)
 
@@ -26,7 +22,7 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 
 ## Gotowe wnioski
 
-Wszystkie to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
+Oba to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
 
 <section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
 
@@ -53,62 +49,6 @@ Pyta, czy po 30 kwietnia 2026 r. NFZ finansuje jakiekolwiek świadczenie obejmuj
 <p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
 
 {% include mail.html id="w-nfz2" body="wnioski/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt" to="KancelariaElektroniczna@nfz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – finansowanie opieki i zakończenie pilotażu NF" rows=6 %}
-
-</section>
-
-<section class="card" id="wniosek-nfz" markdown="1">
-
-### Dane z pilotażu opieki koordynowanej
-
-<p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
-
-Prosi o liczbę pacjentów w poszczególnych ośrodkach koordynujących (CKOM), w podziale na województwa i grupy wieku, o koszty programu w każdym ośrodku i o raporty z ewaluacji pilotażu.
-
-<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-dane-pilotaz-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-dane-pilotaz-NF.txt' | relative_url }}">tekst (.txt)</a></p>
-
-{% include mail.html id="w-nfz" body="wnioski/wniosek-NFZ-dane-pilotaz-NF.txt" to="KancelariaElektroniczna@nfz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – pilotaż opieki koordynowanej NF" rows=6 %}
-
-</section>
-
-<section class="card" id="wniosek-mz-decyzja" markdown="1">
-
-### Uzasadnienie decyzji o zakończeniu prac
-
-<p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
-
-Prosi o dokument z decyzją o zakończeniu prac nad świadczeniem opieki koordynowanej dla pacjentów z NF i analizy, na których się opierała, o los karty świadczenia dla dorosłych, o raport NFZ z ewaluacji pilotażu oraz o podstawę skierowania pacjentów do OECR.
-
-<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-MZ-uzasadnienie-decyzji.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-uzasadnienie-decyzji.txt' | relative_url }}">tekst (.txt)</a></p>
-
-{% include mail.html id="w-mz1" body="wnioski/wniosek-MZ-uzasadnienie-decyzji.txt" to="kancelaria@mz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – decyzja w sprawie opieki koordynowanej NF" rows=6 %}
-
-</section>
-
-<section class="card" id="wniosek-mz-pacjent" markdown="1">
-
-### Gdzie ma się zgłosić pacjent po pilotażu
-
-<p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
-
-Dotyczy dalszej opieki nad pacjentami, którzy do 30 kwietnia 2026 r. byli w pilotażu. Prosi o listę OECR dla dzieci i dla dorosłych, zasady skierowania, wskazanie, kto koordynuje opiekę, oraz o wytyczne dla ośrodków.
-
-<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-MZ-gdzie-pacjent-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-gdzie-pacjent-po-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
-
-{% include mail.html id="w-mz2" body="wnioski/wniosek-MZ-gdzie-pacjent-po-pilotazu.txt" to="kancelaria@mz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – opieka nad pacjentami z NF po pilotażu" rows=6 %}
-
-</section>
-
-<section class="card" id="wniosek-mz-osrodki" markdown="1">
-
-### Które ośrodki przyjmują pacjentów z NF i kto koordynuje opiekę
-
-<p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
-
-Dotyczy opieki nad pacjentami po zakończeniu pilotażu. Pyta, które OECR przyjmują pacjentów z NF (dzieci i dorosłych), czy któryś z nich należy do europejskiej sieci ERN GENTURIS w zakresie NF, który przepis wskazuje, kto koordynuje opiekę, czy jest świadczenie za koordynację, oraz o dokumenty i wytyczne. Na każde pytanie trzeba odpowiedzieć „tak” (z dokumentem lub przepisem) albo „nie”.
-
-<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-MZ-osrodki-i-koordynacja-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-osrodki-i-koordynacja-NF.txt' | relative_url }}">tekst (.txt)</a></p>
-
-{% include mail.html id="w-mz3" body="wnioski/wniosek-MZ-osrodki-i-koordynacja-NF.txt" to="kancelaria@mz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – OECR i koordynacja opieki nad pacjentami z NF" rows=6 %}
 
 </section>
 
