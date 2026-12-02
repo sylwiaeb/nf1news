@@ -1,5 +1,5 @@
 ---
-date: 2026-12-02 08:00:00 +0100
+date: 2026-12-02 07:15:00 +0100
 title: "NF ponad podziałami. Siedem interpelacji i zapytanie posła w sprawie opieki nad pacjentami z NF"
 description: "Od 18 do 30 listopada 2026 r. posłowie złożyli siedem interpelacji i jedno zapytanie do Ministra Zdrowia w sprawie opieki nad pacjentami z neurofibromatozami po zakończeniu pilotażu. Podpisało je 23 posłów z czterech klubów. Ministerstwo Zdrowia napisało wcześniej, że dla tych pacjentów „nic się nie zmieniło”."
 image: /assets/grafiki/2026-12-02-nf-ponad-podzialami-interpelacje.png
