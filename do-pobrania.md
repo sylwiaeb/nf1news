@@ -13,8 +13,8 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 **Na tej stronie**
 
 1. [Gotowe wnioski](#gotowe-wnioski)
-   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) (nowy, grudzień 2026)
-   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) (nowy, grudzień 2026)
+   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) <span class="nowy">nowy</span>
+   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) <span class="nowy">nowy</span>
    - [do NFZ: dane z pilotażu](#wniosek-nfz)
    - [do Ministerstwa Zdrowia: uzasadnienie decyzji](#wniosek-mz-decyzja)
    - [do Ministerstwa Zdrowia: gdzie ma się zgłosić pacjent po pilotażu](#wniosek-mz-pacjent)
@@ -30,7 +30,7 @@ Wszystkie to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podp
 
 <section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
 
-### Decyzja z 20 października 2026 r. i opieka po 30 kwietnia 2026 r.
+### Decyzja z 20 października 2026 r. i opieka po 30 kwietnia 2026 r. <span class="nowy">nowy</span>
 
 <p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
 
@@ -44,7 +44,7 @@ Nawiązuje do odpowiedzi Ministerstwa z 18 i 30 listopada oraz 1 grudnia 2026 r.
 
 <section class="card" id="wniosek-nfz-koordynacja" markdown="1">
 
-### Finansowanie koordynacji i zakończenie pilotażu
+### Finansowanie koordynacji i zakończenie pilotażu <span class="nowy">nowy</span>
 
 <p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
 
