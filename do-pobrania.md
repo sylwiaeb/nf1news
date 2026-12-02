@@ -13,9 +13,12 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 **Na tej stronie**
 
 1. [Gotowe wnioski](#gotowe-wnioski)
+   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) (nowy, grudzień 2026)
+   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) (nowy, grudzień 2026)
    - [do NFZ: dane z pilotażu](#wniosek-nfz)
    - [do Ministerstwa Zdrowia: uzasadnienie decyzji](#wniosek-mz-decyzja)
    - [do Ministerstwa Zdrowia: gdzie ma się zgłosić pacjent po pilotażu](#wniosek-mz-pacjent)
+   - [do Ministerstwa Zdrowia: które ośrodki przyjmują pacjentów z NF](#wniosek-mz-osrodki)
 2. [Kontakty](#kontakty): Ministerstwo Zdrowia, NFZ, Rzecznik Praw Pacjenta
 3. [Anonimowo czy z podpisem?](#anonimowo-czy-z-podpisem)
 
@@ -23,7 +26,35 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 
 ## Gotowe wnioski
 
-Wszystkie trzy to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
+Wszystkie to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
+
+<section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
+
+### Decyzja z 20 października 2026 r. i opieka po 30 kwietnia 2026 r.
+
+<p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
+
+Nawiązuje do odpowiedzi Ministerstwa z 18 i 30 listopada oraz 1 grudnia 2026 r. i pyta o to, czego te odpowiedzi nie obejmują. Część A dotyczy rozstrzygnięcia z 20 października 2026 r. o odstąpieniu od prac nad opieką koordynowaną: pełnego wpisu w EZD, dokumentów o przedłużeniu pilotażu lub rozwiązaniu przejściowym, zlecenia dla AOTMiT, karty świadczenia dla dorosłych i pism od realizatorów programu. Część B dotyczy opieki po 30 kwietnia 2026 r.: które komórki szpitali mają status OECR i czy to te same, które realizowały pilotaż, jakie produkty rozliczeniowe Ministerstwo znało przy decyzji i czy jest harmonogram opieki nad pacjentami z NF w OECR.
+
+<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-MZ-decyzja-20-10-i-opieka-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-decyzja-20-10-i-opieka-po-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
+
+{% include mail.html id="w-mz4" body="wnioski/wniosek-MZ-decyzja-20-10-i-opieka-po-pilotazu.txt" to="kancelaria@mz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – decyzja z 20.10.2026 i opieka nad pacjentami z NF po 30.04.2026" rows=6 %}
+
+</section>
+
+<section class="card" id="wniosek-nfz-koordynacja" markdown="1">
+
+### Finansowanie koordynacji i zakończenie pilotażu
+
+<p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
+
+Pyta, czy po 30 kwietnia 2026 r. NFZ finansuje jakiekolwiek świadczenie obejmujące koordynację opieki nad pacjentem z NF, i prosi o wykaz obszarów eksperckich poradni OECR, według którego NFZ rozlicza świadczenia dla pacjentów z chorobami rzadkimi. Prosi też o liczbę pacjentów w programie na dzień jego zakończenia (według ośrodków i województw), korespondencję NFZ z ośrodkami i z Ministerstwem Zdrowia o zakończeniu pilotażu oraz opinię Prezesa NFZ z 18 września 2026 r. przekazaną AOTMiT.
+
+<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
+
+{% include mail.html id="w-nfz2" body="wnioski/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt" to="KancelariaElektroniczna@nfz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – finansowanie opieki i zakończenie pilotażu NF" rows=6 %}
+
+</section>
 
 <section class="card" id="wniosek-nfz" markdown="1">
 
