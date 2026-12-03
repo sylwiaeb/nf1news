@@ -1,0 +1,10 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {"etykieta": "Notatka departamentu MZ · 16.10.2026", "tekst": "Opieka w OECR „wymagałaby ustanowienia odpowiednich podstaw prawnych, organizacyjnych i finansowych”", "podpis": "", "kolor": "niebieski"},
+    {"etykieta": "Wiceminister zdrowia · decyzja 20.10.2026", "tekst": "„Tym powinny się zajmować ośrodki OECR”", "podpis": "", "kolor": "pomaranczowy"},
+    {"etykieta": "Ministerstwo Zdrowia · 1.12.2026", "tekst": "==„Nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”==", "podpis": "216 dni bez opieki koordynowanej dla pacjentów z NF", "kolor": "czerwony"}
+  ],
+  "alt": "Trzy cytaty z dokumentów Ministerstwa Zdrowia. Notatka departamentu, 16 października 2026: opieka w ośrodkach eksperckich „wymagałaby ustanowienia odpowiednich podstaw prawnych, organizacyjnych i finansowych”. Wiceminister zdrowia, 20 października 2026: „Tym powinny się zajmować ośrodki OECR”. Pismo Ministerstwa Zdrowia, 1 grudnia 2026: „Nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. 216 dni bez opieki koordynowanej."
+}
