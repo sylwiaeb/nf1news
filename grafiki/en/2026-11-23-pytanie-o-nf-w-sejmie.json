@@ -1,0 +1,19 @@
+{
+  "uklad": "liczby",
+  "motyw": "ciemny",
+  "etykieta": "Polish Sejm, 17 November 2026 · Ministry of Health's answer",
+  "liczby": [
+    {
+      "liczba": "16 min",
+      "opis": "deputy minister's answer to MPs' questions",
+      "kolor": "niebieski"
+    },
+    {
+      "liczba": "0 words",
+      "opis": "about neurofibromatosis",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "MP Józefa Szczurek-Żelazko asked ==where patients with NF should now be treated.==",
+  "alt": "Polish Sejm, 17 November 2026, Ministry of Health's answer: 16 minutes of the deputy minister's answer to MPs' questions. 0 words about neurofibromatosis. MP Józefa Szczurek-Żelazko asked where patients with NF should now be treated."
+}

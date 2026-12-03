@@ -1,0 +1,24 @@
+{
+  "uklad": "liczby",
+  "motyw": "ciemny",
+  "etykieta": "Expert centres for rare diseases in Poland and neurofibromatoses",
+  "liczby": [
+    {
+      "liczba": "5 of 7",
+      "opis": "NF pilot hospitals have expert-centre status",
+      "kolor": "niebieski"
+    },
+    {
+      "liczba": "0",
+      "opis": "==of these statuses concern neurofibromatoses==",
+      "kolor": "czerwony"
+    },
+    {
+      "liczba": "2,830",
+      "opis": "patients were in the pilot",
+      "kolor": "pomaranczowy"
+    }
+  ],
+  "pytanie": "Patients with NF have had no coordinated care since 30 April.",
+  "alt": "Expert centres for rare diseases in Poland and neurofibromatoses. 5 of 7 NF pilot hospitals have expert-centre status. 0 of these statuses concern neurofibromatoses. 2,830 patients were in the pilot. Patients with NF have had no coordinated care since 30 April."
+}

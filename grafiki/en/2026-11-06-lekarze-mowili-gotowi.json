@@ -1,0 +1,19 @@
+{
+  "uklad": "zestawienie",
+  "elementy": [
+    {
+      "etykieta": "2 October 2026",
+      "tekst": "“The Ministry strongly supports the idea”",
+      "podpis": "doctor leading the NF1 coordinated care pilot",
+      "kolor": "zielony"
+    },
+    {
+      "etykieta": "23 October 2026",
+      "tekst": "==“Further work has been discontinued”==",
+      "podpis": "letter from Poland's Ministry of Health",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "What happened in three weeks?",
+  "alt": "Two quotes. 2 October 2026, doctor leading the pilot: “The Ministry strongly supports the idea”. 23 October 2026, letter from Poland's Ministry of Health: “Further work has been discontinued”. What happened in three weeks?"
+}

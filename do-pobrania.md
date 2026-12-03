@@ -1,4 +1,5 @@
 ---
+ref: downloads
 layout: default
 title: Do pobrania
 permalink: /do-pobrania/

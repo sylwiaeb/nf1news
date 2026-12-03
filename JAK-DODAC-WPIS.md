@@ -149,3 +149,32 @@ lead: "Jedno-dwa zdania o czym jest artykuł."
 - `tematy` tworzą przyciski filtrowania. Używaj tych samych słów co w innych artykułach (np. „dorośli”, a nie „dorosły”), żeby nie mnożyć przycisków.
 - Treść pod nagłówkiem rozwija się po kliknięciu „Najważniejsze informacje”.
 - Dodanie artykułu do Wiedzy nie wysyła niczego na X.
+
+## Wersja angielska (/en/)
+
+Strona ma wersję angielską pod adresem `nf1news.pl/en/`. Przełącznik **EN / PL** jest w menu, a w stopce link „English version”. Przełącznik prowadzi do angielskiej wersji tej samej strony albo wpisu, a jeśli jej nie ma, do angielskiej strony głównej.
+
+**Każdy nowy wpis dostaje wersję angielską.** Claude przygotowuje ją razem z polską:
+
+1. Plik w folderze `_posts_en/` o **tej samej nazwie** co polski wpis, np. `_posts_en/2026-12-05-tytul.md`. Po nazwie strona łączy obie wersje (przełącznik, odnośnik do polskiego oryginału).
+2. Nagłówek jak w polskim wpisie, po angielsku: `title`, `description`, `fb` (hashtagi `#NF1 #neurofibromatosis #RareDiseases`), `date` (ta sama), opcjonalnie `wazne`/`short` (ramka „Start here”).
+3. **Nie wpisuj `tweet:`.** Pliki w `_posts_en/` nie są wysyłane automatycznie na X ani do polskiego RSS (angielski RSS: `/en/feed.xml`). Post po angielsku na X idzie ręcznie (workflow `x-reczny.yml`), po akceptacji Sylwii.
+4. Linki do innych wpisów i stron prowadzą do wersji angielskich, np. `{{ '/en/2026/11/25/osrodki-eksperckie-a-neurofibromatozy/' | relative_url }}`, `/en/downloads/`, `/en/knowledge/`, `/en/about/`, `/en/counter/`. Nie używaj `{% post_url %}` (wskazuje polskie wpisy).
+5. Grafika po angielsku: `grafiki/en/NAZWA-WPISU.json` i `node narzedzia/grafika.mjs grafiki/en/NAZWA-WPISU.json assets/grafiki/en`. W nagłówku: `image: /assets/grafiki/en/NAZWA-WPISU.png` i `grafika_alt:` po angielsku. Kwadratowa wersja (`-kwadrat.png`) do posta na X.
+
+**Zasady tłumaczenia:**
+
+- Ten sam ton co po polsku: bezosobowo, neutralnie, tylko fakty. „Pacjenci czekają” → „patients are waiting”, nigdy „we are waiting”.
+- Polskie instytucje: przy pierwszym użyciu nazwa angielska i polska, np. „Polish Ministry of Health (Ministerstwo Zdrowia)”, „National Health Fund (Narodowy Fundusz Zdrowia, NFZ)”, „Expert Centres for Rare Diseases (Ośrodki Eksperckie Chorób Rzadkich, OECR)”, „AOTMiT (the Agency for Health Technology Assessment and Tariff System)”, „the Sejm (the lower house of the Polish parliament)”, „interpellation (formal written question from an MP)”. Stałe skróty zostają polskie: MZ, NFZ, AOTMiT, OECR, AOS.
+- Zwroty grzecznościowe: „Pani Minister” → „Madam Minister”, „Panie Ministrze” (wiceminister) → „Mr Deputy Minister”.
+- Cytaty z polskich dokumentów tłumacz wiernie, w cudzysłowie. Pod tytułem każdego angielskiego wpisu strona sama dodaje notkę, że to tłumaczenie, a oryginalne brzmienie cytatów jest w wersji polskiej.
+- Liczby i daty po angielsku: `2,830`, `PLN 1.9 million`, `30 April 2026`. Przy źródłach po polsku dopisz „(in Polish)”.
+- Pisownia brytyjska (programme, paediatric, haematology), jak w dokumentach UE.
+
+**Strony angielskie** są w folderze `en/` (`index.html`, `posts.html`, `downloads.md`, `knowledge.md`, `about.md`, `privacy.md`, `counter.html`, `feed.xml`). Polska strona i jej angielski odpowiednik mają w nagłówku to samo pole `ref:` (np. `ref: downloads`), po którym działa przełącznik. Gdy zmieniasz polską stronę, popraw też angielską.
+
+**Licznik czekamy.nf1news.pl** (osobne repozytorium `czekamy`) ma wersję polską (`index.html`) i angielską (`en/index.html`, adres czekamy.nf1news.pl/en/), a ramka do osadzenia także `en/ramka.html`. Obie strony to kopie `licznik.html` i `en/counter.html` z tego serwisu z linkami zamienionymi na pełne adresy https://nf1news.pl/…, a adresy strony, udostępnień i przełącznika języka na czekamy.nf1news.pl. Gdy zmieniasz licznik tutaj, zaktualizuj obie kopie. Pasek licznika na stronach angielskich prowadzi do czekamy.nf1news.pl/en/.
+
+**Wnioski z „Do pobrania”** zostają po polsku (idą do polskich urzędów). Na `/en/downloads/` każdy wniosek jest tylko opisany po angielsku, z linkiem do polskich plików. Nowy wniosek: dodaj kartę także tam.
+
+**Artykuł w Wiedzy:** w nagłówku pliku w `_wiedza/` dopisz pola `title_en`, `lead_en`, `tematy_en` (te same słowa co w innych artykułach, np. `adults`, `MEK inhibitors`) i `tresc_en: |` z „Key points” po angielsku. Bez nich na `/en/knowledge/` pojawi się tekst polski.

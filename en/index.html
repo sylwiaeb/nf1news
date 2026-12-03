@@ -1,0 +1,28 @@
+---
+ref: home
+layout: default
+title: "NF1 News – news on NF1 care in Poland"
+description: "Independent news service on neurofibromatosis type 1 (NF1) in Poland: coordinated care for patients with NF, decisions of the Polish Ministry of Health, documents and sources."
+---
+<section class="start">
+  <h2>Start here</h2>
+  <p>NF1 News reports on coordinated care for patients with neurofibromatoses (NF) in Poland. A pilot programme of coordinated care for 2,830 patients ended on 30 April 2026. On 20 October 2026 the Polish Ministry of Health (Ministerstwo Zdrowia) decided not to continue work on a permanent coordinated-care benefit. Every post links to its sources, mostly Polish public documents.</p>
+  {% assign wazne = site.posts_en | where_exp: "p", "p.wazne" | sort: "wazne" %}
+  {% if wazne.size > 0 %}<p>If you are new here, these posts explain the case best:</p>
+  <ul>
+  {% for post in wazne %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.short | default: post.title }}</a></li>
+  {% endfor %}
+  </ul>{% endif %}
+</section>
+<h2 class="feed-head">Latest posts</h2>
+{% assign wpisy = site.posts_en | sort: "date" | reverse %}
+{% for post in wpisy limit: 10 %}
+<article class="teaser">
+  <p class="date">{{ post.date | date: "%d.%m.%Y" }}</p>
+  <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+  <p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncatewords: 40, "…" }}</p>
+  <p class="more"><a href="{{ post.url | relative_url }}">Read more →</a></p>
+</article>
+{% endfor %}
+<p><a href="{{ '/en/posts/' | relative_url }}">All posts →</a></p>

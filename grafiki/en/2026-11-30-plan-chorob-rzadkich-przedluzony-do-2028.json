@@ -1,0 +1,19 @@
+{
+  "uklad": "liczby",
+  "motyw": "ciemny",
+  "etykieta": "Poland's Plan for Rare Diseases extended to 30 June 2028",
+  "liczby": [
+    {
+      "liczba": "0",
+      "opis": "==expert centres with NF status==",
+      "kolor": "czerwony"
+    },
+    {
+      "liczba": "“Nothing has changed”",
+      "opis": "Ministry of Health on patients with NF",
+      "kolor": "pomaranczowy"
+    }
+  ],
+  "pytanie": "213 days since the end of the NF coordinated care pilot.",
+  "alt": "Poland's Plan for Rare Diseases extended to 30 June 2028. 0 expert centres with status for NF. “Nothing has changed”: Ministry of Health on patients with NF. 213 days since the end of the NF coordinated care pilot."
+}

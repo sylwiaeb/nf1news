@@ -1,4 +1,5 @@
 ---
+ref: privacy
 layout: default
 title: Prywatność
 permalink: /prywatnosc/

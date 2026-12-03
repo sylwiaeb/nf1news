@@ -10,6 +10,11 @@ permalink: /:year/:month/:day/:title/
 collections:
   wiedza:
     output: false
+  # Angielskie wersje wpisów (/en/…). Osobna kolekcja, więc nie trafiają do polskiego RSS,
+  # listy wpisów ani do automatycznych postów na X (te biorą tylko pliki z _posts/).
+  posts_en:
+    output: true
+    permalink: /en/:year/:month/:day/:title/
 plugins:
   - jekyll-feed
   - jekyll-sitemap
@@ -25,6 +30,20 @@ exclude:
 defaults:
   - scope:
       path: ""
+    values:
+      lang: pl
+  - scope:
+      path: ""
       type: posts
     values:
       layout: post
+  - scope:
+      path: "en"
+    values:
+      lang: en
+  - scope:
+      path: ""
+      type: posts_en
+    values:
+      layout: post
+      lang: en

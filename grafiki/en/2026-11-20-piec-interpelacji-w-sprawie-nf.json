@@ -1,0 +1,24 @@
+{
+  "uklad": "liczby",
+  "motyw": "ciemny",
+  "etykieta": "Polish Sejm, 18–24 November 2026 · care for patients with NF",
+  "liczby": [
+    {
+      "liczba": "5",
+      "opis": "interpellations to the Minister of Health",
+      "kolor": "niebieski"
+    },
+    {
+      "liczba": "15",
+      "opis": "MPs from 3 parliamentary groups",
+      "kolor": "zielony"
+    },
+    {
+      "liczba": "21 days",
+      "opis": "for the Ministry to reply",
+      "kolor": "pomaranczowy"
+    }
+  ],
+  "pytanie": "==The voice of patients with NF has reached the Sejm.==",
+  "alt": "Polish Sejm, 18–24 November 2026: 5 interpellations on the care of patients with NF. 15 MPs from 3 parliamentary groups. 21 days for the Ministry of Health to reply. The voice of patients with NF has reached the Sejm."
+}

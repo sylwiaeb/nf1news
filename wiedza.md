@@ -1,4 +1,5 @@
 ---
+ref: knowledge
 layout: default
 title: Wiedza
 permalink: /wiedza/

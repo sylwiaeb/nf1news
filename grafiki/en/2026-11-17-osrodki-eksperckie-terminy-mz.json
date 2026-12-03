@@ -1,0 +1,26 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "Ministry of Health, 26 March 2026",
+      "tekst": "“In mid-April”",
+      "podpis": "bill to the Council of Ministers · reached the Sejm on 23 September",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Ministry of Health, 26 March 2026",
+      "tekst": "“Q3 2026”",
+      "podpis": "regulation on expert centres · not issued",
+      "kolor": "pomaranczowy"
+    },
+    {
+      "etykieta": "Ministry of Health, 15 April 2026",
+      "tekst": "==“Second half of 2026”==",
+      "podpis": "entry into force · bill still in parliament",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "Patients with NF in Poland have had no coordinated care since 30 April.",
+  "alt": "Three announcements by Poland's Ministry of Health on expert centres. 26 March 2026: bill to the Council of Ministers “in mid-April”, it reached the Sejm on 23 September. 26 March 2026: regulation “Q3 2026”, not issued. 15 April 2026: entry into force in the “second half of 2026”, the bill is still in parliament. Patients with NF have had no coordinated care since 30 April."
+}

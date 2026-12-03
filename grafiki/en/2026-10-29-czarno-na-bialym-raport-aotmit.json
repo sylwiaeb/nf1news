@@ -1,0 +1,25 @@
+{
+  "uklad": "liczby",
+  "etykieta": "AOTMiT report on the pilot of coordinated care for NF in Poland",
+  "kolor": "niebieski",
+  "tekst": "Coordinated care works. ==Poland's Ministry of Health is ending it.==",
+  "liczby": [
+    {
+      "liczba": "2,830",
+      "opis": "patients in the pilot",
+      "kolor": "niebieski"
+    },
+    {
+      "liczba": "−37%",
+      "opis": "fewer specialist visits",
+      "kolor": "zielony"
+    },
+    {
+      "liczba": "100%",
+      "opis": "of clinicians in favour of including the care in the benefits package",
+      "kolor": "pomaranczowy"
+    }
+  ],
+  "pytanie": "Why were patients left without a coordinator?",
+  "alt": "AOTMiT report on the pilot of coordinated care for NF in Poland: 2,830 patients in the pilot, 37% fewer specialist visits, 100% of clinicians in favour of including the care in the guaranteed benefits package. Coordinated care works. Poland's Ministry of Health is ending it."
+}

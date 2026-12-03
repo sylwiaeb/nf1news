@@ -1,0 +1,20 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "May 2025, government work programme",
+      "tekst": "“Q3 2025”",
+      "podpis": "planned adoption of the bill by the government",
+      "kolor": "zielony"
+    },
+    {
+      "etykieta": "November 2026",
+      "tekst": "==Bill still in a Council of Ministers committee==",
+      "podpis": "has not reached the Sejm",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "Poland's rare disease registry and Rare Disease Patient Card were to launch in 2026.",
+  "alt": "May 2025, government work programme: government adoption of the bill planned for “Q3 2025”. November 2026: the bill is still in a Council of Ministers committee and has not reached the Sejm. Poland's rare disease registry and Rare Disease Patient Card were to launch in 2026."
+}
