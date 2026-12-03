@@ -6,7 +6,7 @@ layout: default
   <p class="date">{{ page.date | date: "%d.%m.%Y" }}</p>
   {% include share.html post=page %}
   {% if page.lang == 'en' %}{% assign oryginal = site.posts | where: "slug", page.slug | first %}
-  <p class="tlumaczenie">English translation of a post published in Polish{% if oryginal %} (<a href="{{ oryginal.url | relative_url }}" hreflang="pl" lang="pl">original in Polish</a>){% endif %}. Quotations from Polish documents are translated; the original wording is in the Polish version. Polish institution names are given in Polish with an English explanation.</p>
+  <p class="tlumaczenie">English translation of a post published in Polish{% if oryginal %} (<a href="{{ oryginal.url | relative_url }}" hreflang="pl" lang="pl">original in Polish</a>){% endif %}. Quotations from Polish documents are translated; the original wording is in the Polish version. Polish institutions are named in English, with the Polish name in brackets on first mention.</p>
   {% endif %}
   {{ content }}
 </article>
