@@ -173,6 +173,8 @@ Strona ma wersję angielską pod adresem `nf1news.pl/en/`. Przełącznik **EN / 
 
 **Strony angielskie** są w folderze `en/` (`index.html`, `posts.html`, `downloads.md`, `knowledge.md`, `about.md`, `privacy.md`, `counter.html`, `feed.xml`). Polska strona i jej angielski odpowiednik mają w nagłówku to samo pole `ref:` (np. `ref: downloads`), po którym działa przełącznik. Gdy zmieniasz polską stronę, popraw też angielską.
 
+**Licznik czekamy.nf1news.pl** (osobne repozytorium `czekamy`) ma wersję polską (`index.html`) i angielską (`en/index.html`, adres czekamy.nf1news.pl/en/), a ramka do osadzenia także `en/ramka.html`. Obie strony to kopie `licznik.html` i `en/counter.html` z tego serwisu z linkami zamienionymi na pełne adresy https://nf1news.pl/…, a adresy strony, udostępnień i przełącznika języka na czekamy.nf1news.pl. Gdy zmieniasz licznik tutaj, zaktualizuj obie kopie. Pasek licznika na stronach angielskich prowadzi do czekamy.nf1news.pl/en/.
+
 **Wnioski z „Do pobrania”** zostają po polsku (idą do polskich urzędów). Na `/en/downloads/` każdy wniosek jest tylko opisany po angielsku, z linkiem do polskich plików. Nowy wniosek: dodaj kartę także tam.
 
 **Artykuł w Wiedzy:** w nagłówku pliku w `_wiedza/` dopisz pola `title_en`, `lead_en`, `tematy_en` (te same słowa co w innych artykułach, np. `adults`, `MEK inhibitors`) i `tresc_en: |` z „Key points” po angielsku. Bez nich na `/en/knowledge/` pojawi się tekst polski.
