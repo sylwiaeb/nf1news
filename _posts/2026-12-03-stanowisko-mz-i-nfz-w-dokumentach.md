@@ -47,7 +47,7 @@ W trzech pismach z 30 listopada i 1 grudnia ministerstwo powtarza, że pięć z 
 | Pisma Ministerstwa Zdrowia, 30.11 i 1.12.2026 | Raport AOTMiT, s. 73 |
 | --- | --- |
 | pięć z siedmiu ośrodków ma status OECR, „co stanowi potwierdzenie zasadności zapewnienia opieki pacjentom z neurofibromatozami i pokrewnymi im rasopatiami przez OECR” | wynik „sugeruje zasadność uwzględnienia roli OECR w dalszych analizach” |
-| **?** <br>Pisma MZ nie odnoszą się do tego zastrzeżenia, także w odpowiedzi z 30 listopada na pytanie właśnie o nie | „status OECR nie stanowi samodzielnej przesłanki do realizacji świadczeń przeznaczonych dla pacjentów z NF/RAS, ponieważ nie potwierdza ani doświadczenia ośrodka w zakresie opieki nad tą grupą chorych, ani jego zdolności organizacyjnej do objęcia opieką całej populacji docelowej” |
+| <strong style="font-size:2.2em;line-height:1">?</strong><br>Pisma MZ nie odnoszą się do tego zastrzeżenia, także w odpowiedzi z 30 listopada na pytanie właśnie o nie | „status OECR nie stanowi samodzielnej przesłanki do realizacji świadczeń przeznaczonych dla pacjentów z NF/RAS, ponieważ nie potwierdza ani doświadczenia ośrodka w zakresie opieki nad tą grupą chorych, ani jego zdolności organizacyjnej do objęcia opieką całej populacji docelowej” |
 
 Żaden z tych pięciu szpitali nie ma statusu OECR w europejskiej sieci ERN GENTURIS, do której należą neurofibromatozy. Dwa ośrodki pilotażu, w Bydgoszczy i w Łodzi, nie mają statusu OECR w żadnej sieci. [Szczegóły opisaliśmy we wpisie z 25 listopada]({% post_url 2026-11-25-osrodki-eksperckie-a-neurofibromatozy %}).
 
