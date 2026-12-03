@@ -19,7 +19,7 @@ tresc_en: |
   - According to Dr Schulte, less pain and a better quality of life say more about the effectiveness of treatment than tumour size alone. Pain may lessen after a few weeks, while the tumour usually shrinks only after about 8 months. Partial shrinkage of the tumour is already a success.
   - An example from the forum: a 44-year-old patient with an inoperable facial tumour that had been growing for more than 20 years. After a year of treatment with a MEK inhibitor the tumour shrank by 24% and the patient's quality of life improved.
 
-  **Barriers to treatment.** Most doctors at the forum admitted that they refer patients with NF1 "case by case", without a permanent, multidisciplinary care pathway. 66% named lack of knowledge about which patient to qualify for treatment as the main barrier. This barrier ranked ahead of access to the drug and insurance issues. Many doctors had treated patients with NF1 for years without recognising a plexiform neurofibroma as a separate, treatable condition.
+  **Barriers to accessing treatment.** Most doctors at the forum admitted that they refer patients with NF1 "case by case", without a permanent, multidisciplinary care pathway. 66% named uncertainty about which patients are eligible for treatment as the main barrier. This barrier ranked ahead of access to the drug and insurance issues. Many doctors had treated patients with NF1 for years without recognising a plexiform neurofibroma as a separate, treatable condition.
 ---
 
 **Najważniejsze informacje:**

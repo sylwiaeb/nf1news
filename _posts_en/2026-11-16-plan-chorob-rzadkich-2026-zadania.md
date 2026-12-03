@@ -1,17 +1,17 @@
 ---
 image: /assets/grafiki/en/2026-11-16-plan-chorob-rzadkich-2026-zadania.png
-grafika_alt: "Poland's Plan for Rare Diseases for 2026, status on 15 November: 6 tasks due in 2026. 2 deadlines passed on 30 June with no trace of completion. PLN 6 million for a campaign of which no trace was found. Six weeks to the end of the year."
+grafika_alt: "Poland's Plan for Rare Diseases for 2026, status on 15 November: 6 tasks due in 2026. 2 deadlines passed on 30 June with no trace of completion. PLN 6 million for a campaign of which no trace was found. Six weeks to the end of the year. What about the Plan?"
 date: 2026-11-16 08:00:00 +0100
 title: "Poland's Plan for Rare Diseases for 2026: six tasks, six weeks to the end of the year. What has been done?"
 description: "The Polish government set six tasks with a 2026 deadline and PLN 6.35 million in its Plan for Rare Diseases for 2026. Each was checked against public documents. Two deadlines passed in June with no public trace of completion, the reimbursement amendment is three months late, and no trace was found of a PLN 6 million campaign."
-fb: "The Polish government adopted the Plan for Rare Diseases for 2026 on 23 December 2025. It set six tasks with a deadline this year and PLN 6.35 million. With six weeks left in the year, each task was checked. Recommendations for expert centres and a review of diagnostic equipment were due by 30 June: they could not be found. The amendment to the Reimbursement Act was due by 31 July and reached the Sejm on 30 October. PLN 6 million, almost the entire budget of the Plan, was planned for a public campaign, and no trace of it could be found. #RareDiseases #NF1 #neurofibromatosis"
+fb: "The Polish government adopted the Plan for Rare Diseases for 2026 on 23 December 2025. It set six tasks with a deadline this year and PLN 6.35 million. With six weeks left in the year, each task was checked. Recommendations for expert centres and a review of diagnostic equipment were due by 30 June: they could not be found. The amendment to the Reimbursement Act was due by 31 July and reached the Sejm on 30 October. PLN 6 million, almost the entire budget of the Plan, was planned for a public campaign, and no trace of it could be found. The Ministry of Health is headed by Minister Jolanta Sobierańska-Grenda. Coming next: expert centres, and the registry and Patient Card. #RareDiseases #NF1 #neurofibromatosis"
 ---
 
 On 23 December 2025 the Polish Council of Ministers adopted the [Plan for Rare Diseases for 2026 (Plan dla Chorób Rzadkich, in Polish)](https://chorobyrzadkie.gov.pl/pl/choroby-rzadkie/plan-dla-chorob-rzadkich). It is the third such plan, after the plans for 2021–2023 and 2024–2025. It set six tasks with a deadline this year and PLN 6.35 million. **<mark>Six weeks remain until the end of the year. One task has been completed, one is late, and four have left no public trace.</mark>**
 
-*Update 19 November 2026: the Sejm passed the amendment to the Reimbursement Act (print 3281) and accepted the Senate's amendments to the law on expert centres. The changes have been incorporated in the text.*
+*Update 19 November 2026: the Sejm passed the amendment to the Reimbursement Act (Sejm paper No. 3281) and accepted the Senate's amendments to the bill on expert centres. The changes have been incorporated in the text.*
 
-This is the first of three posts on the Plan. Tomorrow: expert centres, to which the Polish Ministry of Health referred patients with neurofibromatoses. On Thursday: the rare disease registry and the Patient Card.
+This is the first of three posts on the Plan. Tomorrow: expert centres, to which the Polish Ministry of Health directed patients with neurofibromatoses. On Thursday: the rare disease registry and the Patient Card.
 
 Each task was checked against documents of the Sejm, the Senate and the Government Legislation Centre (RCL), and against replies from the Ministry of Health. "Not found" means no information in public sources. If the Ministry has it, NF1 News will gladly publish it.
 
@@ -30,7 +30,7 @@ Each task was checked against documents of the Sejm, the Senate and the Governme
 
 By 30 June the Council for Rare Diseases (Rada do spraw Chorób Rzadkich) was to draw up recommendations for assessing hospitals that want to become an Expert Centre for Rare Diseases. The Plan allocated PLN 100,000 for this.
 
-These recommendations could not be found on the Plan's website, in the news section of the chorobyrzadkie.gov.pl platform or in the Ministry's replies. In its reply to a parliamentary interpellation of 26 March, the Ministry does not mention them.
+These recommendations could not be found on the Plan's website, in the news section of the chorobyrzadkie.gov.pl platform or in the Ministry's replies. In its reply of 26 March to a parliamentary interpellation, the Ministry does not mention them.
 
 **<mark>Whether new centres are created outside the European Reference Networks depends on these recommendations. The deadline passed four and a half months ago.</mark>**
 
@@ -42,15 +42,15 @@ Separately, the Ministry announced the expansion of genetic testing in specialis
 
 ## Reimbursement and targeted import: deadline 31 July
 
-The Plan announced, by 31 July, an amendment to the Reimbursement Act allowing the Minister to fund the treatment of patients who bring in medicines from abroad through targeted import.
+The Plan called for an amendment to the Reimbursement Act by 31 July, allowing the Minister to fund the treatment of patients who bring in medicines from abroad through targeted import.
 
-The government sent the bill to the Sejm on 30 October (print 3281). The Health Committee held the first reading on 5 November. On 19 November the Sejm passed the amendment: 417 MPs in favour, nobody against, 17 abstentions. The law now goes to the Senate. Among other things, the bill introduces multi-criteria decision analysis (MCDA) for medicines in rare diseases and electronic targeted-import applications via the Internet Patient Account (IKP). Most provisions are to enter into force on 1 January 2027.
+The government sent the bill to the Sejm on 30 October (Sejm paper No. 3281). The Health Committee held the first reading on 5 November. On 19 November the Sejm passed the amendment: 417 MPs in favour, nobody against, 17 abstentions. The bill now goes to the Senate. Among other things, the bill introduces multi-criteria decision analysis (MCDA) for medicines in rare diseases and electronic targeted-import applications via the Internet Patient Account (IKP). Most provisions are to enter into force on 1 January 2027.
 
 **<mark>The Sejm passed the amendment more than three and a half months after the deadline in the Plan. Patients will feel the changes in 2027 at the earliest.</mark>**
 
 ## Targeted-import medicines in hospitals: deadline 31 December
 
-By the end of the year the National Health Fund (NFZ) was to introduce separate settlement of medicines that a hospital imports for hospitalised patients through targeted import. This requires an amendment to an order of the President of the NFZ. No such order or draft could be found.
+By the end of the year the National Health Fund (NFZ) was to introduce separate billing for medicines that a hospital imports for inpatients through targeted import. This requires an amendment to an order of the President of the NFZ. No such order or draft could be found.
 
 ## A PLN 6 million public campaign: deadline 31 December
 
@@ -76,5 +76,5 @@ The Plan for 2026 does not say a word about neurofibromatoses. Nor does it menti
 - [Letter of the Ministry of Health to the Commissioner for Human Rights, 15.04.2026](https://bip.brpo.gov.pl/sites/default/files/2026-04/Odpowiedz_MZ_choroby_rzadkie_plan_15_04_2026.pdf)
 - [Ministry of Health reply to interpellation No. 15720, 26.03.2026](https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDSNHNL/i15720-o1.pdf)
 - [Order of the Minister of Health on the Council for Rare Diseases, Official Journal of the Ministry of Health 2026 item 16](https://g.infor.pl/p/_dane/akty_pdf/U04/2026/70/16.pdf)
-- [Sejm: bill amending the Reimbursement Act (print 3281)](https://api.sejm.gov.pl/sejm/term10/processes/3281)
+- [Sejm: bill amending the Reimbursement Act (Sejm paper No. 3281)](https://api.sejm.gov.pl/sejm/term10/processes/3281)
 - [chorobyrzadkie.gov.pl platform: news](https://chorobyrzadkie.gov.pl/pl/aktualnosci)

@@ -9,7 +9,7 @@ permalink: /en/privacy/
 
 **This site does not collect data about visitors.** It uses no cookies, visitor statistics or tracking scripts. Nor does it load fonts, scripts or images from external services.
 
-**Hosting.** Like any server, the hosting provider of this site may record visitors' IP addresses in technical logs, for security and to maintain the service.
+**Hosting.** As on any server, visitors' IP addresses may be recorded in technical logs by the site's hosting provider, for security and to maintain the service.
 
 **Sharing.** The "Share on X" and "on Facebook" links are ordinary links. They do not connect to these services until you click them. After clicking, you go to the X or Facebook website, and from then on their privacy policies apply.
 

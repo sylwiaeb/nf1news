@@ -8,7 +8,7 @@ description: "Template requests for public information to Poland's Ministry of H
 
 # Downloads
 
-Ready-made requests to Polish public offices and the addresses to which they can be sent. The requests are written in Polish, because they are addressed to Polish institutions and must be sent in Polish. Below, each one is described in English. The full Polish text and the e-mail buttons are on the [Polish version of this page]({{ '/do-pobrania/' | relative_url }}).
+Ready-made requests to Polish public offices and the addresses to which they can be sent. Each request can be downloaded as a file or copied and sent by ordinary e-mail. The requests themselves are in Polish, because they are addressed to Polish institutions. Below, each one is described in English. The full Polish text and the e-mail buttons are on the [Polish version of this page]({{ '/do-pobrania/' | relative_url }}).
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
@@ -20,7 +20,7 @@ Ready-made requests to Polish public offices and the addresses to which they can
    - [to the NFZ: data from the pilot](#wniosek-nfz)
    - [to the Ministry of Health: the justification of the decision](#wniosek-mz-decyzja)
    - [to the Ministry of Health: where a patient should go after the pilot](#wniosek-mz-pacjent)
-   - [to the Ministry of Health: which centres admit patients with NF](#wniosek-mz-osrodki)
+   - [to the Ministry of Health: which centres accept patients with NF for care](#wniosek-mz-osrodki)
 2. [Contacts](#contacts): Ministry of Health, National Health Fund, Patient Ombudsman
 3. [Anonymous or signed?](#anonymous-or-signed)
 
@@ -48,7 +48,7 @@ Refers to the Ministry's replies of 18 and 30 November and 1 December 2026 and a
 
 <p class="to">To: National Health Fund headquarters (Centrala NFZ) · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
 
-Asks whether after 30 April 2026 the National Health Fund (NFZ) funds any service that includes coordination of care for a patient with NF, and requests the list of areas of expertise of OECR outpatient clinics according to which the NFZ settles services for patients with rare diseases. It also asks for the number of patients in the programme on the day it ended (by centre and province), the NFZ's correspondence with the centres and with the Ministry of Health about ending the pilot, and the opinion of the President of the NFZ of 18 September 2026 sent to AOTMiT.
+Asks whether after 30 April 2026 the National Health Fund (NFZ) funds any service that includes coordination of care for a patient with NF, and requests the list of areas of expertise of OECR outpatient clinics according to which the NFZ pays providers for services for patients with rare diseases. It also asks for the number of patients in the programme on the day it ended (by centre and province), the NFZ's correspondence with the centres and with the Ministry of Health about ending the pilot, and the opinion of the President of the NFZ of 18 September 2026 sent to AOTMiT.
 
 <p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt' | relative_url }}">text (.txt)</a></p>
 
@@ -72,7 +72,7 @@ Asks for the number of patients at each coordinating centre (CKOM), broken down 
 
 <p class="to">To: Ministry of Health · <code>kancelaria@mz.gov.pl</code></p>
 
-Asks for the document containing the decision to end work on a coordinated care benefit for patients with NF and the analyses it was based on, for what happened to the benefit specification for adults, for the NFZ report evaluating the pilot, and for the basis on which patients were referred to OECR.
+Asks for the document containing the decision to end work on a coordinated care benefit for patients with NF and the analyses it was based on, for information on what happened to the benefit specification for adults, for the NFZ report evaluating the pilot, and for the basis on which patients were referred to OECR.
 
 <p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-MZ-uzasadnienie-decyzji.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-uzasadnienie-decyzji.txt' | relative_url }}">text (.txt)</a></p>
 
@@ -96,7 +96,7 @@ Concerns continued care for patients who were in the pilot until 30 April 2026. 
 
 <p class="to">To: Ministry of Health · <code>kancelaria@mz.gov.pl</code></p>
 
-Concerns care for patients after the pilot ended. Asks which OECR admit patients with NF (children and adults), whether any of them belongs to the European Reference Network ERN GENTURIS for NF, which provision states who coordinates care, whether there is a benefit for coordination, and asks for documents and guidelines. Each question must be answered "yes" (with a document or provision) or "no".
+Concerns care for patients after the pilot ended. Asks which OECR accept patients with NF for care (children and adults), whether any of them belongs to the European Reference Network ERN GENTURIS for NF, which provision states who coordinates care, whether there is a benefit for coordination, and asks for documents and guidelines. Each question must be answered "yes" (with a document or provision) or "no".
 
 <p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-MZ-osrodki-i-koordynacja-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-osrodki-i-koordynacja-NF.txt' | relative_url }}">text (.txt)</a></p>
 
@@ -114,7 +114,7 @@ Concerns care for patients after the pilot ended. Asks which OECR admit patients
 <dt>post</dt><dd>Ministerstwo Zdrowia, ul. Miodowa 15, 00-952 Warszawa, Poland</dd>
 </dl>
 
-A letter to a specific person, e.g. the Minister of Health, should be sent to the registry office (kancelaria) address, with the person's name and position in the e-mail subject and at the start of the letter. The registry office will forward it.
+A letter to a specific person, e.g. the Minister of Health, should be sent to the correspondence office (kancelaria) address, with the person's name and position in the e-mail subject and at the start of the letter. The correspondence office will forward it.
 
 An ordinary e-mail is enough for a request for public information. Letters to which you want a binding reply (e.g. an application or a complaint with your name) must, according to the Ministry, be sent via e-Doręczenia (the Polish electronic registered delivery service) or by post. Since 1 January 2026, letters from private individuals sent via ePUAP may be considered ineffectively delivered.
 
@@ -150,3 +150,4 @@ Describe your case and ask the Ombudsman to also look into the situation of the 
 
 - **A request for public information** (all the requests on this page) can be sent anonymously. A reply address is enough, e.g. an e-mail address without a name. Exception: if the office refuses and issues a decision, appealing against it to a court requires giving your details.
 - **An ordinary application or complaint** (e.g. asking the Ministry of Health to restore the pilot, or a complaint to the Patient Ombudsman) must include a name and address. An anonymous letter is left without consideration.
+- **An e-mail to senators or MPs** can be sent without a signature, but a signed one is taken more seriously.

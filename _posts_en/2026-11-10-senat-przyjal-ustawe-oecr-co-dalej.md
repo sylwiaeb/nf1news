@@ -2,19 +2,19 @@
 image: /assets/grafiki/en/2026-11-10-senat-przyjal-ustawe-oecr-co-dalej.png
 grafika_alt: "Polish Senate, 6 November, law on expert centres: 96 senators in favour, none against. 0 coordinators for patients with NF in the law. Now a decision by the Ministry of Health is needed."
 date: 2026-11-10 12:30:00 +0100
-title: "The Senate unanimously backs the law on expert centres. There is no coordinator for patients with NF in it. What changed in a week"
-description: "On 6 November the Polish Senate passed the law on Expert Centres for Rare Diseases by 96 votes, with amendments. Coordination of care, a coordinator and separate funding are still missing from the law. The Sejm can now only accept or reject the Senate's amendments. What changed, and what did not."
-fb: "On 6 November the Polish Senate unanimously, by 96 votes, passed the law on Expert Centres for Rare Diseases, to which the Ministry of Health referred patients with neurofibromatoses after the pilot ended. The law still contains no coordination of care, no coordinator, no treatment plan and no separate funding. The Sejm can now only accept or reject the Senate's amendments, so coordination will not appear in this law. The pilot ended more than six months ago. Restoring it until the expert centres actually work requires no change in the law. #NF1 #neurofibromatosis #RareDiseases"
+title: "The Senate unanimously backs the bill on expert centres. There is no coordinator for patients with NF in it. What changed in a week"
+description: "On 6 November the Polish Senate passed the bill on Expert Centres for Rare Diseases by 96 votes, with amendments. Coordination of care, a coordinator and separate funding are still missing from the law. The Sejm can now only accept or reject the Senate's amendments. What changed, and what did not."
+fb: "On 6 November the Polish Senate unanimously, by 96 votes, passed the bill on Expert Centres for Rare Diseases, to which the Ministry of Health directed patients with neurofibromatoses after the pilot ended. The law still contains no coordination of care, no coordinator, no treatment plan and no separate funding. The Sejm can now only accept or reject the Senate's amendments, so coordination will not appear in this law. The pilot ended more than six months ago. Patients are waiting for a decision by Minister of Health Jolanta Sobierańska-Grenda: restoring the pilot until the expert centres actually work requires no change in the law. #NF1 #neurofibromatosis #RareDiseases"
 ---
 
-**On 6 November 2026 the Polish Senate passed a law that for the first time writes Expert Centres for Rare Diseases (Ośrodki Eksperckie Chorób Rzadkich, OECR) into statute. 96 senators voted in favour, nobody against. These are the centres to which the Polish Ministry of Health referred patients with neurofibromatoses after the pilot ended. <mark>Coordination of care, a coordinator and separate funding are still missing from the law.</mark>**
+**On 6 November 2026 the Polish Senate passed a bill that for the first time writes Expert Centres for Rare Diseases (Ośrodki Eksperckie Chorób Rzadkich, OECR) into statute. 96 senators voted in favour, nobody against. These are the centres to which the Polish Ministry of Health directed patients with neurofibromatoses after the pilot ended. <mark>Coordination of care, a coordinator and separate funding are still missing from the law.</mark>**
 
 On 3 November the Polish Neurofibromatosis Association (Stowarzyszenie Neurofibromatozy Polska) published on its blog [a summary of what had happened since the end of the pilot (in Polish)](https://blog.neurofibromatozy.pl/pilotaz-nf-sie-skonczyl-co-wydarzylo-sie-od-tego-czasu-i-co-mozna-zrobic-przed-glosowaniem-w-senacie/). Below is what has changed since then.
 
 ## The week in brief
 
-- **3 November.** The Senate Health Committee backed the law (Senate print No. 895) with legislative amendments. Coordination of care for patients with NF was not discussed at the committee meeting.
-- **4 November.** In the Senate two senators asked about patients with NF. Senator Krzysztof Bieńkowski asked about a coordinator, a treatment plan, funding and transitional provisions, and Senator Ewa Monika Kaliszuk about treatment after the age of 18. Deputy Minister of Health Tomasz Maciejewski answered that "the law does not regulate any specific rare disease", and about adults: "Today I will not answer 100%". Full record: [Senators asked about patients with NF (transcript)]({{ '/en/2026/11/05/senat-pytania-o-nf-stenogram/' | relative_url }}).
+- **3 November.** The Senate Health Committee backed the law (Senate paper No. 895) with legislative amendments. Coordination of care for patients with NF was not discussed at the committee meeting.
+- **4 November.** In the Senate two senators asked about patients with NF. Senator Krzysztof Bieńkowski asked about a coordinator, a treatment plan, funding and transitional provisions, and Senator Ewa Monika Kaliszuk about treatment after the age of 18. Deputy Minister of Health Tomasz Maciejewski answered that "the law does not regulate any specific rare disease", and about adults: "Today I cannot give a 100% answer". Full record: [Senators asked about patients with NF (transcript)]({{ '/en/2026/11/05/senat-pytania-o-nf-stenogram/' | relative_url }}).
 - **6 November.** The Senate passed the law with amendments: 96 in favour, 0 against, 0 abstentions. According to Rynek Zdrowia, these were legislative, clarifying amendments. The Senate's resolution went to the Sejm (the lower house) as print No. 3338.
 - **By 10 November** no new position of the Ministry of Health on patients with NF could be found.
 
@@ -30,7 +30,7 @@ On 3 November the Polish Neurofibromatosis Association (Stowarzyszenie Neurofibr
 - **The law contains no separate funding for the centres.** OECR status gives no money for coordination.
 - **There are no transitional provisions for pilot patients.** The deputy minister did not answer the senator's question on this.
 - **There is no answer for adults.** The pilot covered patients up to the age of 30, and some of its centres are children's hospitals.
-- **The pilot has not come back.** Since 30 April 2026 **<mark>2,830 pilot patients have had no guaranteed coordinated care</mark>**.
+- **The pilot has not come back.** Since 30 April 2026 **<mark>2,830 pilot patients have not been provided with coordinated care</mark>**.
 
 ## What comes next for the law
 

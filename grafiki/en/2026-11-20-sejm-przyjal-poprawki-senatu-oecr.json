@@ -1,7 +1,7 @@
 {
   "uklad": "liczby",
   "motyw": "ciemny",
-  "etykieta": "Polish Sejm, 19 November 2026 · law on expert centres for rare diseases",
+  "etykieta": "Polish Sejm, 19 November 2026 · bill on expert centres for rare diseases",
   "liczby": [
     {
       "liczba": "5 of 5",
@@ -15,10 +15,10 @@
     },
     {
       "liczba": "0",
-      "opis": "==coordinators for patients in the law==",
+      "opis": "==coordinators for patients in the bill==",
       "kolor": "czerwony"
     }
   ],
   "pytanie": "Patients with NF have had no coordinated care since 30 April.",
-  "alt": "Polish Sejm, 19 November 2026, law on expert centres for rare diseases: 5 of 5 Senate amendments accepted. 21 days for the President to decide. 0 coordinators for patients in the law. Patients with NF have had no coordinated care since 30 April."
+  "alt": "Polish Sejm, 19 November 2026, bill on expert centres for rare diseases: 5 of 5 Senate amendments accepted. 21 days for the President to decide. 0 coordinators for patients in the bill. Patients with NF have had no coordinated care since 30 April."
 }

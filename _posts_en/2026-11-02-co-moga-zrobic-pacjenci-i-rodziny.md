@@ -4,14 +4,14 @@ wazne: 3
 short: "What patients in Poland can do: addresses, phone numbers and template letters"
 title: "The pilot has ended, the matter has not. What patients with NF and their families can do now"
 description: "Where to write, whom to call and which requests to send so that the matter of coordinated care for NF does not disappear from the desks of the Polish Ministry of Health, the National Health Fund and members of parliament. Addresses and templates."
-fb: "The Polish Ministry of Health closed the matter of coordinated care for NF. Patients and families do not have to accept that. Where to write, whom to call and which requests to send: addresses of the Patient Ombudsman and the Ministry of Health, and ready-made templates. #NF1 #neurofibromatosis #RareDiseases"
+fb: "The Polish Ministry of Health closed the matter of coordinated care for NF. Patients and families do not have to accept that. Where to write, whom to call and which requests to send: addresses of the Patient Ombudsman and the Ministry of Health, and ready-made templates. Please share it so that it reaches every family affected by NF. #NF1 #neurofibromatosis #RareDiseases"
 ---
 
 <p class="source">This guide is addressed to patients and families in Poland. The template letters and institutions it mentions are Polish.</p>
 
 On 30 April 2026 the pilot of coordinated care for patients with neurofibromatoses and RASopathies ended; 2,830 people used it. On 23 October the Polish Ministry of Health (Ministerstwo Zdrowia, MZ) announced that it had ended work on a permanent benefit and was referring patients to Expert Centres for Rare Diseases (Ośrodki Eksperckie Chorób Rzadkich, OECR). It did so although AOTMiT data show better care and savings for the system.
 
-Public offices easily treat a matter as closed if nobody asks about it. Below are concrete steps that any patient, parent or relative can take. Most take a quarter of an hour or so.
+Public offices easily treat a matter as closed if nobody asks about it. Below are concrete steps that any patient, parent or someone close to the patient can take. Most take a quarter of an hour or so.
 
 ## 1. Write down what is happening to your care
 
@@ -60,7 +60,7 @@ The decision was taken by the Ministry, and the recommendation of the President 
 - e-Doręczenia (Polish electronic registered delivery, for letters to which you want a binding reply): `AE:PL-11185-96749-VHSCS-20`
 - post: Ministerstwo Zdrowia, ul. Miodowa 15, 00-952 Warszawa
 
-In the e-mail subject, write who the letter is for, e.g. "Do Minister Zdrowia Jolanty Sobierańskiej-Grendy" ("To the Minister of Health Jolanta Sobierańska-Grenda"). The registry office will forward it.
+In the e-mail subject, write who the letter is for, e.g. "Do Minister Zdrowia Jolanty Sobierańskiej-Grendy" ("To the Minister of Health Jolanta Sobierańska-Grenda"). The correspondence office will forward it.
 
 Keep it short and factual: who you are, what changed in your care after 30 April and what you are asking for, namely the resumption of work on a coordinated care benefit for children and adults with NF.
 
@@ -68,7 +68,7 @@ Keep it short and factual: who you are, what changed in your care after 30 April
 
 In November 2026 patients with NF and their families sent a request for help to all members of the Sejm (the lower house of the Polish parliament). More: [Patients with NF wrote to members of parliament (in Polish)]({{ '/napisz-do-posla/' | relative_url }}).
 
-Members of parliament can address interpellations and questions to the Ministry of Health. The Ministry must answer them, and the answers are published on the Sejm website.
+Members of parliament can address interpellations and written questions to the Ministry of Health. The Ministry must answer them, and the answers are published on the Sejm website.
 
 ## 7. Tell your story to the media
 
@@ -76,7 +76,7 @@ Journalists need a specific person and a specific situation. If you want to talk
 
 ## 8. Share
 
-Every share of a post on Facebook or X means a few more people learn that the pilot has ended and patients have been left without coordination. Under every post there are share buttons. The site's account on X is [@nf1news](https://x.com/nf1news).
+Every share of a post on Facebook or X means a few more people learn that the pilot has ended and patients have been left without anyone coordinating their care. Under every post there are share buttons. The site's account on X is [@nf1news](https://x.com/nf1news).
 
 ## How to write so that a letter works
 

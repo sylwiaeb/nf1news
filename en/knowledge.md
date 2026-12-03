@@ -8,9 +8,9 @@ description: What is new in NF1 treatment. Selected articles about NF1, with a l
 
 # Knowledge
 
-What is new in NF1 treatment around the world. This page brings together interesting articles about NF1, with key points. The full text is always at the source, under the link.
+What is new in NF1 treatment around the world. This page brings together interesting articles about NF1, The link always leads to the full article at the source.
 
-<p class="source">This is not medical advice. Treatment decisions are made by the attending physician.</p>
+<p class="source">This is not medical advice. Treatment decisions are made by the doctor in charge of the patient's care.</p>
 
 <div class="szukaj">
   <input type="search" id="q" placeholder="Search, e.g. selumetinib, pain, adults" aria-label="Search articles">
@@ -22,14 +22,14 @@ What is new in NF1 treatment around the world. This page brings together interes
 {% for a in artykuly %}
 <section class="card wiedza" id="{{ a.slug }}" data-tematy="{{ a.tematy_en | join: '|' }}">
   <h3>{{ a.title_en | default: a.title }}</h3>
-  <p class="to">{{ a.zrodlo }}, {{ a.data | date: "%-d.%m.%Y" }}{% if a.autor %}, author: {{ a.autor }}{% endif %}{% if a.jezyk == "angielski" %}. Article in English{% endif %}.</p>
+  <p class="to">{{ a.zrodlo }}, {{ a.data | date: "%-d.%m.%Y" }}{% if a.autor %}, author: {{ a.autor }}{% endif %}{% if a.jezyk == "angielski" %}. Article in English{% elsif a.jezyk_en %}. Article in {{ a.jezyk_en }}{% elsif a.jezyk %}. Article in {{ a.jezyk }}{% endif %}.</p>
   <p class="to">{% for t in a.tematy_en %}<span class="tag">{{ t }}</span>{% endfor %}</p>
   <p>{{ a.lead_en | default: a.lead }}</p>
   <details>
     <summary>Key points</summary>
     {{ a.tresc_en | default: a.content | markdownify }}
   </details>
-  <p class="files"><a class="btn" href="{{ a.link }}">Read the article at the source →</a></p>
+  <p class="files"><a class="btn" href="{{ a.link }}">Read the article at the source{% if a.jezyk == "angielski" %} (in English){% endif %} →</a></p>
 </section>
 {% endfor %}
 <p id="brak" class="source" hidden>Nothing found. Try another word.</p>

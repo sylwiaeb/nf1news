@@ -1,7 +1,7 @@
 {
   "uklad": "liczby",
   "motyw": "ciemny",
-  "etykieta": "Polish Senate, 6 November · law on expert centres",
+  "etykieta": "Polish Senate, 6 November · bill on expert centres",
   "liczby": [
     {
       "liczba": "96",
@@ -10,10 +10,10 @@
     },
     {
       "liczba": "0",
-      "opis": "==coordinators for patients with NF in the law==",
+      "opis": "==coordinators for patients with NF in the bill==",
       "kolor": "czerwony"
     }
   ],
   "pytanie": "Now a decision by the Ministry of Health is needed.",
-  "alt": "Polish Senate, 6 November, law on expert centres: 96 senators in favour, none against. 0 coordinators for patients with NF in the law. Now a decision by the Ministry of Health is needed."
+  "alt": "Polish Senate, 6 November, bill on expert centres: 96 senators in favour, none against. 0 coordinators for patients with NF in the bill. Now a decision by the Ministry of Health is needed."
 }

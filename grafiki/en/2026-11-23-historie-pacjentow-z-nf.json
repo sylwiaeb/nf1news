@@ -5,7 +5,7 @@
   "elementy": [
     {
       "etykieta": "Primary care, paediatrician",
-      "tekst": "“That will be his type of looks”",
+      "tekst": "“That's just how he'll look”",
       "podpis": "about the skin patches of a child with NF1",
       "kolor": "pomaranczowy"
     },
@@ -23,5 +23,5 @@
     }
   ],
   "pytanie": "==Patients with NF are waiting for coordinated care.==",
-  "alt": "Patients with NF1 in Poland outside specialist centres. Primary care, paediatrician: “That will be his type of looks” about the skin patches of a child with NF1. Outpatient clinic, geneticist: “Please don't exaggerate”, no referral for tests. Hospital, neurologist: “Why a head MRI?” to a patient with NF1. Patients with NF are waiting for coordinated care."
+  "alt": "Patients with NF1 in Poland outside specialist centres. Primary care, paediatrician: “That's just how he'll look” about the skin patches of a child with NF1. Outpatient clinic, geneticist: “Please don't exaggerate”, no referral for tests. Hospital, neurologist: “Why a head MRI?” to a patient with NF1. Patients with NF are waiting for coordinated care."
 }

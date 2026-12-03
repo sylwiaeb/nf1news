@@ -14,14 +14,14 @@ tresc_en: |
   **Key points:**
 
   - NF1 affects roughly 1 in 3,000 children born.
-  - **The gap after the age of 18.** Children with NF1 are cared for by specialised clinics, but when they outgrow them, they often drop out of follow-up. Adults then reach doctors by chance: during tests for a completely different reason, e.g. thrombosis or another cancer, rather than through a referral to an NF clinic.
+  - **The gap after the age of 18.** Children with NF1 are cared for by specialised clinics, but when they outgrow them, they often drop out of follow-up. Adults then come to medical attention by chance: during tests for a completely different reason, e.g. thrombosis or another tumour, rather than through a referral to an NF clinic.
   - **Surgery rarely settles the matter.** An example from the forum: in a teenager, 80% of a plexiform neurofibroma of the head and neck was removed, and after five years the tumour had returned to its original size.
   - **Drugs.** Two MEK inhibitors were discussed: selumetinib and mirdametinib. Dr Bielamowicz cautioned against comparing them across different trials, because no studies have compared them head to head.
   - In a 44-year-old patient with an inoperable facial tumour that had been growing for 24 years, a year of treatment shrank the tumour by 24%. The doctor considered this a significant improvement: less pain and swelling, better appearance.
 
   **The main barrier: lack of knowledge.** In a vote in the room, doctors named lack of awareness as the biggest obstacle to treatment, ahead of access to drugs and costs. Some participants did not know that drug treatment exists for plexiform neurofibromas in NF1. According to Dr Bielamowicz, paediatric residents at his hospital hear about NF in only one lecture over three years of training.
 
-  **What he proposes:** starting treatment earlier, before the tumour begins to disfigure or cause symptoms, and educating paediatricians and referring doctors more widely.
+  **What he proposes:** starting treatment earlier, before the tumour begins to cause disfigurement or symptoms, and educating paediatricians and referring doctors more widely.
 ---
 
 **Najważniejsze informacje:**

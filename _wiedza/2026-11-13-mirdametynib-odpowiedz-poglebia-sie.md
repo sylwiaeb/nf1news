@@ -13,10 +13,10 @@ tresc_en: |
   **Key points:**
 
   - **The trial.** ReNeu is a phase 2b trial without a comparison group. It included 58 adults (median age 34) and 56 children (median age 10, the youngest aged 2). All had symptomatic plexiform neurofibromas that could not be removed surgically. The drug was given for 3 weeks followed by a week off, for up to 24 cycles. Most participants agreed to further follow-up after the end of treatment.
-  - **Response to treatment.** The tumour shrank clearly (by at least 20% in volume, confirmed on a subsequent scan) in 47% of adults and 55% of children. In about two thirds of these patients the tumour shrank by more than half.
-  - **The effect grows over time.** Median tumour shrinkage in adults was about 24% after one year, 45% after two years and 60% after four. In children it was about 30%, 45% and 61%. Clear shrinkage usually appeared after about 11 months in adults and 8 months in children (median).
+  - **Response to treatment.** Tumour volume decreased by at least 20% (confirmed on a subsequent scan) in 47% of adults and 55% of children. In about two thirds of these patients the tumour shrank by more than half.
+  - **The effect grows over time.** Median tumour shrinkage in adults was about 24% after one year, 45% after two years and 60% after four. In children it was about 30%, 45% and 61%. The median time to this reduction was about 11 months in adults and 8 months in children.
   - **Durability.** In more than 90% of those who responded to the drug, the effect was maintained up to the date of the analysis.
-  - **Side effects.** They were mostly mild or moderate and occurred mainly in the first year. Because of them, 21% of adults and 7% of children stopped treatment in the first year, and only single individuals in later years. No new safety concerns were observed.
+  - **Side effects.** They were mostly mild or moderate and occurred mainly in the first year. Because of them, 21% of adults and 7% of children stopped treatment in the first year, and only a few individuals in later years. No new safety concerns were observed.
 
   **What is not yet known.** The researcher stresses that it is not known how long treatment should optimally last, or whether the drug is worth giving before or after surgery. Fewer and fewer patients remain in later years of follow-up (after four years the data concern about 10 people in each group), and the trial had no comparison group. Mirdametinib has been approved in the USA since February 2025. Dr Hirbe has advisory relationships with companies that make drugs for NF1.
 ---

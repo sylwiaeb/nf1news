@@ -4,14 +4,14 @@ grafika_alt: "Polish Sejm, 18–24 November 2026: 5 interpellations on the care 
 date: 2026-11-20 19:00:00 +0100
 title: "Five interpellations on patients with NF. MPs from three parliamentary groups question the Ministry of Health"
 description: "From 18 to 24 November 2026, members of the Polish Sejm submitted five interpellations to the Minister of Health on coordinated care for patients with neurofibromatoses after the pilot ended. They were signed by 15 MPs from PiS, KO and Polska 2050. What happens next with an interpellation and how long the Ministry has to reply."
-fb: "From 18 to 24 November 2026, five interpellations were submitted in the Polish Sejm to the Minister of Health on coordinated care for patients with neurofibromatoses after the pilot programme ended on 30 April. They were signed by 15 MPs from three parliamentary groups: PiS, KO and Polska 2050. The fifth was submitted on 24 November by MP Marek Rząsa (KO). Since 14 November patients and families had written to MPs asking for help. The Ministry of Health has 21 days to reply from the day it receives an interpellation. #NF1 #neurofibromatosis #RareDiseases"
+fb: "From 18 to 24 November 2026, five interpellations were submitted in the Polish Sejm to the Minister of Health on coordinated care for patients with neurofibromatoses after the pilot programme ended on 30 April. They were signed by 15 MPs from three parliamentary groups: PiS, KO and Polska 2050. The fifth was submitted on 24 November by MP Marek Rząsa (KO). From 14 November, patients and families wrote to MPs asking for help. Thanks go to everyone who wrote. The Ministry of Health has 21 days to reply from the day it receives an interpellation. The Ministry of Health is headed by Minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatosis #RareDiseases"
 ---
 
 *Update 25 November 2026: on 24 November a fifth interpellation on this matter was submitted, by MP Marek Rząsa (KO). On 25 November the first four interpellations were sent to the Ministry of Health.*
 
 From 18 to 24 November 2026, five interpellations (formal written questions from members of parliament) were submitted in the Sejm, the lower house of the Polish parliament, to the Minister of Health on the care of patients with neurofibromatoses (NF) after the pilot programme ended. **<mark>They were signed by 15 MPs from three parliamentary groups: Law and Justice (PiS), Civic Coalition (KO) and Polska 2050.</mark>**
 
-Since 14 November patients with NF and their families had [written to MPs (in Polish)]({{ '/napisz-do-posla/' | relative_url }}) asking for help. Four days later the first interpellations appeared in the Sejm. Thank you to everyone who wrote.
+From 14 November, patients with NF and their families [wrote to MPs (in Polish)]({{ '/napisz-do-posla/' | relative_url }}) asking for help. Four days later the first interpellations appeared in the Sejm. Thank you to everyone who wrote.
 
 ## Five interpellations
 
@@ -19,7 +19,7 @@ Since 14 November patients with NF and their families had [written to MPs (in Po
 | --- | --- | --- | --- |
 | [21128](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21128) | 18.11.2026 | Andrzej Adamczyk, Tadeusz Chrzan, Władysław Kurowski, Ewa Leniart, Grzegorz Lorek, Urszula Rusecka, Józefa Szczurek-Żelazko (PiS) | on problems with access to comprehensive, multidisciplinary medical care after the end of the pilot programme of coordinated care for patients with neurofibromatoses and related RASopathies |
 | [21131](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21131) | 18.11.2026 | Sylwia Bielawska, Marek Jan Chmielewski, Łukasz Horbatowski, Robert Jagła, Iwona Małgorzata Krawczyk (KO) | on ensuring the continuity and availability of coordinated medical care for patients with neurofibromatoses after the end of the pilot programme |
-| [21168](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21168) | 19.11.2026 | Piotr Górnikiewicz (Polska 2050) | on the systemic gap in access to coordinated medical care for patients with neurofibromatoses and related RASopathies (NF/RAS) after the end of the pilot programme and before the statutory regulation and funding of a uniform system of expert centres for rare diseases |
+| [21168](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21168) | 19.11.2026 | Piotr Górnikiewicz (Polska 2050) | on the systemic gap in access to coordinated medical care for patients with neurofibromatoses and related RASopathies (NF/RAS) after the end of the pilot programme and before the statutory regulation and the launch of funding of a uniform system of expert centres for rare diseases |
 | [21169](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21169) | 19.11.2026 | Wioletta Maria Kulpa (PiS) | on ensuring the continuity of coordinated medical care for patients with neurofibromatoses after the end of the programme |
 | [21254](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21254) | 24.11.2026 | Marek Rząsa (KO) | on ensuring the continuity of coordinated medical care for patients with neurofibromatoses and related RASopathies after the end of the pilot programme |
 
