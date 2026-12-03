@@ -1,5 +1,5 @@
 ---
-date: 2026-12-03 01:15:00 +0100
+date: 2026-12-03 01:00:00 +0100
 title: "„Tym powinny się zajmować ośrodki OECR”. Stanowisko Ministerstwa Zdrowia i NFZ w sprawie pacjentów z NF w dokumentach"
 description: "Pisma Ministerstwa Zdrowia z 18 i 30 listopada oraz 1 grudnia 2026 r. pokazują, jak zapadła decyzja o odstąpieniu od opieki koordynowanej dla pacjentów z NF i na czym opiera się dziś stanowisko resortu. Zestawiamy je z dokumentami NFZ i AOTMiT."
 image: /assets/grafiki/2026-12-03-stanowisko-mz-i-nfz-w-dokumentach.png
