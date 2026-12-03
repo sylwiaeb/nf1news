@@ -1,0 +1,24 @@
+{
+  "uklad": "liczby",
+  "motyw": "ciemny",
+  "etykieta": "Polish Sejm, 19 November 2026 · law on expert centres for rare diseases",
+  "liczby": [
+    {
+      "liczba": "5 of 5",
+      "opis": "Senate amendments accepted",
+      "kolor": "niebieski"
+    },
+    {
+      "liczba": "21 days",
+      "opis": "for the President to decide",
+      "kolor": "pomaranczowy"
+    },
+    {
+      "liczba": "0",
+      "opis": "==coordinators for patients in the law==",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "Patients with NF have had no coordinated care since 30 April.",
+  "alt": "Polish Sejm, 19 November 2026, law on expert centres for rare diseases: 5 of 5 Senate amendments accepted. 21 days for the President to decide. 0 coordinators for patients in the law. Patients with NF have had no coordinated care since 30 April."
+}

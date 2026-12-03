@@ -1,0 +1,23 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "Ministry of Health on Facebook",
+      "tekst": "“Nothing has changed”",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Deputy minister in the Senate",
+      "tekst": "“Will be able to”",
+      "kolor": "pomaranczowy"
+    },
+    {
+      "etykieta": "On adult patients",
+      "tekst": "==“I will not answer 100%”==",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "Three versions from Poland's Ministry of Health. Zero coordinators.",
+  "alt": "Three quotes from Poland's Ministry of Health: on Facebook “Nothing has changed”, the deputy minister in the Senate “Will be able to”, on adult patients “I will not answer 100%”."
+}

@@ -1,4 +1,5 @@
 ---
+ref: about
 layout: default
 title: O serwisie
 permalink: /o-serwisie/

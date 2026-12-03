@@ -7,6 +7,21 @@ jezyk: angielski
 link: "https://www.neurologylive.com/view/houston-forum-highlights-awareness-gaps-nf1-plexiform-neurofibroma-care"
 tematy: [opieka, dorośli, guzy splotowate, leki MEK]
 lead: "Relacja z forum klinicznego w Houston (2 września 2026) dla onkologów, hematologów i neurologów. Prowadził je dr Kevin J. Bielamowicz, neuroonkolog dziecięcy, współkierownik wielospecjalistycznej poradni NF1 w Arkansas Children's Hospital."
+title_en: "Adults with NF1 \"disappear\" from doctors' view after leaving paediatric clinics"
+lead_en: "Report from a clinical forum in Houston (2 September 2026) for oncologists, haematologists and neurologists. It was led by Dr Kevin J. Bielamowicz, a paediatric neuro-oncologist and co-director of the multidisciplinary NF1 clinic at Arkansas Children's Hospital."
+tematy_en: [care, adults, plexiform neurofibromas, MEK inhibitors]
+tresc_en: |
+  **Key points:**
+
+  - NF1 affects roughly 1 in 3,000 children born.
+  - **The gap after the age of 18.** Children with NF1 are cared for by specialised clinics, but when they outgrow them, they often drop out of follow-up. Adults then reach doctors by chance: during tests for a completely different reason, e.g. thrombosis or another cancer, rather than through a referral to an NF clinic.
+  - **Surgery rarely settles the matter.** An example from the forum: in a teenager, 80% of a plexiform neurofibroma of the head and neck was removed, and after five years the tumour had returned to its original size.
+  - **Drugs.** Two MEK inhibitors were discussed: selumetinib and mirdametinib. Dr Bielamowicz cautioned against comparing them across different trials, because no studies have compared them head to head.
+  - In a 44-year-old patient with an inoperable facial tumour that had been growing for 24 years, a year of treatment shrank the tumour by 24%. The doctor considered this a significant improvement: less pain and swelling, better appearance.
+
+  **The main barrier: lack of knowledge.** In a vote in the room, doctors named lack of awareness as the biggest obstacle to treatment, ahead of access to drugs and costs. Some participants did not know that drug treatment exists for plexiform neurofibromas in NF1. According to Dr Bielamowicz, paediatric residents at his hospital hear about NF in only one lecture over three years of training.
+
+  **What he proposes:** starting treatment earlier, before the tumour begins to disfigure or cause symptoms, and educating paediatricians and referring doctors more widely.
 ---
 
 **Najważniejsze informacje:**

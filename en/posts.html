@@ -1,0 +1,14 @@
+---
+ref: posts
+layout: default
+title: All posts
+permalink: /en/posts/
+---
+<h1>All posts</h1>
+<p class="source">English translations of posts published in Polish on NF1 News.</p>
+<ul class="list">
+{% assign wpisy = site.posts_en | sort: "date" | reverse %}
+{% for post in wpisy %}
+  <li><span class="date">{{ post.date | date: "%d.%m.%Y" }}</span> – <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>

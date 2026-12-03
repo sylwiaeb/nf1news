@@ -5,6 +5,9 @@ layout: default
   <h1>{{ page.title }}</h1>
   <p class="date">{{ page.date | date: "%d.%m.%Y" }}</p>
   {% include share.html post=page %}
+  {% if page.lang == 'en' %}{% assign oryginal = site.posts | where: "slug", page.slug | first %}
+  <p class="tlumaczenie">English translation of a post published in Polish{% if oryginal %} (<a href="{{ oryginal.url | relative_url }}" hreflang="pl" lang="pl">original in Polish</a>){% endif %}. Quotations from Polish documents are translated; the original wording is in the Polish version. Polish institution names are given in Polish with an English explanation.</p>
+  {% endif %}
   {{ content }}
 </article>
-<p><a href="{{ '/' | relative_url }}">← Strona główna</a></p>
+<p><a href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}← Home{% else %}← Strona główna{% endif %}</a></p>
