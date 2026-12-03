@@ -9,7 +9,8 @@ będzie widoczny na stronie.
 Do posta dołącza grafikę wpisu: `grafika_x:` z nagłówka, a bez niej
 kwadratową wersję obrazka z `image:` (plik `…-kwadrat.png` obok), a gdy jej
 nie ma, sam obrazek z `image:`. Opis grafiki dla niewidomych bierze z
-`grafika_alt:` (albo z tytułu). `grafika_x: false` wysyła post bez grafiki.
+`grafika_x_alt:` (przy własnej `grafika_x:`), potem z `grafika_alt:`
+(albo z tytułu). `grafika_x: false` wysyła post bez grafiki.
 Jeśli wysłanie grafiki się nie uda, post idzie bez niej.
 """
 import os
@@ -124,7 +125,7 @@ def main():
         payload = {"text": text}
         image = find_image(meta)
         if image:
-            alt = str(meta.get("grafika_alt") or meta.get("title", "")).strip()
+            alt = str((meta.get("grafika_x") and meta.get("grafika_x_alt")) or meta.get("grafika_alt") or meta.get("title", "")).strip()
             media_id = upload_image(image, alt, auth)
             if media_id:
                 payload["media"] = {"media_ids": [str(media_id)]}

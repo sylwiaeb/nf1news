@@ -1,0 +1,10 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {"etykieta": "Ministerstwo Zdrowia · 1.12.2026", "tekst": "„Należy z całą stanowczością podkreślić, że zakończenie programu nie oznacza utraty dostępu”", "podpis": "", "kolor": "niebieski"},
+    {"etykieta": "Ministerstwo Zdrowia · 30.11.2026", "tekst": "==„Nie prowadziliśmy analiz”==", "podpis": "wyliczeń AOTMiT, które pokazały oszczędności: ok. 582 tys. zł w 2027 r.", "kolor": "pomaranczowy"},
+    {"etykieta": "Ministerstwo Zdrowia · 18.11 i 1.12.2026", "tekst": "„nie prowadziło analizy na temat liczby pacjentów objętych opieką przez OECR”", "podpis": "216 dni bez opieki koordynowanej dla pacjentów z NF", "kolor": "czerwony"}
+  ],
+  "alt": "Trzy cytaty z pism Ministerstwa Zdrowia. 1 grudnia 2026: „Należy z całą stanowczością podkreślić, że zakończenie programu nie oznacza utraty dostępu”. 30 listopada 2026: „Nie prowadziliśmy analiz” wyliczeń AOTMiT, które pokazały oszczędności, ok. 582 tys. zł w 2027 r. 18 listopada i 1 grudnia 2026: ministerstwo „nie prowadziło analizy na temat liczby pacjentów objętych opieką przez OECR”. 216 dni bez opieki koordynowanej dla pacjentów z NF."
+}
