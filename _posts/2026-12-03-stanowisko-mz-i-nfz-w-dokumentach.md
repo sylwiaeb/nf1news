@@ -1,10 +1,11 @@
 ---
-date: 2026-12-03 10:00:00 +0100
+date: 2026-12-03 01:15:00 +0100
 title: "„Tym powinny się zajmować ośrodki OECR”. Stanowisko Ministerstwa Zdrowia i NFZ w sprawie pacjentów z NF w dokumentach"
 description: "Pisma Ministerstwa Zdrowia z 18 i 30 listopada oraz 1 grudnia 2026 r. pokazują, jak zapadła decyzja o odstąpieniu od opieki koordynowanej dla pacjentów z NF i na czym opiera się dziś stanowisko resortu. Zestawiamy je z dokumentami NFZ i AOTMiT."
 image: /assets/grafiki/2026-12-03-stanowisko-mz-i-nfz-w-dokumentach.png
 grafika_alt: "Trzy cytaty z dokumentów Ministerstwa Zdrowia. Notatka departamentu, 16 października 2026: opieka w ośrodkach eksperckich „wymagałaby ustanowienia odpowiednich podstaw prawnych, organizacyjnych i finansowych”. Wiceminister zdrowia, 20 października 2026: „Tym powinny się zajmować ośrodki OECR”. Pismo Ministerstwa Zdrowia, 1 grudnia 2026: „Nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. 216 dni bez opieki koordynowanej."
-tweet: "Notatka MZ 16.10: opieka w OECR wymagałaby „podstaw prawnych, organizacyjnych i finansowych”. Wiceminister 20.10: „tym powinny się zajmować ośrodki OECR”. MZ 1.12: „nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. @MZ_GOV_PL @ChildrensTumor @eurordis #NF1"
+tweet: false
+tweet_pozniej: "Notatka MZ 16.10: opieka w OECR wymagałaby „podstaw prawnych, organizacyjnych i finansowych”. Wiceminister 20.10: „tym powinny się zajmować ośrodki OECR”. MZ 1.12: „nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. @MZ_GOV_PL @ChildrensTumor @eurordis #NF1"
 fb: "Ministerstwo Zdrowia przekazało w odpowiedziach na wnioski o informację publiczną dokumenty, na podstawie których 20 października zdecydowało o odstąpieniu od prac nad opieką koordynowaną dla pacjentów z neurofibromatozami. Notatka departamentu z 16 października: opieka w ośrodkach eksperckich chorób rzadkich „wymagałaby ustanowienia odpowiednich podstaw prawnych, organizacyjnych i finansowych”. Decyzja wiceministra zdrowia z 20 października: „Zgoda - tym powinny się zajmować ośrodki OECR”. Pismo ministerstwa z 1 grudnia: „Nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. Ministerstwo nie analizowało wyników analizy wpływu na budżet z raportu AOTMiT, która pokazała oszczędności, ani liczby pacjentów objętych opieką w ośrodkach eksperckich po 30 kwietnia. NFZ w sprawozdaniu końcowym rekomendował rozważenie świadczenia dla dzieci i dorosłych. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
