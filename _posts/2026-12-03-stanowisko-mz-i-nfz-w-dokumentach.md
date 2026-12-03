@@ -78,6 +78,7 @@ Pilotaż objął 2 830 pacjentów. Według pisma z 18 listopada „łączył św
 ## Na co pacjenci nadal nie mają odpowiedzi
 
 - kto dziś koordynuje opiekę nad pacjentami z NF, dziećmi i dorosłymi,
+- kto prowadzi teraz dorosłych, w tym młodych dorosłych do 30. roku życia, którzy w pilotażu byli pod opieką ośrodków w szpitalach pediatrycznych. Do 29 grudnia 2024 r. pilotaż obejmował pacjentów do 30. roku życia (raport AOTMiT, s. 28), a ministerstwo pisało 12 maja, że dorośli „byli objęci leczeniem w podmiotach leczniczych o profilach pediatrycznych”. Pytanie o nich zadano wprost we wniosku, na który ministerstwo odpowiedziało 18 listopada i 1 grudnia. Odpowiedzi w obu pismach nie odnoszą się do tej grupy,
 - czy pacjent może zostać pod opieką ośrodka, który prowadził go w pilotażu (w pismach z 18 listopada i 1 grudnia nie ma odpowiedzi „tak” albo „nie”),
 - kiedy i na jakich zasadach OECR przejmą opiekę nad pacjentami z NF,
 - czy ministerstwo rozważało rozwiązanie przejściowe do tego czasu,
@@ -93,7 +94,7 @@ Do Ministerstwa Zdrowia trafił w grudniu kolejny wniosek o informację publiczn
 - Pisma MZ z 18.11.2026 r. (ASG.0164.52.2026.DG) i 1.12.2026 r. (ASG.0164.55.2026.EK), odpowiedzi na wnioski o informację publiczną
 - Pismo zbiorcze MZ do pacjentów i rodzin z 30.11.2026 r. (ASG.7001.111.2026.EK)
 - Sprawozdanie NFZ z realizacji programu pilotażowego, 29.07.2026 r. (NFZ-DSOZ-WSKP.651.2.2026), załącznik do pisma MZ z 30.11.2026 r.
-- [Raport AOTMiT nr DRiSSOZ.4100.3.2026 z 1.10.2026 r. (s. 10, rozdz. 10.1, s. 73)](https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/RPT/2026%2010%2001%20Koordynowana%20opieka%20neurofibromatozy%20RAPORT_BIP_REOPTR.pdf)
+- [Raport AOTMiT nr DRiSSOZ.4100.3.2026 z 1.10.2026 r. (s. 10, s. 28, rozdz. 10.1, s. 73)](https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/RPT/2026%2010%2001%20Koordynowana%20opieka%20neurofibromatozy%20RAPORT_BIP_REOPTR.pdf)
 - [Rekomendacja Prezesa AOTMiT nr 151/2026 i materiały zlecenia 145/2026 (BIP AOTMiT)](https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9760-145-2026-zlc)
 - [Przebieg procesu legislacyjnego ustawy o OECR, druk nr 3141 (Sejm)](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3141)
 - [Pisma MZ z 12 maja i 23 października 2026 r. na stronie Stowarzyszenia Neurofibromatozy Polska](https://neurofibromatozy.pl/pacjent/ckom/)
