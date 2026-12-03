@@ -5,7 +5,7 @@ description: "Pisma Ministerstwa Zdrowia z 18 i 30 listopada oraz 1 grudnia 2026
 image: /assets/grafiki/2026-12-03-stanowisko-mz-i-nfz-w-dokumentach.png
 grafika_alt: "Trzy cytaty z dokumentów Ministerstwa Zdrowia. Notatka departamentu, 16 października 2026: opieka w ośrodkach eksperckich „wymagałaby ustanowienia odpowiednich podstaw prawnych, organizacyjnych i finansowych”. Wiceminister zdrowia, 20 października 2026: „Tym powinny się zajmować ośrodki OECR”. Pismo Ministerstwa Zdrowia, 1 grudnia 2026: „Nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. 216 dni bez opieki koordynowanej."
 tweet: false
-tweet_pozniej: "Notatka MZ 16.10: opieka w OECR wymagałaby „podstaw prawnych, organizacyjnych i finansowych”. Wiceminister 20.10: „tym powinny się zajmować ośrodki OECR”. MZ 1.12: „nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. @MZ_GOV_PL @ChildrensTumor @eurordis #NF1"
+tweet_pozniej: "Notatka MZ 16.10: opieka w OECR wymagałaby „podstaw prawnych, organizacyjnych i finansowych”. Wiceminister 20.10: „tym powinny się zajmować ośrodki OECR”. MZ 1.12: „nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. @MZ_GOV_PL @PremierRP #NF1 #ChorobyRzadkie"
 fb: "Ministerstwo Zdrowia przekazało w odpowiedziach na wnioski o informację publiczną dokumenty, na podstawie których 20 października zdecydowało o odstąpieniu od prac nad opieką koordynowaną dla pacjentów z neurofibromatozami. Notatka departamentu z 16 października: opieka w ośrodkach eksperckich chorób rzadkich „wymagałaby ustanowienia odpowiednich podstaw prawnych, organizacyjnych i finansowych”. Decyzja wiceministra zdrowia z 20 października: „Zgoda - tym powinny się zajmować ośrodki OECR”. Pismo ministerstwa z 1 grudnia: „Nie ma obowiązku wyznaczenia pacjentowi odrębnego koordynatora”. Ministerstwo nie analizowało wyników analizy wpływu na budżet z raportu AOTMiT, która pokazała oszczędności, ani liczby pacjentów objętych opieką w ośrodkach eksperckich po 30 kwietnia. NFZ w sprawozdaniu końcowym rekomendował rozważenie świadczenia dla dzieci i dorosłych. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
@@ -93,11 +93,16 @@ Do Ministerstwa Zdrowia trafił w grudniu kolejny wniosek o informację publiczn
 
 ## Źródła
 
-- Notatka służbowa Departamentu Analiz i Strategii MZ z 16.10.2026 r. (ASG.0210.1.2026) i zrzut z EZD z 20.10.2026 r., załączniki do pisma MZ z 30.11.2026 r. (ASG.0164.49.2026.EK), odpowiedź na wniosek o informację publiczną
-- Pisma MZ z 18.11.2026 r. (ASG.0164.52.2026.DG) i 1.12.2026 r. (ASG.0164.55.2026.EK), odpowiedzi na wnioski o informację publiczną
-- Pismo zbiorcze MZ do pacjentów i rodzin z 30.11.2026 r. (ASG.7001.111.2026.EK)
-- Sprawozdanie NFZ z realizacji programu pilotażowego, 29.07.2026 r. (NFZ-DSOZ-WSKP.651.2.2026), załącznik do pisma MZ z 30.11.2026 r.
+Dokumenty Ministerstwa Zdrowia i NFZ są opublikowane w [kalendarium pilotażu na stronie Stowarzyszenia Neurofibromatozy Polska, w sekcji „Korespondencja z instytucjami”](https://neurofibromatozy.pl/pacjent/kalendarium-pilotazu/#korespondencja-z-instytucjami).
+
+- [Notatka służbowa Departamentu Analiz i Strategii MZ z 16.10.2026 r. (ASG.0210.1.2026)](https://neurofibromatozy.pl/pliki/mz-notatka-16-10-2026.pdf)
+- [Zrzut z EZD, sprawa ASG.0210.1.2026, wpis z 20.10.2026 r. (zaczerniony przez MZ)](https://neurofibromatozy.pl/pliki/mz-rzut-ezd-asg-0210-1-2026.pdf)
+- [Odpowiedź MZ z 30.11.2026 r. na wniosek o informację publiczną (ASG.0164.49.2026.EK)](https://neurofibromatozy.pl/pliki/mz-odpowiedz-wniosek-30-11-2026.pdf), do której MZ dołączyło notatkę, zrzut z EZD i sprawozdanie NFZ
+- [Odpowiedź MZ z 18.11.2026 r. na wniosek o informację publiczną (ASG.0164.52.2026.DG)](https://neurofibromatozy.pl/pliki/mz-odpowiedz-wniosek-18-11-2026.pdf)
+- [Odpowiedź MZ z 1.12.2026 r. na wniosek o informację publiczną (ASG.0164.55.2026.EK)](https://neurofibromatozy.pl/pliki/mz-odpowiedz-wniosek-01-12-2026.pdf)
+- [Pismo zbiorcze MZ z 30.11.2026 r. do osób piszących w sprawie dalszej opieki (ASG.7001.111.2026.EK)](https://neurofibromatozy.pl/pliki/mz-pismo-ogolne-30-11-2026.pdf)
+- [Pismo MZ do Stowarzyszenia z 12.05.2026 r.](https://neurofibromatozy.pl/pliki/mz-pismo-12-05-2026.pdf)
+- [Sprawozdanie końcowe NFZ z realizacji programu pilotażowego, 29.07.2026 r. (NFZ-DSOZ-WSKP.651.2.2026)](https://neurofibromatozy.pl/pliki/nfz-sprawozdanie-29-07-2026.pdf)
 - [Raport AOTMiT nr DRiSSOZ.4100.3.2026 z 1.10.2026 r. (s. 10, s. 28, rozdz. 10.1, s. 73)](https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2026/145/RPT/2026%2010%2001%20Koordynowana%20opieka%20neurofibromatozy%20RAPORT_BIP_REOPTR.pdf)
 - [Rekomendacja Prezesa AOTMiT nr 151/2026 i materiały zlecenia 145/2026 (BIP AOTMiT)](https://bip.aotm.gov.pl/zlecenia-mz-2026/1125-materialy-2026/9760-145-2026-zlc)
 - [Przebieg procesu legislacyjnego ustawy o OECR, druk nr 3141 (Sejm)](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3141)
-- [Pisma MZ z 12 maja i 23 października 2026 r. na stronie Stowarzyszenia Neurofibromatozy Polska](https://neurofibromatozy.pl/pacjent/ckom/)
