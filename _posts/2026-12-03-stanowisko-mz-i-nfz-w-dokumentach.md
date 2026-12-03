@@ -73,12 +73,14 @@ W odpowiedziach z 18 listopada i 1 grudnia, na pytanie, ilu pacjentów pilotażu
 
 > Ministerstwo Zdrowia nie prowadziło analizy na temat liczby pacjentów objętych opieką przez OECR po zakończeniu programu pilotażowego.
 
-Pilotaż objął 2 830 pacjentów. Według pisma z 18 listopada „łączył świadczenia gwarantowane z zakresu ambulatoryjnej opieki specjalistycznej”, czyli porady i badania dostępne także poza nim. Pismo zbiorcze opisuje, co dodawał: model, „w którym wyspecjalizowany ośrodek pomagał planować i koordynować diagnostykę, leczenie oraz regularne badania pacjenta”. **<mark>Porady i badania pozostały. Ośrodka, który je planuje i koordynuje, po 30 kwietnia nie zapewnia żaden przepis.</mark>**
+Ministerstwo wskazuje, że pacjenci mogą korzystać ze świadczeń „w poradniach specjalistycznych i szpitalach, które mają odpowiednią umowę z Narodowym Funduszem Zdrowia”. Do 29 grudnia 2024 r. pilotaż obejmował pacjentów do 30. roku życia (raport AOTMiT, s. 28). Ministerstwo samo pisało 12 maja, że w pilotażu pacjenci dorośli „byli objęci leczeniem w podmiotach leczniczych o profilach pediatrycznych i nie było ośrodków prowadzących opiekę wyłącznie dla osób dorosłych”, a model opieki dla nich „wymaga dodatkowej współpracy oraz ustaleń ze środowiskiem ekspertów”. Podstawą opieki nad dorosłymi w tych ośrodkach był pilotaż, który skończył się z dniem 30 kwietnia. **<mark>Żadne z pism ministerstwa nie wskazuje, gdzie dorosły pacjent, którego prowadził ośrodek pediatryczny, ma teraz kontynuować opiekę.</mark>**
+
+Pilotaż objął 2 830 pacjentów. Według pisma z 18 listopada „łączył świadczenia gwarantowane z zakresu ambulatoryjnej opieki specjalistycznej”, czyli porady i badania dostępne także poza nim. Pismo zbiorcze opisuje, co pilotaż dodawał: model, „w którym wyspecjalizowany ośrodek pomagał planować i koordynować diagnostykę, leczenie oraz regularne badania pacjenta”. **<mark>Porady i badania pozostały. Ośrodka, który je planuje i koordynuje, po 30 kwietnia nie zapewnia żaden przepis.</mark>**
 
 ## Na co pacjenci nadal nie mają odpowiedzi
 
 - kto dziś koordynuje opiekę nad pacjentami z NF, dziećmi i dorosłymi,
-- kto prowadzi teraz dorosłych, w tym młodych dorosłych do 30. roku życia, którzy w pilotażu byli pod opieką ośrodków w szpitalach pediatrycznych. Do 29 grudnia 2024 r. pilotaż obejmował pacjentów do 30. roku życia (raport AOTMiT, s. 28), a ministerstwo pisało 12 maja, że dorośli „byli objęci leczeniem w podmiotach leczniczych o profilach pediatrycznych”. **Podstawą ich opieki w tych szpitalach był pilotaż, który skończył się z dniem 30 kwietnia.** Pytanie o nich zadano wprost we wniosku, na który ministerstwo odpowiedziało 18 listopada i 1 grudnia. Odpowiedzi w obu pismach nie odnoszą się do tej grupy,
+- gdzie mają się leczyć dorośli, w tym młodzi dorośli do 30. roku życia, którzy w pilotażu byli pod opieką ośrodków pediatrycznych. Pytanie o nich zadano wprost we wniosku, na który ministerstwo odpowiedziało 18 listopada i 1 grudnia. Odpowiedzi w obu pismach nie odnoszą się do tej grupy,
 - czy pacjent może zostać pod opieką ośrodka, który prowadził go w pilotażu (w pismach z 18 listopada i 1 grudnia nie ma odpowiedzi „tak” albo „nie”),
 - kiedy i na jakich zasadach OECR przejmą opiekę nad pacjentami z NF,
 - czy ministerstwo rozważało rozwiązanie przejściowe do tego czasu,
