@@ -2,7 +2,7 @@ name: Seria na X (jeden wpis dziennie)
 
 # Wysyła wpis serii zaplanowany na dziś (plik w .github/seria/), a link
 # w pierwszej odpowiedzi. Uruchamia go zaplanowane zadanie Claude ok. 12:00
-# (PL) i 17:00 (EN) czasu polskiego. Cron GitHuba niżej to tylko zapas (zwykle się spóźnia).
+# (PL) i 15:00 (EN) czasu polskiego. Cron GitHuba niżej to tylko zapas (zwykle się spóźnia).
 # Wpis idzie raz dziennie (znacznik: pusty commit „Seria: X na DATA”).
 # Ręcznie: Actions → „Seria na X” → Run workflow (proba = tak tylko pokazuje tekst).
 
@@ -11,8 +11,8 @@ on:
     - cron: "17 11 * * *"
     - cron: "47 11 * * *"
     - cron: "27 12 * * *"
-    - cron: "23 16 * * *"
-    - cron: "53 16 * * *"
+    - cron: "23 14 * * *"
+    - cron: "53 14 * * *"
   workflow_dispatch:
     inputs:
       proba:
@@ -23,7 +23,7 @@ on:
         description: "Plik serii"
         required: false
         default: ".github/seria/fakty-nie-opinie.json"
-  # Pliki serii: fakty-nie-opinie.json (PL, 12:00), facts-not-opinions-en.json (EN, 17:00).
+  # Pliki serii: fakty-nie-opinie.json (PL, 12:00), facts-not-opinions-en.json (EN, 15:00).
   # Przebieg z crona sprawdza wszystkie serie; każda ma swój znacznik („znacznik” w pliku).
 
 permissions:
