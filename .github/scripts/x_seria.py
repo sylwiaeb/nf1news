@@ -46,6 +46,9 @@ def main():
     if n > 280:
         print("Tekst za długi dla X.")
         sys.exit(1)
+    if wpis.get("obraz") and not os.path.exists(wpis["obraz"]):
+        print(f"Brak grafiki {wpis['obraz']}.")
+        sys.exit(1)
     if args.proba:
         return
 
@@ -57,7 +60,16 @@ def main():
         print("Brak kluczy X w sekretach repozytorium.")
         sys.exit(1)
     auth = OAuth1(*keys)
-    r = requests.post("https://api.x.com/2/tweets", json={"text": tekst}, auth=auth, timeout=30)
+    payload = {"text": tekst}
+    if wpis.get("obraz"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from x_post import upload_image
+        media_id = upload_image(wpis["obraz"], wpis.get("alt", ""), auth)
+        if not media_id:
+            print("Nie udało się wysłać grafiki, przerywam.")
+            sys.exit(1)
+        payload["media"] = {"media_ids": [str(media_id)]}
+    r = requests.post("https://api.x.com/2/tweets", json=payload, auth=auth, timeout=30)
     print(f"post: {r.status_code} {r.text}")
     if r.status_code >= 300:
         sys.exit(1)
