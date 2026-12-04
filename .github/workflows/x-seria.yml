@@ -1,0 +1,73 @@
+name: Seria na X (jeden wpis dziennie)
+
+# Wysyła wpis serii zaplanowany na dziś (plik w .github/seria/), a link
+# w pierwszej odpowiedzi. Uruchamia go zaplanowane zadanie Claude ok. 12:00
+# czasu polskiego. Cron GitHuba niżej to tylko zapas (zwykle się spóźnia).
+# Wpis idzie raz dziennie (znacznik: pusty commit „Seria: X na DATA”).
+# Ręcznie: Actions → „Seria na X” → Run workflow (proba = tak tylko pokazuje tekst).
+
+on:
+  schedule:
+    - cron: "17 11 * * *"
+    - cron: "47 11 * * *"
+    - cron: "27 12 * * *"
+  workflow_dispatch:
+    inputs:
+      proba:
+        description: "tak = tylko podgląd (bez wysyłania na X)"
+        required: false
+        default: "tak"
+      plik:
+        description: "Plik serii"
+        required: false
+        default: ".github/seria/fakty-nie-opinie.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-seria
+  cancel-in-progress: false
+
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests-oauthlib
+      - name: Wpis serii na X
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          PROBA: ${{ github.event.inputs.proba || 'nie' }}
+          PLIK: ${{ github.event.inputs.plik || '.github/seria/fakty-nie-opinie.json' }}
+        run: |
+          dzis=$(TZ=Europe/Warsaw date +%F)
+          if [ "$PROBA" = "tak" ]; then
+            python .github/scripts/x_seria.py "$PLIK" --proba || true
+            exit 0
+          fi
+          if git log --oneline --grep "Seria: X na $dzis" | grep -q .; then
+            echo "Dzisiejszy wpis serii już poszedł, pomijam."
+            exit 0
+          fi
+          set +e
+          python .github/scripts/x_seria.py "$PLIK"
+          kod=$?
+          set -e
+          if [ $kod -eq 3 ]; then exit 0; fi
+          if [ $kod -ne 0 ]; then exit $kod; fi
+          git config user.name "NF1 News"
+          git config user.email "nf1news@users.noreply.github.com"
+          git commit --allow-empty -q -m "Seria: X na $dzis"
+          for i in 1 2 3 4; do
+            git push && break
+            git pull --rebase -q && sleep $((i*5))
+          done
