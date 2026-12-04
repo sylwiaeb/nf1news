@@ -46,10 +46,11 @@ Część posłów podpisała więcej niż jedno pismo. Łącznie jest to 23 pos�
 
 ## Kiedy odpowiedź ministerstwa
 
-Według danych Sejmu z 2 grudnia:
+Według danych Sejmu z 4 grudnia:
 
 - interpelacje nr 21128, 21131, 21168 i 21169 zostały przesłane do Ministerstwa Zdrowia 25 listopada. Ministerstwo ma 21 dni na odpowiedź od dnia otrzymania interpelacji, czyli **do około 16 grudnia**,
-- interpelacje nr 21254, 21335 i 21342 oraz zapytanie nr 4255 nie zostały jeszcze przesłane do ministerstwa i nie mają opublikowanej treści,
+- interpelacje nr 21254, 21335 i 21342 zostały przesłane do ministerstwa 3 grudnia, termin odpowiedzi mija **około 24 grudnia**,
+- zapytanie nr 4255 ma już opublikowaną treść, ale nie zostało jeszcze przesłane do ministerstwa,
 - żadne z ośmiu pism nie ma jeszcze odpowiedzi.
 
 Zasady opisuje [Regulamin Sejmu](https://api.sejm.gov.pl/eli/acts/MP/2026/573/text.pdf) (art. 192 i 193). Więcej o drodze interpelacji: [Pięć interpelacji w sprawie pacjentów z NF]({% post_url 2026-11-20-cztery-interpelacje-w-sprawie-nf %}).
