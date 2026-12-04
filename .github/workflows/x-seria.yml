@@ -2,7 +2,7 @@ name: Seria na X (jeden wpis dziennie)
 
 # Wysyła wpis serii zaplanowany na dziś (plik w .github/seria/), a link
 # w pierwszej odpowiedzi. Uruchamia go zaplanowane zadanie Claude ok. 12:00
-# czasu polskiego. Cron GitHuba niżej to tylko zapas (zwykle się spóźnia).
+# (PL) i 17:00 (EN) czasu polskiego. Cron GitHuba niżej to tylko zapas (zwykle się spóźnia).
 # Wpis idzie raz dziennie (znacznik: pusty commit „Seria: X na DATA”).
 # Ręcznie: Actions → „Seria na X” → Run workflow (proba = tak tylko pokazuje tekst).
 
@@ -11,6 +11,8 @@ on:
     - cron: "17 11 * * *"
     - cron: "47 11 * * *"
     - cron: "27 12 * * *"
+    - cron: "23 16 * * *"
+    - cron: "53 16 * * *"
   workflow_dispatch:
     inputs:
       proba:
@@ -21,6 +23,8 @@ on:
         description: "Plik serii"
         required: false
         default: ".github/seria/fakty-nie-opinie.json"
+  # Pliki serii: fakty-nie-opinie.json (PL, 12:00), facts-not-opinions-en.json (EN, 17:00).
+  # Przebieg z crona sprawdza wszystkie serie; każda ma swój znacznik („znacznik” w pliku).
 
 permissions:
   contents: write
@@ -39,7 +43,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests-oauthlib
+      - run: pip install requests-oauthlib pyyaml
       - name: Wpis serii na X
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
@@ -50,24 +54,35 @@ jobs:
           PLIK: ${{ github.event.inputs.plik || '.github/seria/fakty-nie-opinie.json' }}
         run: |
           dzis=$(TZ=Europe/Warsaw date +%F)
-          if [ "$PROBA" = "tak" ]; then
-            python .github/scripts/x_seria.py "$PLIK" --proba || true
-            exit 0
-          fi
-          if git log --oneline --grep "Seria: X na $dzis" | grep -q .; then
-            echo "Dzisiejszy wpis serii już poszedł, pomijam."
-            exit 0
-          fi
-          set +e
-          python .github/scripts/x_seria.py "$PLIK"
-          kod=$?
-          set -e
-          if [ $kod -eq 3 ]; then exit 0; fi
-          if [ $kod -ne 0 ]; then exit $kod; fi
           git config user.name "NF1 News"
           git config user.email "nf1news@users.noreply.github.com"
-          git commit --allow-empty -q -m "Seria: X na $dzis"
+          if [ "${{ github.event_name }}" = "schedule" ]; then pliki=$(ls .github/seria/*.json); else pliki="$PLIK"; fi
+          blad=0
+          for plik in $pliki; do
+            znacznik=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('znacznik','Seria'))" "$plik")
+            if [ "$PROBA" = "tak" ]; then
+              python .github/scripts/x_seria.py "$plik" --proba || true
+              continue
+            fi
+            godzina=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('godzina',0))" "$plik")
+            if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Warsaw date +%-H)" -lt "$godzina" ]; then
+              echo "$plik: za wcześnie (seria od $godzina:00), pomijam."
+              continue
+            fi
+            if git log --oneline --grep "$znacznik: X na $dzis" | grep -q .; then
+              echo "$plik: dzisiejszy wpis już poszedł, pomijam."
+              continue
+            fi
+            set +e
+            python .github/scripts/x_seria.py "$plik"
+            kod=$?
+            set -e
+            if [ $kod -eq 3 ]; then continue; fi
+            if [ $kod -ne 0 ]; then blad=$kod; continue; fi
+            git commit --allow-empty -q -m "$znacznik: X na $dzis"
+          done
           for i in 1 2 3 4; do
             git push && break
             git pull --rebase -q && sleep $((i*5))
           done
+          exit $blad
