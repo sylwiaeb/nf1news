@@ -85,7 +85,7 @@ The pilot covered 2,830 patients. According to the letter of 18 November it "com
 - whether the Ministry considered a transitional solution until then,
 - why the EZD screenshot of 20 October was released almost entirely blacked out, with no legal basis given.
 
-In December the Ministry of Health received another request for public information. Template requests to the Ministry and the NFZ are on the [Downloads]({{ '/en/downloads/' | relative_url }}) page. The Ministry should reply to the seven parliamentary interpellations on this matter [by about 16 December]({{ '/en/2026/12/02/nf-ponad-podzialami-interpelacje/' | relative_url }}).
+In December the Ministry of Health received another request for public information. Template requests to the Ministry and the NFZ are on the [Downloads]({{ '/en/downloads/' | relative_url }}) page. The Ministry should reply to the first parliamentary interpellations on this matter [by about 16 December]({{ '/en/2026/12/02/nf-ponad-podzialami-interpelacje/' | relative_url }}).
 
 **<mark>Madam Minister, Mr Deputy Minister, patients with NF have been without coordinated care for 216 days. They are waiting for an answer as to who provides it today.</mark>**
 

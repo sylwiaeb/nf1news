@@ -88,7 +88,7 @@ Pilotaż objął 2 830 pacjentów. Według pisma z 18 listopada „łączył św
 - czy ministerstwo rozważało rozwiązanie przejściowe do tego czasu,
 - dlaczego zrzut z EZD z 20 października udostępniono niemal w całości zaczerniony, bez wskazania podstawy prawnej.
 
-Do Ministerstwa Zdrowia trafił w grudniu kolejny wniosek o informację publiczną. Wzory wniosków do MZ i NFZ są w zakładce [Do pobrania](/do-pobrania/). Odpowiedzi na siedem interpelacji poselskich w tej sprawie ministerstwo powinno przekazać [do około 16 grudnia]({% post_url 2026-12-02-nf-ponad-podzialami-interpelacje %}).
+Do Ministerstwa Zdrowia trafił w grudniu kolejny wniosek o informację publiczną. Wzory wniosków do MZ i NFZ są w zakładce [Do pobrania](/do-pobrania/). Odpowiedzi na pierwsze interpelacje poselskie w tej sprawie ministerstwo powinno przekazać [do około 16 grudnia]({% post_url 2026-12-02-nf-ponad-podzialami-interpelacje %}).
 
 **<mark>Pani Minister, Panie Ministrze, pacjenci z NF są bez opieki koordynowanej od 216 dni. Czekają na odpowiedź, kto ją dziś zapewnia.</mark>**
 
