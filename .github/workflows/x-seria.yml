@@ -5,7 +5,7 @@ name: Seria na X (jeden wpis dziennie)
 # (PL) i 15:00 (EN) czasu polskiego. Cron GitHuba niżej to tylko zapas (zwykle się spóźnia).
 # Wpis idzie raz dziennie (znacznik: pusty commit „Seria: X na DATA”).
 # Ręcznie: Actions → „Seria na X” → Run workflow, proba = nie. Plik zostaw „wszystkie”:
-# poleci dzisiejszy wpis PL, a EN dopiero od swojej godziny (proba = tak tylko pokazuje tekst).
+# PL leci od 12:00, EN od 15:00; wcześniej wpisz konkretny plik (proba = tak tylko pokazuje tekst).
 
 on:
   schedule:
