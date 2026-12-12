@@ -10,6 +10,14 @@ fb: "Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacj
 
 Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacjentów z neurofibromatozami (NF) wiele razy: w pismach do Stowarzyszenia Neurofibromatozy Polska, na Facebooku, na wnioski o informację publiczną, w piśmie zbiorczym do pacjentów, na petycję rodziców, na interwencję posłanki i na cztery interpelacje. Poniżej odpowiedzi na te same pytania, ułożone według dat. Cytaty pochodzą z dokumentów wymienionych w źródłach.
 
+**W skrócie:**
+
+- 18 listopada ministerstwo pisze, że świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. 8 grudnia pisze, że zakończył się „szczególny model koordynacji” z koordynatorem, a odrębnego finansowania koordynatora nie ma.
+- Na Facebooku: „nic się nie zmieniło”, pacjenci leczą się w „tych samych ośrodkach”. 8 grudnia: lista tych ośrodków „nie stanowi aktualnej listy podmiotów zapewniających pełną opiekę koordynowaną”.
+- 20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: zasady „ewentualnego wyznaczania koordynatorów” w OECR „wymagają jednak dalszych prac”.
+- 2 grudnia ministerstwo pisze, że „podjęło działania zmierzające do oceny” rozwiązań dla dzieci i dorosłych. Prace nad tymi rozwiązaniami zakończyła decyzja z 20 października.
+- 30 listopada: prace nad świadczeniem podjęto „po zakończeniu programu”. 12 maja: prace trwały, a kartę świadczenia dla dorosłych konsultant krajowy przekazał 29 marca, przed końcem pilotażu.
+
 ## 1. Gdzie pacjenci z NF mają się teraz leczyć?
 
 | Data | Dokument | Odpowiedź |
@@ -40,6 +48,8 @@ O świadczeniach dla pacjentów z chorobami rzadkimi w ośrodkach eksperckich (i
 
 W pilotażu koordynacja miała osobne finansowanie: miesięczny ryczałt za koordynację, w 2023 r. ustalony na 7 213,47 zł ([Dz.U. 2023 poz. 1780](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001780)).
 
+**<mark>18 listopada: świadczenia z pilotażu są „w dalszym ciągu finansowane przez NFZ”. 8 grudnia: zakończył się model koordynacji z koordynatorem, a odrębnego finansowania koordynatora ze środków publicznych nie ma.</mark>**
+
 ## 3. Co oznacza status ośrodka eksperckiego?
 
 | Data | Dokument | Odpowiedź |
@@ -61,7 +71,7 @@ Raport AOTMiT, na który ministerstwo się powołuje, pisze o statusie OECR, że
 | 8.12.2026 | ta sama odpowiedź | zasady dotyczące „ewentualnego wyznaczania koordynatorów oraz zasad finansowania realizowanych przez nich zadań, wymagają jednak dalszych prac” |
 | 8.12.2026 | odpowiedź na interpelację nr 21168 | „nie jest możliwe wskazanie wiążącego terminu pełnego uruchomienia systemu ani potwierdzenie zabezpieczenia w planie finansowym NFZ odrębnych środków” |
 
-**<mark>20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: koordynatorzy w OECR są „ewentualni”, a środków na koordynację w planie NFZ nie da się potwierdzić.</mark>**
+**<mark>20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: zasady „ewentualnego wyznaczania koordynatorów” w OECR „wymagają jednak dalszych prac”, a środków na koordynację w planie NFZ nie da się potwierdzić.</mark>**
 
 ## 5. Czy ministerstwo analizowało skutki i wyniki?
 
@@ -73,11 +83,21 @@ Raport AOTMiT, na który ministerstwo się powołuje, pisze o statusie OECR, że
 | 9.12.2026 | odpowiedź na interpelację nr 21128 | „Ministerstwo Zdrowia nie przeprowadziło odrębnej analizy skutków zakończenia programu pilotażowego” |
 | 8.12.2026 | odpowiedź na interpelację nr 21169 | „Ministerstwo Zdrowia nie uznało za konieczne przeprowadzenia odrębnej analizy skutków zakończenia pilotażu” |
 
+Ta sama liczba pacjentów w różnych pismach:
+
+| Data | Dokument | Odpowiedź |
+|---|---|---|
+| 30.11.2026 | pismo zbiorcze | „Opieką objęto 2 830 pacjentów.” |
+| 8–9.12.2026 | odpowiedzi na interpelacje nr 21128, 21131, 21168 | liczba 2 830 „odnosi się do wszystkich osób uczestniczących w programie, a nie do liczby pacjentów wymagających jednoczesnego przekazania do dalszej opieki w dniu jego zakończenia” |
+| 9.12.2026 | odpowiedź na interpelację nr 21128 | analizy obejmującej „liczbę pacjentów, którzy utracili dostęp do dotychczasowej formy opieki”, ministerstwo „nie przeprowadziło” |
+
+**<mark>Ministerstwo pisze, że 2 830 to nie liczba pacjentów wymagających dalszej opieki. Ilu ich było, nie podaje i tego nie analizowało.</mark>**
+
 ## 6. Dlaczego pilotaż się skończył i dlaczego go nie przedłużono?
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
-| 12.05.2026 | pismo do Stowarzyszenia | ministerstwo prowadzi prace nad świadczeniami koordynowanej opieki, osobno dla dzieci i dla dorosłych |
+| 12.05.2026 | pismo do Stowarzyszenia | ministerstwo prowadzi prace nad świadczeniami koordynowanej opieki, osobno dla dzieci i dla dorosłych; kartę świadczenia dla dorosłych konsultant krajowy przekazał 29 marca, odpowiedź na uwagi ministerstwa przyszła 17 kwietnia |
 | 30.11.2026 | odpowiedź na wniosek (czy rozważano rozwiązania alternatywne, np. przedłużenie pilotażu) | „Po zakończeniu programu podjęliśmy działania celem wprowadzenia świadczeń koordynowanych”, a po rekomendacji AOTMiT od prac „odstąpiono”. O przedłużeniu pilotażu odpowiedź nie mówi. |
 | 8–9.12.2026 | odpowiedzi na interpelacje | program zakończył się „zgodnie z terminem określonym w przepisach”, a zakończenie „wynikało zatem z jego czasowego charakteru” |
 | 8.12.2026 | odpowiedź na interpelację nr 21168 (dlaczego nie przedłużono pomostowo) | „Okres realizacji programu był przedłużany, w tym na podstawie rozporządzeń zmieniających z 17 grudnia 2024 r. oraz 9 grudnia 2025 r.” Przyczyny, dla której nie przedłużono go w 2026 r., odpowiedź nie podaje. |
@@ -99,6 +119,8 @@ Raport AOTMiT, na który ministerstwo się powołuje, pisze o statusie OECR, że
 | 20.10.2026 | decyzja wiceministra | koniec prac nad świadczeniami, także nad świadczeniem dla dorosłych z NF1 |
 | 2.12.2026 | odpowiedź na interwencję | ministerstwo „podjęło działania zmierzające do oceny możliwości wprowadzenia rozwiązań organizacyjnych uwzględniających odrębne potrzeby pacjentów pediatrycznych i dorosłych” |
 | 8.12.2026 | odpowiedź na interpelację nr 21168 (ośrodki dla dorosłych, karta świadczenia dla dorosłych, przejście z ośrodków dziecięcych) | ani karty świadczenia dla dorosłych, ani przejścia pacjentów z ośrodków dziecięcych odpowiedź nie omawia |
+
+**<mark>2 grudnia ministerstwo pisze, że „podjęło działania zmierzające do oceny” rozwiązań dla dzieci i dorosłych. Prace nad świadczeniami dla dzieci i dorosłych zakończyła decyzja z 20 października.</mark>**
 
 ## 9. Ustawa o ośrodkach eksperckich: projekt czy ustawa?
 
