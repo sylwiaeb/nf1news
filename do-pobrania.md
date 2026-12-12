@@ -87,7 +87,7 @@ Nawiązuje do odpowiedzi Ministerstwa z 18 i 30 listopada oraz 1 grudnia 2026 r.
 
 <p class="to">Wzór z 3 grudnia 2026 r.</p>
 
-Pyta, czy po 30 kwietnia 2026 r. NFZ finansuje jakiekolwiek świadczenie obejmujące koordynację opieki nad pacjentem z NF, i prosi o wykaz obszarów eksperckich poradni OECR, według którego NFZ rozlicza świadczenia dla pacjentów z chorobami rzadkimi. Prosi też o liczbę pacjentów w programie na dzień jego zakończenia (według ośrodków i województw), korespondencję NFZ z ośrodkami i z Ministerstwem Zdrowia o zakończeniu pilotażu oraz opinię Prezesa NFZ z 18 września 2026 r. przekazaną AOTMiT.
+Pyta, czy po 30 kwietnia 2026 r. NFZ finansuje jakiekolwiek świadczenie obejmujące koordynację opieki nad pacjentem z NF, i prosi o wykaz obszarów eksperckich poradni OECR, według którego NFZ rozlicza świadczenia dla pacjentów z chorobami rzadkimi. Prosi też o liczbę pacjentów w programie na dzień jego zakończenia (według ośrodków i województw), korespondencję NFZ z Ministerstwem Zdrowia o zakończeniu pilotażu oraz opinię Prezesa NFZ z 18 września 2026 r. przekazaną AOTMiT.
 
 <p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
 

@@ -82,7 +82,7 @@ Refers to the Ministry's replies of 18 and 30 November and 1 December 2026 and a
 
 <p class="to">Template of 3 December 2026</p>
 
-Asks whether after 30 April 2026 the National Health Fund (NFZ) funds any service that includes coordination of care for a patient with NF, and requests the list of areas of expertise of OECR outpatient clinics according to which the NFZ pays providers for services for patients with rare diseases. It also asks for the number of patients in the programme on the day it ended (by centre and province), the NFZ's correspondence with the centres and with the Ministry of Health about ending the pilot, and the opinion of the President of the NFZ of 18 September 2026 sent to AOTMiT.
+Asks whether after 30 April 2026 the National Health Fund (NFZ) funds any service that includes coordination of care for a patient with NF, and requests the list of areas of expertise of OECR outpatient clinics according to which the NFZ pays providers for services for patients with rare diseases. It also asks for the number of patients in the programme on the day it ended (by centre and province), the NFZ's correspondence with the Ministry of Health about ending the pilot, and the opinion of the President of the NFZ of 18 September 2026 sent to AOTMiT.
 
 <p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-koordynacja-i-zakonczenie-pilotazu.txt' | relative_url }}">text (.txt)</a></p>
 
