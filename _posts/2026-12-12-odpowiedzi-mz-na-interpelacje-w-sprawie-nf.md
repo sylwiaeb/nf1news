@@ -47,7 +47,7 @@ Odpowiedź na interpelację nr 21169:
 
 W trzech odpowiedziach ministerstwo zastrzega, że liczba 2 830 pacjentów „odnosi się do wszystkich osób uczestniczących w programie, a nie do liczby pacjentów wymagających jednoczesnego przekazania do dalszej opieki w dniu jego zakończenia”. Ile osób było pod opieką ośrodków w dniu zakończenia pilotażu, odpowiedzi nie podają.
 
-Podobnie ministerstwo odpowiadało wcześniej na wnioski o informację publiczną. 18 listopada: „Ministerstwo Zdrowia nie prowadziło analizy na temat liczby pacjentów objętych opieką przez OECR po zakończeniu programu pilotażowego”. 30 listopada, zapytane o analizy wyników AOTMiT i opinii ekspertów klinicznych, odpowiedziało: „Nie prowadziliśmy analiz”.
+Podobnie ministerstwo odpowiadało wcześniej na wnioski o informację publiczną. 18 listopada: „Ministerstwo Zdrowia nie prowadziło analizy na temat liczby pacjentów objętych opieką przez OECR po zakończeniu programu pilotażowego”.
 
 ## Dane, które przytacza samo ministerstwo
 
@@ -57,7 +57,7 @@ W tych samych odpowiedziach (na interpelacje nr 21128 i 21169) ministerstwo przy
 
 Ministerstwo dodaje, że w sprawozdaniu „wskazano również na korzyści wynikające z zapewnienia pacjentom dostępu do wyspecjalizowanych zespołów medycznych, koordynacji procesu leczenia oraz regularnego monitorowania stanu zdrowia”, a w odpowiedzi na interpelację nr 21169, że doświadczenia pilotażu „potwierdziły bowiem znaczenie funkcji koordynatora w organizacji opieki”.
 
-Z rekomendacji Prezesa AOTMiT nr 151/2026 ministerstwo przytacza „potencjalne korzyści wynikające z koordynacji opieki” i ograniczenia danych. Nie przytacza drugiej części tego samego zdania rekomendacji, czyli „prognozowanego zmniejszenia wydatków płatnika”. Żadna z czterech odpowiedzi nie wspomina też, że sprawozdanie końcowe NFZ kończy się rekomendacją „rozważenia wprowadzenia świadczenia koordynowanej opieki medycznej (…) zarówno dla dzieci jak i dla dorosłych, jako świadczenia gwarantowanego”.
+Z rekomendacji Prezesa AOTMiT nr 151/2026 ministerstwo przytacza „potencjalne korzyści wynikające z koordynacji opieki” i ograniczenia danych. Nie przytacza drugiej części tego samego zdania rekomendacji, czyli „prognozowanego zmniejszenia wydatków płatnika”. Według analizy wpływu na budżet z raportu AOTMiT opieka koordynowana zmniejszyłaby wydatki NFZ w wariancie podstawowym o 581 861 zł w 2027 r. i o 1 856 961 zł w 2029 r. 30 listopada ministerstwo napisało o tej analizie: „Nie prowadziliśmy analiz wyników analiz wpływu na budżet z raportu AOTMiT”. Żadna z czterech odpowiedzi nie wspomina też, że sprawozdanie końcowe NFZ kończy się rekomendacją „rozważenia wprowadzenia świadczenia koordynowanej opieki medycznej (…) zarówno dla dzieci jak i dla dorosłych, jako świadczenia gwarantowanego”.
 
 **<mark>Ministerstwo przytacza dane NFZ o mniejszej liczbie porad i badań poza programem i o korzyściach z koordynacji. W tych samych pismach pisze, że nie planuje rozwiązania przejściowego i nie przeprowadziło analizy skutków zakończenia pilotażu.</mark>**
 
