@@ -1,0 +1,25 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "Ministerstwo Zdrowia · 18.11.2026",
+      "tekst": "Świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”",
+      "podpis": "",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Ministerstwo Zdrowia · 8.12.2026",
+      "tekst": "==Koniec pilotażu to „zakończenie szczególnego modelu koordynacji, obejmującego m.in. zapewnienie koordynatora”==",
+      "podpis": "",
+      "kolor": "czerwony"
+    },
+    {
+      "etykieta": "Ministerstwo Zdrowia · 20.10 i 8.12.2026",
+      "tekst": "Koordynacją „powinny się zajmować ośrodki OECR” → zasady „ewentualnego wyznaczania koordynatorów” wymagają dalszych prac",
+      "podpis": "226 dni bez opieki koordynowanej dla pacjentów z NF",
+      "kolor": "pomaranczowy"
+    }
+  ],
+  "alt": "Trzy pary cytatów z pism Ministerstwa Zdrowia w sprawie pacjentów z NF. 18 listopada 2026: świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. 8 grudnia 2026: zakończenie pilotażu to „zakończenie szczególnego modelu koordynacji, obejmującego m.in. zapewnienie koordynatora”. 20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: zasady „ewentualnego wyznaczania koordynatorów” wymagają dalszych prac. 226 dni bez opieki koordynowanej."
+}
