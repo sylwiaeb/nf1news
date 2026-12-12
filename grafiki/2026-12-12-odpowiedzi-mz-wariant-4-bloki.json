@@ -1,0 +1,31 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "MZ · odpowiedź na interpelację nr 21128 · 9.12.2026",
+      "tekst": "==„Ministerstwo Zdrowia nie planuje wprowadzenia rozwiązania przejściowego”==",
+      "podpis": "",
+      "kolor": "czerwony"
+    },
+    {
+      "etykieta": "Ilu pacjentów było pod opieką 30.04.2026?",
+      "tekst": "MZ nie podaje. Analizy skutków „nie przeprowadziło”",
+      "podpis": "",
+      "kolor": "pomaranczowy"
+    },
+    {
+      "etykieta": "Stałe świadczenie",
+      "tekst": "Koniec pilotażu 30.04 → zlecenie oceny dla AOTMiT 14.07",
+      "podpis": "",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Dane NFZ cytowane przez MZ · prognoza AOTMiT",
+      "tekst": "Dorośli: −37% porad, −16% kosztownych badań. Do 1,86 mln zł mniej wydatków NFZ w 2029 r.",
+      "podpis": "225 dni bez opieki koordynowanej dla pacjentów z NF",
+      "kolor": "zielony"
+    }
+  ],
+  "alt": "Cztery informacje z odpowiedzi Ministerstwa Zdrowia na interpelacje w sprawie pacjentów z NF, 8–9 grudnia 2026. „Ministerstwo Zdrowia nie planuje wprowadzenia rozwiązania przejściowego”. Ilu pacjentów było pod opieką 30 kwietnia, ministerstwo nie podaje; analizy skutków zakończenia pilotażu „nie przeprowadziło”. Pilotaż skończył się 30 kwietnia 2026, ocenę stałego świadczenia ministerstwo zleciło AOTMiT 14 lipca 2026. Dane NFZ cytowane przez ministerstwo: u dorosłych w opiece koordynowanej 37% mniej porad i 16% mniej kosztownych badań; prognoza AOTMiT: 1 856 961 zł mniej wydatków NFZ w 2029 r. 225 dni bez opieki koordynowanej."
+}

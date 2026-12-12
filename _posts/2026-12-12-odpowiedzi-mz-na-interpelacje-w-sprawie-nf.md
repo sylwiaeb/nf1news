@@ -1,11 +1,11 @@
 ---
-date: 2026-12-12 12:00:00 +0100
+date: 2026-12-12 13:15:00 +0100
 title: "„Nie planuje wprowadzenia rozwiązania przejściowego”. Ministerstwo Zdrowia odpowiada na cztery interpelacje w sprawie pacjentów z NF"
 description: "Ministerstwo Zdrowia odpowiedziało na pierwsze cztery interpelacje w sprawie pacjentów z neurofibromatozami. Nie planuje rozwiązania przejściowego, nie przeprowadziło analizy skutków zakończenia pilotażu, nie wskazuje placówek z opieką koordynowaną, terminu ani środków na koordynację w ośrodkach eksperckich."
 image: /assets/grafiki/2026-12-12-odpowiedzi-mz-a.png
 grafika_x: /assets/grafiki/2026-12-12-odpowiedzi-mz-a-kwadrat.png
 grafika_alt: "Ministerstwo Zdrowia, odpowiedzi na interpelacje w sprawie pacjentów z NF, grudzień 2026: „Ministerstwo Zdrowia nie planuje wprowadzenia rozwiązania przejściowego”. Ilu pacjentów było pod opieką 30 kwietnia 2026, ministerstwo nie podaje, analizy skutków „nie przeprowadziło”. Pilotaż skończył się 30 kwietnia, ocenę stałego świadczenia zlecono AOTMiT 14 lipca. Ministerstwo Zdrowia na Facebooku w listopadzie 2026: „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło”. 225 dni bez opieki koordynowanej."
-tweet: false
+tweet: "Koordynowana opieka nad NF oszczędzała pieniądze podatników. Dane NFZ cytowane przez MZ: -37% porad i -16% kosztownych badań u dorosłych. AOTMiT: do 1,86 mln zł mniej wydatków NFZ w 2029 r. MZ: „nie planuje wprowadzenia rozwiązania przejściowego”. @MZ_GOV_PL #NF1 #ChorobyRzadkie"
 fb: "Ministerstwo Zdrowia odpowiedziało na pierwsze cztery interpelacje poselskie w sprawie pacjentów z neurofibromatozami (nr 21128, 21131, 21168, 21169). Podpisał je wiceminister zdrowia Tomasz Maciejewski. Ministerstwo pisze wprost: „Ministerstwo Zdrowia nie planuje wprowadzenia rozwiązania przejściowego”. Analizy skutków zakończenia pilotażu nie ma: „nie przeprowadziło odrębnej analizy”, a w innej odpowiedzi „nie uznało za konieczne”. Te same odpowiedzi przytaczają dane NFZ: w opiece koordynowanej dorośli pacjenci mieli o 37% mniej porad specjalistycznych i o 16% mniej kosztochłonnych badań poza programem. Według prognozy AOTMiT opieka koordynowana zmniejszyłaby wydatki NFZ o 1 856 961 zł w 2029 r. Na pytanie, gdzie dziś działa opieka koordynowana, ministerstwo podaje listę ośrodków zakończonego pilotażu i zastrzega, że „nie stanowi aktualnej listy podmiotów zapewniających pełną opiekę koordynowaną”. Terminu i pieniędzy na koordynację w ośrodkach eksperckich też nie ma: „nie jest możliwe wskazanie wiążącego terminu (…) ani potwierdzenie zabezpieczenia w planie finansowym NFZ odrębnych środków”. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
