@@ -14,12 +14,14 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 **Na tej stronie**
 
 1. [Gotowe wnioski](#gotowe-wnioski)
-   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) <span class="nowy">nowy</span>
-   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) <span class="nowy">nowy</span>
-   - [do NFZ: dane z pilotażu](#wniosek-nfz)
-   - [do Ministerstwa Zdrowia: uzasadnienie decyzji](#wniosek-mz-decyzja)
-   - [do Ministerstwa Zdrowia: gdzie ma się zgłosić pacjent po pilotażu](#wniosek-mz-pacjent)
-   - [do Ministerstwa Zdrowia: które ośrodki przyjmują pacjentów z NF](#wniosek-mz-osrodki)
+   - [do Ministerstwa Zdrowia: koordynator, działania po 20 października, informowanie pacjentów](#wniosek-mz-koordynator) · wzór z 12.12.2026 <span class="nowy">nowy</span>
+   - [do NFZ: świadczenia i skargi po zakończeniu pilotażu](#wniosek-nfz-swiadczenia) · wzór z 12.12.2026 <span class="nowy">nowy</span>
+   - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) · wzór z 3.12.2026
+   - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) · wzór z 3.12.2026
+   - [do NFZ: dane z pilotażu](#wniosek-nfz) · wzór z 31.10.2026
+   - [do Ministerstwa Zdrowia: uzasadnienie decyzji](#wniosek-mz-decyzja) · wzór z 31.10.2026
+   - [do Ministerstwa Zdrowia: gdzie ma się zgłosić pacjent po pilotażu](#wniosek-mz-pacjent) · wzór z 31.10.2026
+   - [do Ministerstwa Zdrowia: które ośrodki przyjmują pacjentów z NF](#wniosek-mz-osrodki) · wzór z 24.11.2026
 2. [Kontakty](#kontakty): Ministerstwo Zdrowia, NFZ, Rzecznik Praw Pacjenta
 3. [Anonimowo czy z podpisem?](#anonimowo-czy-z-podpisem)
 
@@ -29,11 +31,45 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 
 Wszystkie to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
 
-<section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
+<section class="card" id="wniosek-mz-koordynator" markdown="1">
 
-### Decyzja z 20 października 2026 r. i opieka po 30 kwietnia 2026 r. <span class="nowy">nowy</span>
+### Koordynator, działania po 20 października 2026 r. i informowanie pacjentów <span class="nowy">nowy</span>
 
 <p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Wzór z 12 grudnia 2026 r.</p>
+
+Nawiązuje do odpowiedzi Ministerstwa na interpelacje poselskie z 8 i 9 grudnia 2026 r. i do wcześniejszych pism. Pyta, czy Ministerstwo ma dokument, z którego wynika, że praca koordynatora mieści się w wycenie świadczeń finansowanych dziś przez NFZ, i prosi o dokumenty z prac nad koordynacją opieki w OECR po 20 października 2026 r. (zlecenia dla AOTMiT, projekty przepisów, zespoły). Pyta też, czy Ministerstwo wie, które OECR zajmują się schwannomatozami i rasopatiami innymi niż neurofibromatozy, ile pism od pacjentów w sprawie opieki po pilotażu wpłynęło od 1 maja 2026 r. i jak Ministerstwo informowało ośrodki i pacjentów o zakończeniu programu przed 30 kwietnia 2026 r.
+
+<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-MZ-koordynator-i-dzialania-po-20-10.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-koordynator-i-dzialania-po-20-10.txt' | relative_url }}">tekst (.txt)</a></p>
+
+{% include mail.html id="w-mz5" body="wnioski/wniosek-MZ-koordynator-i-dzialania-po-20-10.txt" to="kancelaria@mz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – koordynator, działania po 20.10.2026 i informowanie pacjentów z NF" rows=6 %}
+
+</section>
+
+<section class="card" id="wniosek-nfz-swiadczenia" markdown="1">
+
+### Świadczenia i skargi po zakończeniu pilotażu <span class="nowy">nowy</span>
+
+<p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
+
+<p class="to">Wzór z 12 grudnia 2026 r.</p>
+
+Pyta, czy NFZ ma analizę lub zestawienie porad specjalistycznych i kosztownych badań, z których pacjenci programu korzystali po 30 kwietnia 2026 r. Ministerstwo Zdrowia, odpowiadając na interpelacje, przytoczyło dane NFZ o tym, że w czasie programu dorośli pacjenci korzystali z takich świadczeń poza programem rzadziej (porad o 37% mniej, kosztownych badań o 16% mniej). Pyta też, czy NFZ ma zestawienie skarg i wniosków pacjentów z NF dotyczących dostępu do świadczeń, złożonych od 1 maja 2026 r.
+
+<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
+
+{% include mail.html id="w-nfz3" body="wnioski/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.txt" to="KancelariaElektroniczna@nfz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – świadczenia i skargi po zakończeniu pilotażu NF" rows=6 %}
+
+</section>
+
+<section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
+
+### Decyzja z 20 października 2026 r. i opieka po 30 kwietnia 2026 r.
+
+<p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Wzór z 3 grudnia 2026 r.</p>
 
 Nawiązuje do odpowiedzi Ministerstwa z 18 i 30 listopada oraz 1 grudnia 2026 r. i pyta o to, czego te odpowiedzi nie obejmują. Część A dotyczy rozstrzygnięcia z 20 października 2026 r. o odstąpieniu od prac nad opieką koordynowaną: pełnego wpisu w EZD, dokumentów o przedłużeniu pilotażu lub rozwiązaniu przejściowym, zlecenia dla AOTMiT, karty świadczenia dla dorosłych i pism od realizatorów programu. Część B dotyczy opieki po 30 kwietnia 2026 r.: które komórki szpitali mają status OECR i czy to te same, które realizowały pilotaż, jakie produkty rozliczeniowe Ministerstwo znało przy decyzji i czy jest harmonogram opieki nad pacjentami z NF w OECR.
 
@@ -45,9 +81,11 @@ Nawiązuje do odpowiedzi Ministerstwa z 18 i 30 listopada oraz 1 grudnia 2026 r.
 
 <section class="card" id="wniosek-nfz-koordynacja" markdown="1">
 
-### Finansowanie koordynacji i zakończenie pilotażu <span class="nowy">nowy</span>
+### Finansowanie koordynacji i zakończenie pilotażu
 
 <p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
+
+<p class="to">Wzór z 3 grudnia 2026 r.</p>
 
 Pyta, czy po 30 kwietnia 2026 r. NFZ finansuje jakiekolwiek świadczenie obejmujące koordynację opieki nad pacjentem z NF, i prosi o wykaz obszarów eksperckich poradni OECR, według którego NFZ rozlicza świadczenia dla pacjentów z chorobami rzadkimi. Prosi też o liczbę pacjentów w programie na dzień jego zakończenia (według ośrodków i województw), korespondencję NFZ z ośrodkami i z Ministerstwem Zdrowia o zakończeniu pilotażu oraz opinię Prezesa NFZ z 18 września 2026 r. przekazaną AOTMiT.
 
@@ -63,6 +101,8 @@ Pyta, czy po 30 kwietnia 2026 r. NFZ finansuje jakiekolwiek świadczenie obejmuj
 
 <p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
 
+<p class="to">Wzór z 31 października 2026 r.</p>
+
 Prosi o liczbę pacjentów w poszczególnych ośrodkach koordynujących (CKOM), w podziale na województwa i grupy wieku, o koszty programu w każdym ośrodku i o raporty z ewaluacji pilotażu.
 
 <p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-dane-pilotaz-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-dane-pilotaz-NF.txt' | relative_url }}">tekst (.txt)</a></p>
@@ -76,6 +116,8 @@ Prosi o liczbę pacjentów w poszczególnych ośrodkach koordynujących (CKOM), 
 ### Uzasadnienie decyzji o zakończeniu prac
 
 <p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Wzór z 31 października 2026 r.</p>
 
 Prosi o dokument z decyzją o zakończeniu prac nad świadczeniem opieki koordynowanej dla pacjentów z NF i analizy, na których się opierała, o los karty świadczenia dla dorosłych, o raport NFZ z ewaluacji pilotażu oraz o podstawę skierowania pacjentów do OECR.
 
@@ -91,6 +133,8 @@ Prosi o dokument z decyzją o zakończeniu prac nad świadczeniem opieki koordyn
 
 <p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
 
+<p class="to">Wzór z 31 października 2026 r.</p>
+
 Dotyczy dalszej opieki nad pacjentami, którzy do 30 kwietnia 2026 r. byli w pilotażu. Prosi o listę OECR dla dzieci i dla dorosłych, zasady skierowania, wskazanie, kto koordynuje opiekę, oraz o wytyczne dla ośrodków.
 
 <p class="files">Pobierz: <a href="{{ '/pliki/wniosek-MZ-gdzie-pacjent-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-gdzie-pacjent-po-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
@@ -104,6 +148,8 @@ Dotyczy dalszej opieki nad pacjentami, którzy do 30 kwietnia 2026 r. byli w pil
 ### Które ośrodki przyjmują pacjentów z NF i kto koordynuje opiekę
 
 <p class="to">Do: Ministerstwo Zdrowia · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Wzór z 24 listopada 2026 r.</p>
 
 Dotyczy opieki nad pacjentami po zakończeniu pilotażu. Pyta, które OECR przyjmują pacjentów z NF (dzieci i dorosłych), czy któryś z nich należy do europejskiej sieci ERN GENTURIS w zakresie NF, który przepis wskazuje, kto koordynuje opiekę, czy jest świadczenie za koordynację, oraz o dokumenty i wytyczne. Na każde pytanie trzeba odpowiedzieć „tak” (z dokumentem lub przepisem) albo „nie”.
 

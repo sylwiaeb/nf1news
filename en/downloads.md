@@ -15,12 +15,14 @@ Ready-made requests to Polish public offices and the addresses to which they can
 **On this page**
 
 1. [Template requests](#template-requests)
-   - [to the Ministry of Health: the decision of 20 October and care after 30 April](#wniosek-mz-decyzja-20-10) <span class="nowy">new</span>
-   - [to the NFZ: funding of coordination and the end of the pilot](#wniosek-nfz-koordynacja) <span class="nowy">new</span>
-   - [to the NFZ: data from the pilot](#wniosek-nfz)
-   - [to the Ministry of Health: the justification of the decision](#wniosek-mz-decyzja)
-   - [to the Ministry of Health: where a patient should go after the pilot](#wniosek-mz-pacjent)
-   - [to the Ministry of Health: which centres accept patients with NF for care](#wniosek-mz-osrodki)
+   - [to the Ministry of Health: the coordinator, work after 20 October, informing patients](#wniosek-mz-koordynator) · template of 12 December 2026 <span class="nowy">new</span>
+   - [to the NFZ: services and complaints after the end of the pilot](#wniosek-nfz-swiadczenia) · template of 12 December 2026 <span class="nowy">new</span>
+   - [to the Ministry of Health: the decision of 20 October and care after 30 April](#wniosek-mz-decyzja-20-10) · template of 3 December 2026
+   - [to the NFZ: funding of coordination and the end of the pilot](#wniosek-nfz-koordynacja) · template of 3 December 2026
+   - [to the NFZ: data from the pilot](#wniosek-nfz) · template of 31 October 2026
+   - [to the Ministry of Health: the justification of the decision](#wniosek-mz-decyzja) · template of 31 October 2026
+   - [to the Ministry of Health: where a patient should go after the pilot](#wniosek-mz-pacjent) · template of 31 October 2026
+   - [to the Ministry of Health: which centres accept patients with NF for care](#wniosek-mz-osrodki) · template of 24 November 2026
 2. [Contacts](#contacts): Ministry of Health, National Health Fund, Patient Ombudsman
 3. [Anonymous or signed?](#anonymous-or-signed)
 
@@ -30,11 +32,41 @@ Ready-made requests to Polish public offices and the addresses to which they can
 
 All of them are requests for access to public information under the Polish Act on Access to Public Information (ustawa o dostępie do informacji publicznej, u.d.i.p.). They do not need to be signed and do not require a name, only an address for the reply. The office has 14 days to reply and, if it explains why, may extend this to 2 months. A refusal requires an administrative decision, which can be appealed.
 
-<section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
+<section class="card" id="wniosek-mz-koordynator" markdown="1">
 
-### The decision of 20 October 2026 and care after 30 April 2026 <span class="nowy">new</span>
+### The coordinator, work after 20 October 2026 and informing patients <span class="nowy">new</span>
 
 <p class="to">To: Ministry of Health (Ministerstwo Zdrowia) · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Template of 12 December 2026</p>
+
+Refers to the Ministry's replies of 8 and 9 December 2026 to parliamentary interpellations and to its earlier letters. It asks whether the Ministry has a document showing that the work of a care coordinator is covered by the prices of services the NFZ funds today, and requests documents on work on coordinated care in Expert Centres for Rare Diseases (OECR) after 20 October 2026 (commissions to AOTMiT, draft rules, working groups). It also asks whether the Ministry knows which OECR cover schwannomatoses and RASopathies other than neurofibromatoses, how many letters from patients about care after the pilot it has received since 1 May 2026, and how it informed the centres and patients about the end of the programme before 30 April 2026.
+
+<p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-MZ-koordynator-i-dzialania-po-20-10.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-koordynator-i-dzialania-po-20-10.txt' | relative_url }}">text (.txt)</a></p>
+
+</section>
+
+<section class="card" id="wniosek-nfz-swiadczenia" markdown="1">
+
+### Services and complaints after the end of the pilot <span class="nowy">new</span>
+
+<p class="to">To: National Health Fund headquarters (Centrala NFZ) · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
+
+<p class="to">Template of 12 December 2026</p>
+
+Asks whether the NFZ has an analysis or a summary of the specialist consultations and costly tests used by patients of the programme after 30 April 2026. In its replies to interpellations, the Ministry of Health quoted NFZ data showing that during the programme adult patients used fewer such services outside it (37% fewer consultations, 16% fewer costly tests). It also asks whether the NFZ has a summary of complaints and requests from patients with NF about access to services filed since 1 May 2026.
+
+<p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.txt' | relative_url }}">text (.txt)</a></p>
+
+</section>
+
+<section class="card" id="wniosek-mz-decyzja-20-10" markdown="1">
+
+### The decision of 20 October 2026 and care after 30 April 2026
+
+<p class="to">To: Ministry of Health (Ministerstwo Zdrowia) · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Template of 3 December 2026</p>
 
 Refers to the Ministry's replies of 18 and 30 November and 1 December 2026 and asks about what those replies did not cover. Part A concerns the decision of 20 October 2026 to abandon work on coordinated care: the full entry in the EZD document system, documents on extending the pilot or on a transitional solution, the commission to AOTMiT, the benefit specification for adults, and letters from the providers of the programme. Part B concerns care after 30 April 2026: which hospital units have Expert Centre for Rare Diseases (OECR) status and whether they are the same ones that ran the pilot, which billing products the Ministry was aware of when it took the decision, and whether there is a timetable for the care of patients with NF in OECR.
 
@@ -44,9 +76,11 @@ Refers to the Ministry's replies of 18 and 30 November and 1 December 2026 and a
 
 <section class="card" id="wniosek-nfz-koordynacja" markdown="1">
 
-### Funding of coordination and the end of the pilot <span class="nowy">new</span>
+### Funding of coordination and the end of the pilot
 
 <p class="to">To: National Health Fund headquarters (Centrala NFZ) · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
+
+<p class="to">Template of 3 December 2026</p>
 
 Asks whether after 30 April 2026 the National Health Fund (NFZ) funds any service that includes coordination of care for a patient with NF, and requests the list of areas of expertise of OECR outpatient clinics according to which the NFZ pays providers for services for patients with rare diseases. It also asks for the number of patients in the programme on the day it ended (by centre and province), the NFZ's correspondence with the centres and with the Ministry of Health about ending the pilot, and the opinion of the President of the NFZ of 18 September 2026 sent to AOTMiT.
 
@@ -60,6 +94,8 @@ Asks whether after 30 April 2026 the National Health Fund (NFZ) funds any servic
 
 <p class="to">To: National Health Fund headquarters · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
 
+<p class="to">Template of 31 October 2026</p>
+
 Asks for the number of patients at each coordinating centre (CKOM), broken down by province and age group, for the costs of the programme at each centre, and for the pilot evaluation reports.
 
 <p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-NFZ-dane-pilotaz-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-dane-pilotaz-NF.txt' | relative_url }}">text (.txt)</a></p>
@@ -71,6 +107,8 @@ Asks for the number of patients at each coordinating centre (CKOM), broken down 
 ### Justification of the decision to end the work
 
 <p class="to">To: Ministry of Health · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Template of 31 October 2026</p>
 
 Asks for the document containing the decision to end work on a coordinated care benefit for patients with NF and the analyses it was based on, for information on what happened to the benefit specification for adults, for the NFZ report evaluating the pilot, and for the basis on which patients were referred to OECR.
 
@@ -84,6 +122,8 @@ Asks for the document containing the decision to end work on a coordinated care 
 
 <p class="to">To: Ministry of Health · <code>kancelaria@mz.gov.pl</code></p>
 
+<p class="to">Template of 31 October 2026</p>
+
 Concerns continued care for patients who were in the pilot until 30 April 2026. Asks for the list of OECR for children and for adults, the referral rules, who coordinates care, and the guidelines for centres.
 
 <p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-MZ-gdzie-pacjent-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-MZ-gdzie-pacjent-po-pilotazu.txt' | relative_url }}">text (.txt)</a></p>
@@ -95,6 +135,8 @@ Concerns continued care for patients who were in the pilot until 30 April 2026. 
 ### Which centres admit patients with NF and who coordinates care
 
 <p class="to">To: Ministry of Health · <code>kancelaria@mz.gov.pl</code></p>
+
+<p class="to">Template of 24 November 2026</p>
 
 Concerns care for patients after the pilot ended. Asks which OECR accept patients with NF for care (children and adults), whether any of them belongs to the European Reference Network ERN GENTURIS for NF, which provision states who coordinates care, whether there is a benefit for coordination, and asks for documents and guidelines. Each question must be answered "yes" (with a document or provision) or "no".
 
