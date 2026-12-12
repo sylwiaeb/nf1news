@@ -15,7 +15,7 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 
 1. [Gotowe wnioski](#gotowe-wnioski)
    - [do Ministerstwa Zdrowia: koordynator, działania po 20 października, informowanie pacjentów](#wniosek-mz-koordynator) · wzór z 12.12.2026 <span class="nowy">nowy</span>
-   - [do NFZ: świadczenia i skargi po zakończeniu pilotażu](#wniosek-nfz-swiadczenia) · wzór z 12.12.2026 <span class="nowy">nowy</span>
+   - [do NFZ: skargi pacjentów po zakończeniu pilotażu](#wniosek-nfz-skargi) · wzór z 12.12.2026 <span class="nowy">nowy</span>
    - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) · wzór z 3.12.2026
    - [do NFZ: finansowanie koordynacji i zakończenie pilotażu](#wniosek-nfz-koordynacja) · wzór z 3.12.2026
    - [do NFZ: dane z pilotażu](#wniosek-nfz) · wzór z 31.10.2026
@@ -47,19 +47,19 @@ Nawiązuje do odpowiedzi Ministerstwa na interpelacje poselskie z 8 i 9 grudnia 
 
 </section>
 
-<section class="card" id="wniosek-nfz-swiadczenia" markdown="1">
+<section class="card" id="wniosek-nfz-skargi" markdown="1">
 
-### Świadczenia i skargi po zakończeniu pilotażu <span class="nowy">nowy</span>
+### Skargi pacjentów po zakończeniu pilotażu <span class="nowy">nowy</span>
 
 <p class="to">Do: Centrala NFZ · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
 
 <p class="to">Wzór z 12 grudnia 2026 r.</p>
 
-Pyta, czy NFZ ma analizę lub zestawienie porad specjalistycznych i kosztownych badań, z których pacjenci programu korzystali po 30 kwietnia 2026 r. Ministerstwo Zdrowia, odpowiadając na interpelacje, przytoczyło dane NFZ o tym, że w czasie programu dorośli pacjenci korzystali z takich świadczeń poza programem rzadziej (porad o 37% mniej, kosztownych badań o 16% mniej). Pyta też, czy NFZ ma zestawienie skarg i wniosków pacjentów z NF dotyczących dostępu do świadczeń, złożonych od 1 maja 2026 r.
+Ministerstwo Zdrowia pisze, że problemy z dostępem do świadczeń po zakończeniu programu można zgłaszać m.in. do oddziału wojewódzkiego NFZ. Wniosek pyta, czy NFZ ma zestawienie skarg i wniosków pacjentów z NF dotyczących dostępu do świadczeń, złożonych od 1 maja 2026 r., i prosi o ich liczbę.
 
-<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
+<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-NFZ-skargi-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-skargi-po-pilotazu.txt' | relative_url }}">tekst (.txt)</a></p>
 
-{% include mail.html id="w-nfz3" body="wnioski/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.txt" to="KancelariaElektroniczna@nfz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – świadczenia i skargi po zakończeniu pilotażu NF" rows=6 %}
+{% include mail.html id="w-nfz3" body="wnioski/wniosek-NFZ-skargi-po-pilotazu.txt" to="KancelariaElektroniczna@nfz.gov.pl" subject="Wniosek o udostępnienie informacji publicznej – skargi pacjentów z NF po zakończeniu pilotażu" rows=6 %}
 
 </section>
 

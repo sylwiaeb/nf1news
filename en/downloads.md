@@ -16,7 +16,7 @@ Ready-made requests to Polish public offices and the addresses to which they can
 
 1. [Template requests](#template-requests)
    - [to the Ministry of Health: the coordinator, work after 20 October, informing patients](#wniosek-mz-koordynator) · template of 12 December 2026 <span class="nowy">new</span>
-   - [to the NFZ: services and complaints after the end of the pilot](#wniosek-nfz-swiadczenia) · template of 12 December 2026 <span class="nowy">new</span>
+   - [to the NFZ: patient complaints after the end of the pilot](#wniosek-nfz-skargi) · template of 12 December 2026 <span class="nowy">new</span>
    - [to the Ministry of Health: the decision of 20 October and care after 30 April](#wniosek-mz-decyzja-20-10) · template of 3 December 2026
    - [to the NFZ: funding of coordination and the end of the pilot](#wniosek-nfz-koordynacja) · template of 3 December 2026
    - [to the NFZ: data from the pilot](#wniosek-nfz) · template of 31 October 2026
@@ -46,17 +46,17 @@ Refers to the Ministry's replies of 8 and 9 December 2026 to parliamentary inter
 
 </section>
 
-<section class="card" id="wniosek-nfz-swiadczenia" markdown="1">
+<section class="card" id="wniosek-nfz-skargi" markdown="1">
 
-### Services and complaints after the end of the pilot <span class="nowy">new</span>
+### Patient complaints after the end of the pilot <span class="nowy">new</span>
 
 <p class="to">To: National Health Fund headquarters (Centrala NFZ) · <code>KancelariaElektroniczna@nfz.gov.pl</code></p>
 
 <p class="to">Template of 12 December 2026</p>
 
-Asks whether the NFZ has an analysis or a summary of the specialist consultations and costly tests used by patients of the programme after 30 April 2026. In its replies to interpellations, the Ministry of Health quoted NFZ data showing that during the programme adult patients used fewer such services outside it (37% fewer consultations, 16% fewer costly tests). It also asks whether the NFZ has a summary of complaints and requests from patients with NF about access to services filed since 1 May 2026.
+The Ministry of Health writes that problems with access to services after the end of the programme can be reported, among others, to the regional branch of the NFZ. The request asks whether the NFZ has a summary of complaints and requests from patients with NF about access to services filed since 1 May 2026, and asks for their number.
 
-<p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-swiadczenia-i-skargi-po-pilotazu.txt' | relative_url }}">text (.txt)</a></p>
+<p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-NFZ-skargi-po-pilotazu.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-NFZ-skargi-po-pilotazu.txt' | relative_url }}">text (.txt)</a></p>
 
 </section>
 
