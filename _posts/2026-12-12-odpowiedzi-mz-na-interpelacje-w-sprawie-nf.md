@@ -45,7 +45,7 @@ Odpowiedź na interpelację nr 21169:
 
 > (…) Ministerstwo Zdrowia nie uznało za konieczne przeprowadzenia odrębnej analizy skutków zakończenia pilotażu, w szczególności jego wpływu na dostępność świadczeń, czas oczekiwania na konsultacje specjalistyczne i bezpieczeństwo zdrowotne pacjentów.
 
-W trzech odpowiedziach ministerstwo zastrzega, że liczba 2 830 pacjentów „odnosi się do wszystkich osób uczestniczących w programie, a nie do liczby pacjentów wymagających jednoczesnego przekazania do dalszej opieki w dniu jego zakończenia”. Ile osób było pod opieką ośrodków w dniu zakończenia pilotażu, odpowiedzi nie podają.
+W trzech odpowiedziach ministerstwo zastrzega, że liczba 2 830 pacjentów „odnosi się do wszystkich osób uczestniczących w programie, a nie do liczby pacjentów wymagających jednoczesnego przekazania do dalszej opieki w dniu jego zakończenia”. Ile osób było pod opieką ośrodków w dniu zakończenia pilotażu i ile z nich wymagało dalszej opieki, odpowiedzi nie podają. Liczby pacjentów, którzy utracili dotychczasową formę opieki, ministerstwo według własnych słów nie analizowało. **<mark>Ministerstwo pisze, że 2 830 to nie liczba pacjentów wymagających przekazania do dalszej opieki. Jednocześnie nie przeprowadziło analizy, która pokazałaby, ilu ich było.</mark>**
 
 Podobnie ministerstwo odpowiadało wcześniej na wnioski o informację publiczną. 18 listopada: „Ministerstwo Zdrowia nie prowadziło analizy na temat liczby pacjentów objętych opieką przez OECR po zakończeniu programu pilotażowego”.
 
