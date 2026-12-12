@@ -1,24 +1,29 @@
 ---
 date: 2026-12-13 10:00:00 +0100
-title: "To samo pytanie, różne odpowiedzi. Pisma Ministerstwa Zdrowia w sprawie pacjentów z NF od maja do grudnia 2026"
-description: "Zestawienie odpowiedzi Ministerstwa Zdrowia w sprawie pacjentów z neurofibromatozami: pisma, wpis na Facebooku, odpowiedzi na wnioski, petycję, interwencję i interpelacje. Na te same pytania ministerstwo odpowiadało w różnych miesiącach różnie."
+title: "„W dalszym ciągu finansowane”, „nic się nie zmieniło”, „nie stanowi aktualnej listy”. Sprzeczne odpowiedzi Ministerstwa Zdrowia w sprawie pacjentów z NF"
+description: "Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało na te same pytania o pacjentów z neurofibromatozami sprzecznie: o finansowaniu, o ośrodkach, o koordynatorach, o pracach nad świadczeniem i o liczbie pacjentów. Zestawienie cytatów z pism ministerstwa, ze znakami i datami."
 image: /assets/grafiki/2026-12-13-to-samo-pytanie-rozne-odpowiedzi-mz.png
 grafika_alt: "Trzy pary cytatów z pism Ministerstwa Zdrowia w sprawie pacjentów z NF. 18 listopada 2026: świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. 8 grudnia 2026: zakończenie pilotażu to „zakończenie szczególnego modelu koordynacji, obejmującego m.in. zapewnienie koordynatora”. 20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: zasady „ewentualnego wyznaczania koordynatorów” wymagają dalszych prac. 226 dni bez opieki koordynowanej."
 tweet: false
-fb: "Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacjentów z neurofibromatozami w pismach, na Facebooku, na wnioski o informację publiczną, na petycję, interwencję i interpelacje poselskie. Na te same pytania odpowiedzi są różne. 18 listopada ministerstwo pisało, że świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. 8 grudnia, że zakończenie pilotażu to „zakończenie szczególnego modelu koordynacji, obejmującego m.in. zapewnienie koordynatora”. Na pytanie, gdzie się leczyć, ministerstwo wskazywało raz ośrodki eksperckie, raz „te same ośrodki, które funkcjonowały w pilotażu”, a 8 grudnia napisało, że lista tych ośrodków „nie stanowi aktualnej listy podmiotów zapewniających pełną opiekę koordynowaną”. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
+fb: "Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacjentów z neurofibromatozami w pismach, na Facebooku, na wnioski o informację publiczną, na petycję, interwencję i interpelacje poselskie. Na te same pytania ministerstwo udzielało sprzecznych odpowiedzi. 18 listopada ministerstwo pisało, że świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. 8 grudnia, że zakończenie pilotażu to „zakończenie szczególnego modelu koordynacji, obejmującego m.in. zapewnienie koordynatora”. Na pytanie, gdzie się leczyć, ministerstwo wskazywało raz ośrodki eksperckie, raz „te same ośrodki, które funkcjonowały w pilotażu”, a 8 grudnia napisało, że lista tych ośrodków „nie stanowi aktualnej listy podmiotów zapewniających pełną opiekę koordynowaną”. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
-Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacjentów z neurofibromatozami (NF) wiele razy: w pismach do Stowarzyszenia Neurofibromatozy Polska, na Facebooku, na wnioski o informację publiczną, w piśmie zbiorczym do pacjentów, na petycję rodziców, na interwencję posłanki i na cztery interpelacje. Poniżej odpowiedzi na te same pytania, ułożone według dat. Cytaty pochodzą z dokumentów wymienionych w źródłach.
+Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacjentów z neurofibromatozami (NF) co najmniej dziesięć razy: w pismach do Stowarzyszenia Neurofibromatozy Polska, na Facebooku, na wnioski o informację publiczną, w piśmie zbiorczym do pacjentów, na petycję rodziców, na interwencję posłanki i na cztery interpelacje poselskie. **<mark>Na te same pytania ministerstwo udzielało sprzecznych odpowiedzi.</mark>** Każdy cytat poniżej pochodzi z dokumentu ministerstwa wymienionego w źródłach, z datą i znakiem pisma.
 
-**W skrócie:**
+## Wcześniej i później
 
-- 18 listopada ministerstwo pisze, że świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. 8 grudnia pisze, że zakończył się „szczególny model koordynacji” z koordynatorem, a odrębnego finansowania koordynatora nie ma.
-- Na Facebooku: „nic się nie zmieniło”, pacjenci leczą się w „tych samych ośrodkach”. 8 grudnia: lista tych ośrodków „nie stanowi aktualnej listy podmiotów zapewniających pełną opiekę koordynowaną”.
-- 20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: zasady „ewentualnego wyznaczania koordynatorów” w OECR „wymagają jednak dalszych prac”.
-- 2 grudnia ministerstwo pisze, że „podjęło działania zmierzające do oceny” rozwiązań dla dzieci i dorosłych. Prace nad tymi rozwiązaniami zakończyła decyzja z 20 października.
-- 30 listopada: prace nad świadczeniem podjęto „po zakończeniu programu”. 12 maja: prace trwały, a kartę świadczenia dla dorosłych konsultant krajowy przekazał 29 marca, przed końcem pilotażu.
+| Temat | Wcześniej | Później |
+|---|---|---|
+| Finansowanie | 18.11 (ASG.0164.52.2026.DG): świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ” | 8–9.12 (interpelacje): koniec pilotażu to „zakończenie szczególnego modelu koordynacji, obejmującego m.in. zapewnienie koordynatora”; odrębnego finansowania koordynatora nie ma |
+| Ośrodki | XI, Facebook: „nic się nie zmieniło”, leczenie „w ramach tych samych ośrodków, które funkcjonowały w pilotażu” | 8.12 (ASG.050.269.2026.EK): lista ośrodków pilotażu „nie stanowi aktualnej listy podmiotów zapewniających pełną opiekę koordynowaną” |
+| Koordynacja | 20.10 (EZD, ASG.0210.1.2026): „tym powinny się zajmować ośrodki OECR” | 8.12 (ASG.050.266.2026.EK): zasady „ewentualnego wyznaczania koordynatorów” w OECR „wymagają jednak dalszych prac” |
+| Prace nad świadczeniem | 20.10: decyzja o odstąpieniu od prac nad świadczeniami dla dzieci i dorosłych | 2.12 (ASG.050.260.2026.EK): ministerstwo „podjęło działania zmierzające do oceny możliwości” rozwiązań dla dzieci i dorosłych |
+| Kiedy zaczęto prace | 12.05: prace trwają, karta świadczenia dla dorosłych przekazana 29.03, przed końcem pilotażu | 30.11 (ASG.0164.49.2026.EK): „Po zakończeniu programu podjęliśmy działania” |
+| Status OECR | 30.11 i 1.12: status pięciu ośrodków „stanowi potwierdzenie zasadności zapewnienia opieki (…) przez OECR” | 2.12: status „nie oznacza jednak automatycznego obowiązku realizowania pełnego modelu”; 8.12: produkty dla chorób rzadkich „nie stanowią one jednak odpowiednika pełnego modelu” |
+| Analizy | 30.11: „Nie prowadziliśmy analiz” wyników AOTMiT i opinii ekspertów | 2.12: sprawozdanie NFZ i analizy AOTMiT to „ważny materiał”, ocena AOTMiT „istotnym elementem” |
+| Liczba pacjentów | 30.11: „Opieką objęto 2 830 pacjentów.” | 8–9.12: 2 830 to wszyscy uczestnicy, „a nie (…) liczby pacjentów wymagających jednoczesnego przekazania do dalszej opieki”; ilu ich było, ministerstwo nie analizowało |
 
-## 1. Gdzie pacjenci z NF mają się teraz leczyć?
+## 1. Gdzie się leczyć: cztery różne odpowiedzi
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
@@ -30,7 +35,7 @@ Od maja do grudnia 2026 r. Ministerstwo Zdrowia odpowiadało w sprawie pacjentó
 
 **<mark>Na pytanie, gdzie się leczyć, ministerstwo wskazywało kolejno: ośrodki eksperckie, „te same ośrodki” z pilotażu, mapę ośrodków eksperckich, a 8 grudnia listę ośrodków pilotażu z zastrzeżeniem, że nie jest to aktualna lista opieki koordynowanej.</mark>**
 
-## 2. Czy to, co dawał pilotaż, jest nadal finansowane?
+## 2. „W dalszym ciągu finansowane”, a potem koniec modelu koordynacji
 
 Ten sam wniosek o informację publiczną, wysłany dwa razy, dostał dwie odpowiedzi. 18 listopada:
 
@@ -50,7 +55,7 @@ W pilotażu koordynacja miała osobne finansowanie: miesięczny ryczałt za koor
 
 **<mark>18 listopada: świadczenia z pilotażu są „w dalszym ciągu finansowane przez NFZ”. 8 grudnia: zakończył się model koordynacji z koordynatorem, a odrębnego finansowania koordynatora ze środków publicznych nie ma.</mark>**
 
-## 3. Co oznacza status ośrodka eksperckiego?
+## 3. Status OECR: „potwierdzenie zasadności”, a potem „nie oznacza obowiązku”
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
@@ -60,7 +65,9 @@ W pilotażu koordynacja miała osobne finansowanie: miesięczny ryczałt za koor
 
 Raport AOTMiT, na który ministerstwo się powołuje, pisze o statusie OECR, że „nie potwierdza ani doświadczenia ośrodka w zakresie opieki nad tą grupą chorych, ani jego zdolności organizacyjnej do objęcia opieką całej populacji docelowej” (s. 73).
 
-## 4. Kto ma koordynować opiekę?
+**<mark>30 listopada status OECR był „potwierdzeniem zasadności”. 2 i 8 grudnia ten sam status „nie oznacza” ani obowiązku modelu z pilotażu, ani umowy z NFZ na koordynowaną opiekę. Raport AOTMiT: status „nie potwierdza ani doświadczenia ośrodka”.</mark>**
+
+## 4. Koordynacja: „powinny się zajmować ośrodki OECR”, a potem koordynatorzy tylko ewentualnie
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
@@ -73,7 +80,7 @@ Raport AOTMiT, na który ministerstwo się powołuje, pisze o statusie OECR, że
 
 **<mark>20 października: koordynacją „powinny się zajmować ośrodki OECR”. 8 grudnia: zasady „ewentualnego wyznaczania koordynatorów” w OECR „wymagają jednak dalszych prac”, a środków na koordynację w planie NFZ nie da się potwierdzić.</mark>**
 
-## 5. Czy ministerstwo analizowało skutki i wyniki?
+## 5. Analizy: „nie prowadziliśmy”, „ważny materiał”, „nie uznało za konieczne”
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
@@ -82,6 +89,8 @@ Raport AOTMiT, na który ministerstwo się powołuje, pisze o statusie OECR, że
 | 2.12.2026 | odpowiedź na interwencję | sprawozdanie NFZ i wyniki analiz AOTMiT to „ważny materiał do dalszych prac”, a ocenę AOTMiT, która obejmowała opinie ekspertów klinicznych, nazywa „istotnym elementem” |
 | 9.12.2026 | odpowiedź na interpelację nr 21128 | „Ministerstwo Zdrowia nie przeprowadziło odrębnej analizy skutków zakończenia programu pilotażowego” |
 | 8.12.2026 | odpowiedź na interpelację nr 21169 | „Ministerstwo Zdrowia nie uznało za konieczne przeprowadzenia odrębnej analizy skutków zakończenia pilotażu” |
+
+**<mark>30 listopada: „Nie prowadziliśmy analiz”. 2 grudnia: te same materiały to „ważny materiał” i „istotnym elementem”. 8–9 grudnia: analizy skutków ministerstwo „nie przeprowadziło” i „nie uznało za konieczne”.</mark>**
 
 Ta sama liczba pacjentów w różnych pismach:
 
@@ -93,7 +102,7 @@ Ta sama liczba pacjentów w różnych pismach:
 
 **<mark>Ministerstwo pisze, że 2 830 to nie liczba pacjentów wymagających dalszej opieki. Ilu ich było, nie podaje i tego nie analizowało.</mark>**
 
-## 6. Dlaczego pilotaż się skończył i dlaczego go nie przedłużono?
+## 6. Prace nad świadczeniem: przed końcem pilotażu czy „po zakończeniu”? I dlaczego go nie przedłużono?
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
@@ -104,14 +113,16 @@ Ta sama liczba pacjentów w różnych pismach:
 
 **<mark>O przedłużenie pilotażu zapytano dwa razy: we wniosku o informację publiczną i w interpelacji. W żadnej z odpowiedzi nie ma przyczyny, dla której tym razem go nie przedłużono.</mark>**
 
-## 7. Rozwiązanie przejściowe
+## 7. Rozwiązanie przejściowe: najpierw bez odpowiedzi, potem „nie planuje”
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
 | 2.12.2026 | odpowiedź na interwencję (czy przewidziano rozwiązania przejściowe) | opis ogólnego systemu świadczeń, bez odpowiedzi „tak” albo „nie” |
 | 9.12.2026 | odpowiedź na interpelację nr 21128 | „Ministerstwo Zdrowia nie planuje wprowadzenia rozwiązania przejściowego.” |
 
-## 8. Pacjenci dorośli
+**<mark>2 grudnia posłanka nie dostała odpowiedzi „tak” albo „nie”. 9 grudnia posłowie dostali odpowiedź: „nie planuje”.</mark>**
+
+## 8. Dorośli: prace zakończone 20 października, „działania” 2 grudnia
 
 | Data | Dokument | Odpowiedź |
 |---|---|---|
@@ -122,11 +133,13 @@ Ta sama liczba pacjentów w różnych pismach:
 
 **<mark>2 grudnia ministerstwo pisze, że „podjęło działania zmierzające do oceny” rozwiązań dla dzieci i dorosłych. Prace nad świadczeniami dla dzieci i dorosłych zakończyła decyzja z 20 października.</mark>**
 
-## 9. Ustawa o ośrodkach eksperckich: projekt czy ustawa?
+## 9. Ustawa uchwalona 22 października, w pismach nadal „projekt”
 
 Sejm uchwalił ustawę o OECR 22 października, poprawki Senatu przyjął 19 listopada, a 20 listopada [przekazano ją Prezydentowi do podpisu](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3141). W pismach z 30 listopada, 1 grudnia i 2 grudnia ministerstwo pisze o „projekcie ustawy” i „procedowanych przepisach”. W odpowiedziach na interpelacje z 8–9 grudnia nadal pisze, że „przygotowało projekt ustawy”, ale dodaje, że ustawę przekazano do podpisu Prezydenta 20 listopada.
 
-## 10. Co ministerstwo cytuje z rekomendacji AOTMiT
+**<mark>Przez sześć tygodni po uchwaleniu ustawy ministerstwo pisało pacjentom i posłom o „projekcie”.</mark>**
+
+## 10. Rekomendacja AOTMiT: za każdym razem inny wycinek
 
 Rekomendacja Prezesa AOTMiT nr 151/2026 zawiera zdanie:
 
@@ -140,11 +153,13 @@ Rekomendacja Prezesa AOTMiT nr 151/2026 zawiera zdanie:
 
 Żadna z tych odpowiedzi nie przytacza rekomendacji, którą kończy się sprawozdanie końcowe NFZ z 29 lipca 2026 r.: „rozważenia wprowadzenia świadczenia koordynowanej opieki medycznej (…) zarówno dla dzieci jak i dla dorosłych, jako świadczenia gwarantowanego”.
 
+**<mark>W żadnym z tych pism ministerstwo nie przytoczyło całego zdania AOTMiT o korzyściach i niższych wydatkach płatnika ani rekomendacji NFZ.</mark>**
+
 ## Co się nie zmienia
 
 W pismach od 30 listopada powtarzają się te same zdania: zakończenie pilotażu „nie oznacza utraty dostępu” do leczenia, pacjenci mogą leczyć się „na zasadach ogólnych”, status OECR ma 44 jednostki, w tym pięć z siedmiu ośrodków pilotażu. Powtarza się też brak terminu: „Na obecnym etapie nie jest możliwe wskazanie wiążącego terminu”.
 
-**<mark>Pani Minister, Panie Ministrze, pacjenci z NF są bez opieki koordynowanej od 226 dni. Na te same pytania dostają różne odpowiedzi.</mark>**
+**<mark>Pani Minister, Panie Ministrze, pacjenci z NF są bez opieki koordynowanej od 226 dni. Na te same pytania dostają od ministerstwa sprzeczne odpowiedzi. Jedyna, która się nie zmienia, to brak terminu.</mark>**
 
 ## Źródła
 
