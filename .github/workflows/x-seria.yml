@@ -24,6 +24,10 @@ on:
         description: "Plik serii (wszystkie = PL i EN, każda o swojej porze)"
         required: false
         default: "wszystkie"
+      dzien:
+        description: "Data wpisu RRRR-MM-DD (puste = dziś); do nadrobienia pominiętego dnia"
+        required: false
+        default: ""
   # Pliki serii: fakty-nie-opinie.json (PL, 12:00), facts-not-opinions-en.json (EN, 15:00).
   # Przebieg z crona sprawdza wszystkie serie; każda ma swój znacznik („znacznik” w pliku).
 
@@ -53,8 +57,9 @@ jobs:
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
           PROBA: ${{ github.event.inputs.proba || 'nie' }}
           PLIK: ${{ github.event.inputs.plik || 'wszystkie' }}
+          DZIEN: ${{ github.event.inputs.dzien || '' }}
         run: |
-          dzis=$(TZ=Europe/Warsaw date +%F)
+          dzis=${DZIEN:-$(TZ=Europe/Warsaw date +%F)}
           git config user.name "NF1 News"
           git config user.email "nf1news@users.noreply.github.com"
           wszystkie=nie
@@ -63,11 +68,11 @@ jobs:
           for plik in $pliki; do
             znacznik=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('znacznik','Seria'))" "$plik")
             if [ "$PROBA" = "tak" ]; then
-              python .github/scripts/x_seria.py "$plik" --proba || true
+              python .github/scripts/x_seria.py "$plik" --dzien "$dzis" --proba || true
               continue
             fi
             godzina=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('godzina',0))" "$plik")
-            if [ "$wszystkie" = "tak" ] && [ "$(TZ=Europe/Warsaw date +%-H)" -lt "$godzina" ]; then
+            if [ -z "$DZIEN" ] && [ "$wszystkie" = "tak" ] && [ "$(TZ=Europe/Warsaw date +%-H)" -lt "$godzina" ]; then
               echo "$plik: za wcześnie (seria od $godzina:00), pomijam."
               continue
             fi
@@ -76,7 +81,7 @@ jobs:
               continue
             fi
             set +e
-            python .github/scripts/x_seria.py "$plik"
+            python .github/scripts/x_seria.py "$plik" --dzien "$dzis"
             kod=$?
             set -e
             if [ $kod -eq 3 ]; then continue; fi
