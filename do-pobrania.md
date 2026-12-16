@@ -14,6 +14,7 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
 **Na tej stronie**
 
 1. [Gotowe wnioski](#gotowe-wnioski)
+   - [do Prezesa Rady Ministrów: rozwiązanie przejściowe i koordynowana opieka w OECR](#wniosek-premier) · wzór z 16.12.2026 <span class="nowy">nowy</span>
    - [do Ministerstwa Zdrowia: koordynator, działania po 20 października, informowanie pacjentów](#wniosek-mz-koordynator) · wzór z 12.12.2026 <span class="nowy">nowy</span>
    - [do NFZ: skargi pacjentów po zakończeniu pilotażu](#wniosek-nfz-skargi) · wzór z 12.12.2026 <span class="nowy">nowy</span>
    - [do Ministerstwa Zdrowia: decyzja z 20 października i opieka po 30 kwietnia](#wniosek-mz-decyzja-20-10) · wzór z 3.12.2026
@@ -22,14 +23,36 @@ Gotowe wnioski do urzędów i adresy, na które można je wysłać. Każdy wnios
    - [do Ministerstwa Zdrowia: uzasadnienie decyzji](#wniosek-mz-decyzja) · wzór z 31.10.2026
    - [do Ministerstwa Zdrowia: gdzie ma się zgłosić pacjent po pilotażu](#wniosek-mz-pacjent) · wzór z 31.10.2026
    - [do Ministerstwa Zdrowia: które ośrodki przyjmują pacjentów z NF](#wniosek-mz-osrodki) · wzór z 24.11.2026
-2. [Kontakty](#kontakty): Ministerstwo Zdrowia, NFZ, Rzecznik Praw Pacjenta
+2. [Kontakty](#kontakty): Kancelaria Prezesa Rady Ministrów, Ministerstwo Zdrowia, NFZ, Rzecznik Praw Pacjenta
 3. [Anonimowo czy z podpisem?](#anonimowo-czy-z-podpisem)
 
 </nav>
 
 ## Gotowe wnioski
 
-Wszystkie to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
+Wnioski do Ministerstwa Zdrowia i NFZ to wnioski o udostępnienie informacji publicznej. Nie trzeba ich podpisywać ani podawać imienia i nazwiska, wystarczy adres do odpowiedzi. Urząd ma 14 dni na odpowiedź, a jeśli wyjaśni dlaczego, może ten termin przedłużyć do 2 miesięcy. Odmowa wymaga decyzji, od której można się odwołać.
+
+Wniosek do Prezesa Rady Ministrów jest innym pismem: to wniosek z art. 241 Kodeksu postępowania administracyjnego. Musi zawierać imię, nazwisko i adres. Urząd powinien odpowiedzieć najpóźniej w ciągu miesiąca.
+
+<section class="card" id="wniosek-premier" markdown="1">
+
+### Rozwiązanie przejściowe i koordynowana opieka w OECR <span class="nowy">nowy</span>
+
+<p class="to">Do: Prezes Rady Ministrów · e-Doręczenia <code>AE:PL-91425-98565-UBWCH-28</code></p>
+
+<p class="to">Wzór z 16 grudnia 2026 r.</p>
+
+Zestawia w punktach to, co wynika z dokumentów: sprawozdanie końcowe NFZ z rekomendacją świadczenia gwarantowanego, rekomendację i raport AOTMiT, rozstrzygnięcie Ministerstwa Zdrowia z 20 października 2026 r. i odpowiedzi Ministerstwa z listopada i grudnia 2026 r. Wnosi o to, by Prezes Rady Ministrów zobowiązał Ministra Zdrowia do wprowadzenia rozwiązania przejściowego (koordynator, wspólny harmonogram badań i konsultacji, finansowanie koordynacji) i do przedstawienia harmonogramu opieki nad dziećmi i dorosłymi z NF w OECR. Prosi też o uwzględnienie opieki nad pacjentami z NF w przedłużeniu Planu dla Chorób Rzadkich (projekt ID306), o ocenę rozstrzygnięcia z 20 października i o udział pacjentów oraz ośrodków z pilotażu w dalszych pracach.
+
+Na początku pisma jest miejsce na imię, nazwisko, adres i opcjonalnie kilka słów o sobie. Kancelaria Prezesa Rady Ministrów może przekazać wniosek do rozpatrzenia Ministrowi Zdrowia (art. 243 Kpa). Wtedy zawiadamia o tym wnoszącego, a odpowiedź przychodzi z Ministerstwa.
+
+<p class="files">Pobierz: <a href="{{ '/pliki/wniosek-Premier-opieka-koordynowana-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-Premier-opieka-koordynowana-NF.txt' | relative_url }}">tekst (.txt)</a></p>
+
+Wyślij przez e-Doręczenia, pocztą (z własnoręcznym podpisem) albo przez [formularz kontaktowy KPRM](https://www.gov.pl/web/premier/formularz-kontaktowy2) w sprawie wniosku, petycji, skargi. KPRM nie podaje adresu e-mail do takich pism.
+
+{% include mail.html id="w-premier" body="wnioski/wniosek-Premier-opieka-koordynowana-NF.txt" rows=6 %}
+
+</section>
 
 <section class="card" id="wniosek-mz-koordynator" markdown="1">
 
@@ -161,6 +184,21 @@ Dotyczy opieki nad pacjentami po zakończeniu pilotażu. Pyta, które OECR przyj
 
 ## Kontakty
 
+<section class="card contact" id="kontakt-kprm" markdown="1">
+
+### Kancelaria Prezesa Rady Ministrów <span class="nowy">nowy</span>
+
+<dl>
+<dt>e-Doręczenia</dt><dd><code>AE:PL-91425-98565-UBWCH-28</code> <button type="button" class="btn small copy-addr" data-copy="AE:PL-91425-98565-UBWCH-28">Kopiuj</button></dd>
+<dt>formularz</dt><dd><a href="https://www.gov.pl/web/premier/formularz-kontaktowy2">formularz kontaktowy w sprawie wniosku, petycji, skargi</a></dd>
+<dt>poczta</dt><dd>Kancelaria Prezesa Rady Ministrów, Al. Ujazdowskie 1/3, 00-583 Warszawa</dd>
+<dt>infolinia</dt><dd><a href="tel:222500151">222 500 151</a> (dni robocze 8.15–16.15)</dd>
+</dl>
+
+Pismo do Prezesa Rady Ministrów wyślij na adres Kancelarii. Kancelaria nie podaje adresu e-mail do wniosków, petycji i skarg.
+
+</section>
+
 <section class="card contact" id="kontakt-mz" markdown="1">
 
 ### Ministerstwo Zdrowia
@@ -205,6 +243,6 @@ Opisz swój przypadek i poproś, żeby Rzecznik zajął się też sprawą całej
 
 ## Anonimowo czy z podpisem?
 
-- **Wniosek o informację publiczną** (wszystkie wnioski na tej stronie) można wysłać anonimowo. Wystarczy adres do odpowiedzi, np. e-mail bez nazwiska. Wyjątek: jeśli urząd odmówi i wyda decyzję, to żeby się od niej odwołać do sądu, trzeba już podać swoje dane.
-- **Zwykły wniosek albo skarga** (np. prośba do Ministerstwa Zdrowia o przywrócenie pilotażu albo skarga do Rzecznika Praw Pacjenta) musi zawierać imię, nazwisko i adres. Pismo anonimowe zostaje pozostawione bez rozpatrzenia.
+- **Wniosek o informację publiczną** (wszystkie wnioski do Ministerstwa Zdrowia i NFZ na tej stronie) można wysłać anonimowo. Wystarczy adres do odpowiedzi, np. e-mail bez nazwiska. Wyjątek: jeśli urząd odmówi i wyda decyzję, to żeby się od niej odwołać do sądu, trzeba już podać swoje dane.
+- **Zwykły wniosek albo skarga** (np. wniosek do Prezesa Rady Ministrów z tej strony, prośba do Ministerstwa Zdrowia o przywrócenie pilotażu albo skarga do Rzecznika Praw Pacjenta) musi zawierać imię, nazwisko i adres. Pismo anonimowe zostaje pozostawione bez rozpatrzenia.
 - **Mail do senatorów lub posłów** może być bez podpisu, ale podpisany jest traktowany poważniej.
