@@ -1,5 +1,5 @@
 ---
-date: 2026-12-16 09:50:00 +0100
+date: 2026-12-16 09:40:00 +0100
 title: "Propozycja Departamentu Analiz i Strategii. Na czym oparto odstąpienie od opieki koordynowanej dla pacjentów z NF"
 description: "Odstąpienie od prac nad opieką koordynowaną dla pacjentów z NF zaproponował Departament Analiz i Strategii MZ, kierowany przez głównego ekonomistę ministerstwa. Zestawiamy notatkę z 16 października z rekomendacją AOTMiT, ze sprawozdaniem końcowym NFZ i z zadaniami departamentu."
 image: /assets/grafiki/2026-12-16-notatka-das-a-rekomendacja-aotmit.png
