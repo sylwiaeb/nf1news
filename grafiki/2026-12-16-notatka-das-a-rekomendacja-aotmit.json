@@ -1,0 +1,25 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "Zadanie Departamentu Analiz i Strategii MZ · gov.pl",
+      "tekst": "„prowadzenie analiz dotyczących zapotrzebowania na świadczenia opieki zdrowotnej”",
+      "podpis": "",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Departament Analiz i Strategii MZ · 30.11.2026",
+      "tekst": "==„Nie prowadziliśmy analiz”== wpływu na budżet ani opinii ekspertów",
+      "podpis": "",
+      "kolor": "czerwony"
+    },
+    {
+      "etykieta": "Rekomendacja AOTMiT 151/2026 · nie ma tego w notatce z 16.10",
+      "tekst": "ok. 3,7 mln zł mniej wydatków płatnika w 3 lata",
+      "podpis": "229 dni bez opieki koordynowanej dla pacjentów z NF",
+      "kolor": "pomaranczowy"
+    }
+  ],
+  "alt": "Zadanie Departamentu Analiz i Strategii Ministerstwa Zdrowia według gov.pl: „prowadzenie analiz dotyczących zapotrzebowania na świadczenia opieki zdrowotnej”. Departament Analiz i Strategii, 30 listopada 2026: „Nie prowadziliśmy analiz” wpływu na budżet ani opinii ekspertów. Rekomendacja AOTMiT 151/2026, czego nie ma w notatce z 16 października: około 3,7 mln zł mniej wydatków płatnika w 3 lata. 229 dni bez opieki koordynowanej dla pacjentów z NF."
+}
