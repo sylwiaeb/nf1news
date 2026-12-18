@@ -1,0 +1,20 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "AOTMiT in the Sejm · 17.12.2026",
+      "tekst": "“Within this centre, coordination is provided for this patient”",
+      "podpis": "",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Recommendation of the President of AOTMiT No. 151/2026 · p. 3",
+      "tekst": "The current arrangement “==does not reproduce (…) the coordinator function==”",
+      "podpis": "",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "When will patients with NF have a coordinator?",
+  "alt": "Two quotes. AOTMiT at the Sejm meeting of 17 December 2026: “Within this centre, coordination is provided for this patient”. Recommendation of the President of AOTMiT No. 151/2026: the current arrangement “does not, however, fully reproduce the organisational mechanism of the pilot, in particular the coordinator function”. Question: When will patients with NF have a coordinator?"
+}

@@ -1,0 +1,20 @@
+{
+  "uklad": "zestawienie",
+  "motyw": "ciemny",
+  "elementy": [
+    {
+      "etykieta": "AOTMiT w Sejmie · 17.12.2026",
+      "tekst": "„W ramach tego ośrodka jest zapewniona koordynacja dla tego pacjenta”",
+      "podpis": "",
+      "kolor": "niebieski"
+    },
+    {
+      "etykieta": "Rekomendacja Prezesa AOTMiT nr 151/2026 · s. 3",
+      "tekst": "Obecne rozwiązanie „==nie odtwarza (…) funkcji koordynatora==”",
+      "podpis": "",
+      "kolor": "czerwony"
+    }
+  ],
+  "pytanie": "Kiedy pacjenci z NF będą mieli koordynatora?",
+  "alt": "Dwa cytaty. AOTMiT na posiedzeniu w Sejmie 17 grudnia 2026: „W ramach tego ośrodka jest zapewniona koordynacja dla tego pacjenta”. Rekomendacja Prezesa AOTMiT nr 151/2026: obecne rozwiązanie „nie odtwarza jednak w pełni mechanizmu organizacyjnego pilotażu, w szczególności funkcji koordynatora”. Pytanie: Kiedy pacjenci z NF będą mieli koordynatora?"
+}
