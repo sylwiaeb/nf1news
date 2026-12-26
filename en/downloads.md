@@ -15,6 +15,7 @@ Ready-made requests to Polish public offices and the addresses to which they can
 **On this page**
 
 1. [Template requests](#template-requests)
+   - [to the Prime Minister: an interim solution and coordinated care in OECR](#wniosek-premier) · template of 16 December 2026 <span class="nowy">new</span>
    - [to the Ministry of Health: the coordinator, work after 20 October, informing patients](#wniosek-mz-koordynator) · template of 12 December 2026 <span class="nowy">new</span>
    - [to the NFZ: patient complaints after the end of the pilot](#wniosek-nfz-skargi) · template of 12 December 2026 <span class="nowy">new</span>
    - [to the Ministry of Health: the decision of 20 October and care after 30 April](#wniosek-mz-decyzja-20-10) · template of 3 December 2026
@@ -23,14 +24,34 @@ Ready-made requests to Polish public offices and the addresses to which they can
    - [to the Ministry of Health: the justification of the decision](#wniosek-mz-decyzja) · template of 31 October 2026
    - [to the Ministry of Health: where a patient should go after the pilot](#wniosek-mz-pacjent) · template of 31 October 2026
    - [to the Ministry of Health: which centres accept patients with NF for care](#wniosek-mz-osrodki) · template of 24 November 2026
-2. [Contacts](#contacts): Ministry of Health, National Health Fund, Patient Ombudsman
+2. [Contacts](#contacts): Chancellery of the Prime Minister, Ministry of Health, National Health Fund, Patient Ombudsman
 3. [Anonymous or signed?](#anonymous-or-signed)
 
 </nav>
 
 ## Template requests
 
-All of them are requests for access to public information under the Polish Act on Access to Public Information (ustawa o dostępie do informacji publicznej, u.d.i.p.). They do not need to be signed and do not require a name, only an address for the reply. The office has 14 days to reply and, if it explains why, may extend this to 2 months. A refusal requires an administrative decision, which can be appealed.
+The requests to the Ministry of Health and the NFZ are requests for access to public information under the Polish Act on Access to Public Information (ustawa o dostępie do informacji publicznej, u.d.i.p.). They do not need to be signed and do not require a name, only an address for the reply. The office has 14 days to reply and, if it explains why, may extend this to 2 months. A refusal requires an administrative decision, which can be appealed.
+
+The request to the Prime Minister is a different kind of letter: an application (wniosek) under Article 241 of the Code of Administrative Procedure (Kpa). It must include a name, surname and address. The office should reply within one month at the latest.
+
+<section class="card" id="wniosek-premier" markdown="1">
+
+### An interim solution and coordinated care in OECR <span class="nowy">new</span>
+
+<p class="to">To: the Prime Minister (Prezes Rady Ministrów) · e-Doręczenia <code>AE:PL-91425-98565-UBWCH-28</code></p>
+
+<p class="to">Template of 16 December 2026</p>
+
+It sets out, point by point, what the documents show: the NFZ final report recommending a guaranteed service, the AOTMiT recommendation and report, the Ministry of Health's decision of 20 October 2026 and the Ministry's replies of November and December 2026. It asks the Prime Minister to oblige the Minister of Health to introduce an interim solution (a coordinator, a joint schedule of tests and consultations, funding for coordination) and to present a timetable for the care of children and adults with NF in Expert Centres for Rare Diseases (OECR). It also asks for care for patients with NF to be included in the extension of the Plan for Rare Diseases (draft ID306), for an assessment of the decision of 20 October and for patients and the pilot centres to take part in further work.
+
+At the top of the letter there is space for a name, address and, optionally, a few words about yourself. The Chancellery of the Prime Minister may pass the request to the Minister of Health (Article 243 Kpa). It then informs the sender, and the reply comes from the Ministry.
+
+<p class="files">Download (in Polish): <a href="{{ '/pliki/wniosek-Premier-opieka-koordynowana-NF.docx' | relative_url }}">Word (.docx)</a> · <a href="{{ '/pliki/wniosek-Premier-opieka-koordynowana-NF.txt' | relative_url }}">text (.txt)</a></p>
+
+Send it via e-Doręczenia, by post (signed by hand) or through the Chancellery's [contact form](https://www.gov.pl/web/premier/formularz-kontaktowy2) for applications, petitions and complaints. The Chancellery gives no e-mail address for such letters.
+
+</section>
 
 <section class="card" id="wniosek-mz-koordynator" markdown="1">
 
@@ -146,6 +167,21 @@ Concerns care for patients after the pilot ended. Asks which OECR accept patient
 
 ## Contacts
 
+<section class="card contact" id="kontakt-kprm" markdown="1">
+
+### Chancellery of the Prime Minister (Kancelaria Prezesa Rady Ministrów) <span class="nowy">new</span>
+
+<dl>
+<dt>e-Doręczenia</dt><dd><code>AE:PL-91425-98565-UBWCH-28</code> <button type="button" class="btn small copy-addr" data-copy="AE:PL-91425-98565-UBWCH-28">Copy</button></dd>
+<dt>form</dt><dd><a href="https://www.gov.pl/web/premier/formularz-kontaktowy2">contact form for applications, petitions and complaints</a> (in Polish)</dd>
+<dt>post</dt><dd>Kancelaria Prezesa Rady Ministrów, Al. Ujazdowskie 1/3, 00-583 Warszawa, Poland</dd>
+<dt>helpline</dt><dd><a href="tel:+48222500151">+48 22 250 01 51</a> (working days 8.15–16.15)</dd>
+</dl>
+
+A letter to the Prime Minister should be sent to the Chancellery's address. The Chancellery gives no e-mail address for applications, petitions and complaints.
+
+</section>
+
 <section class="card contact" id="kontakt-mz" markdown="1">
 
 ### Ministry of Health (Ministerstwo Zdrowia)
@@ -190,6 +226,6 @@ Describe your case and ask the Ombudsman to also look into the situation of the 
 
 ## Anonymous or signed?
 
-- **A request for public information** (all the requests on this page) can be sent anonymously. A reply address is enough, e.g. an e-mail address without a name. Exception: if the office refuses and issues a decision, appealing against it to a court requires giving your details.
-- **An ordinary application or complaint** (e.g. asking the Ministry of Health to restore the pilot, or a complaint to the Patient Ombudsman) must include a name and address. An anonymous letter is left without consideration.
+- **A request for public information** (all the requests to the Ministry of Health and the NFZ on this page) can be sent anonymously. A reply address is enough, e.g. an e-mail address without a name. Exception: if the office refuses and issues a decision, appealing against it to a court requires giving your details.
+- **An ordinary application or complaint** (e.g. the request to the Prime Minister on this page, asking the Ministry of Health to restore the pilot, or a complaint to the Patient Ombudsman) must include a name and address. An anonymous letter is left without consideration.
 - **An e-mail to senators or MPs** can be sent without a signature, but a signed one is taken more seriously.
