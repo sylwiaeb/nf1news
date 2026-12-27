@@ -109,7 +109,7 @@ Ministerstwo powołuje się na rekomendację Prezesa AOTMiT, który „jednoznac
 | 20.10.2026 | decyzja o odstąpieniu od prac nad świadczeniem |
 | 24.11.2026 | zapytanie posła Marka Biernackiego |
 | 11.12.2026 | Prezydent podpisuje ustawę o OECR |
-| 21.12.2026 | odpowiedź MZ: „nie przewiduje się obecnie prostego przywrócenia” pilotażu, termin dla koordynatorów „nie jest możliwe wskazanie” |
+| 21.12.2026 | odpowiedź MZ: „nie przewiduje się obecnie prostego przywrócenia” pilotażu „w jego dotychczasowej formule”, termin dla koordynatorów „nie jest możliwe wskazanie” |
 | 31.12.2026 | ustawa o OECR wchodzi w życie |
 
 ## Pozostałe pisma posłów
