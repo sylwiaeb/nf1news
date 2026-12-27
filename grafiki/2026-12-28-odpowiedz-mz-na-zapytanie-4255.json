@@ -3,18 +3,24 @@
   "motyw": "ciemny",
   "elementy": [
     {
-      "etykieta": "Poseł Marek Biernacki · zapytanie nr 4255",
-      "tekst": "Czy możliwe jest wznowienie dotychczasowych rozwiązań organizacyjnych?",
+      "etykieta": "MZ o pilotażu · 21.12.2026",
+      "tekst": "Korzyści: dostęp do „koordynatora opieki”",
       "podpis": "",
-      "kolor": "niebieski"
+      "kolor": "zielony"
     },
     {
-      "etykieta": "Ministerstwo Zdrowia · 21.12.2026",
-      "tekst": "„==Nie przewiduje się obecnie prostego przywrócenia==” pilotażu",
+      "etykieta": "MZ o wznowieniu · ta sama odpowiedź",
+      "tekst": "„==Nie przewiduje się obecnie prostego przywrócenia==”",
+      "podpis": "",
+      "kolor": "czerwony"
+    },
+    {
+      "etykieta": "MZ o koordynatorach · ta sama odpowiedź",
+      "tekst": "„Nie jest możliwe wskazanie wiążącego terminu”",
       "podpis": "",
       "kolor": "czerwony"
     }
   ],
-  "pytanie": "Koordynatorzy: „nie jest możliwe wskazanie wiążącego terminu”",
-  "alt": "Dwa cytaty. Poseł Marek Biernacki, zapytanie nr 4255: czy możliwe jest wznowienie dotychczasowych rozwiązań organizacyjnych? Odpowiedź Ministerstwa Zdrowia z 21 grudnia 2026: „nie przewiduje się obecnie prostego przywrócenia zakończonego programu pilotażowego”. O koordynatorach: „nie jest możliwe wskazanie wiążącego terminu”."
+  "pytanie": "Pacjenci z NF: 241 dni bez opieki koordynowanej",
+  "alt": "Trzy cytaty z jednej odpowiedzi Ministerstwa Zdrowia z 21 grudnia 2026 na zapytanie posła Marka Biernackiego nr 4255. O pilotażu: wyniki wskazały na korzyści związane z zapewnieniem pacjentom dostępu do „koordynatora opieki”. O wznowieniu: „nie przewiduje się obecnie prostego przywrócenia zakończonego programu pilotażowego”. O koordynatorach: „nie jest możliwe wskazanie wiążącego terminu”. Pacjenci z NF: 241 dni bez opieki koordynowanej."
 }
