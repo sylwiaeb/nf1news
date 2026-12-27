@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28 09:00:00 +0100
+date: 2026-12-27 21:30:00 +0100
 title: "„Nie przewiduje się obecnie prostego przywrócenia”. Ministerstwo Zdrowia odpowiada na zapytanie posła Marka Biernackiego"
 description: "Poseł Marek Biernacki zapytał, czy można wznowić koordynowaną opiekę nad pacjentami z NF i czy można szybko wypracować rozwiązania wspierające rodziców. Ministerstwo Zdrowia odpowiada, że obecnie nie przewiduje „prostego przywrócenia” pilotażu „w jego dotychczasowej formule”, a dla koordynatorów w ośrodkach eksperckich nie podaje terminu."
 image: /assets/grafiki/2026-12-28-odpowiedz-mz-na-zapytanie-4255.png
 grafika_alt: "Trzy cytaty z odpowiedzi Ministerstwa Zdrowia w sprawie pacjentów z NF. Facebook MZ, listopad 2026: „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło”. Odpowiedź na wniosek o informację publiczną, 18 listopada 2026: świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. Odpowiedź na zapytanie posła Marka Biernackiego, 21 grudnia 2026: „Zakończeniu uległ natomiast szczególny model organizacji opieki, obejmujący między innymi odrębnie finansowaną funkcję koordynatora”."
-tweet: "MZ w XI: „W kwestii dostępu do leczenia (…) nic się nie zmieniło”. 21.12: „Zakończeniu uległ (…) szczególny model organizacji opieki”. Pilotażu „nie przewiduje się obecnie prostego przywrócenia (…) w jego dotychczasowej formule”. @MZ_GOV_PL #NF1 #ChorobyRzadkie"
+tweet: false
+tweet_pozniej: "MZ w XI: „W kwestii dostępu do leczenia (…) nic się nie zmieniło”. 21.12: „Zakończeniu uległ (…) szczególny model organizacji opieki”. Pilotażu „nie przewiduje się obecnie prostego przywrócenia (…) w jego dotychczasowej formule”. @MZ_GOV_PL #NF1 #ChorobyRzadkie"
 fb: "Ministerstwo Zdrowia odpowiedziało na zapytanie posła Marka Biernackiego (nr 4255) w sprawie leczenia neurofibromatozy. Poseł zapytał, czy można wznowić dotychczasowe rozwiązania organizacyjne i czy można szybko wypracować rozwiązania wspierające rodziców. Odpowiedź z 21 grudnia podpisał wiceminister zdrowia Tomasz Maciejewski. Ministerstwo pisze, że „nie przewiduje się obecnie prostego przywrócenia zakończonego programu pilotażowego w jego dotychczasowej formule”. Przyznaje, że pilotaż dał pacjentom dostęp do „wyspecjalizowanych zespołów medycznych, koordynatora opieki oraz uporządkowanego procesu diagnostyczno-terapeutycznego”, a obecne produkty w ośrodkach eksperckich „nie odtwarzają pełnego modelu koordynacji”. Szpitale mogą organizować koordynację same, ale bez odrębnego finansowania. Zasady wyznaczania koordynatorów w ośrodkach eksperckich „wymagają jednak dalszych rozstrzygnięć”, a „na obecnym etapie nie jest możliwe wskazanie wiążącego terminu”. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
@@ -116,7 +117,7 @@ Ministerstwo powołuje się na rekomendację Prezesa AOTMiT, który „jednoznac
 
 Na interpelacje nr [21254](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21254), [21335](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21335) i [21342](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21342), przesłane ministrowi 3 grudnia, w systemie Sejmu do 27 grudnia nie było odpowiedzi. Termin minął około 24 grudnia. Na interpelację nr [21435](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21435) ministerstwo powinno odpowiedzieć około 30 grudnia, na nr [21698](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21698) około 7 stycznia, a na nr [21851](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21851) około 13 stycznia.
 
-**<mark>Pani Minister, Panie Ministrze, pacjenci z NF są bez opieki koordynowanej od 241 dni. Na pytanie posła o wznowienie opieki ministerstwo odpowiada, że obecnie nie przewiduje „prostego przywrócenia” pilotażu „w jego dotychczasowej formule”, a terminu dla koordynatorów w ośrodkach eksperckich nie podaje.</mark>**
+**<mark>Pani Minister, Panie Ministrze, pacjenci z NF są bez opieki koordynowanej od 240 dni. Na pytanie posła o wznowienie opieki ministerstwo odpowiada, że obecnie nie przewiduje „prostego przywrócenia” pilotażu „w jego dotychczasowej formule”, a terminu dla koordynatorów w ośrodkach eksperckich nie podaje.</mark>**
 
 ## Źródła
 
