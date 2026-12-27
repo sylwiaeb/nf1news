@@ -3,24 +3,24 @@
   "motyw": "ciemny",
   "elementy": [
     {
-      "etykieta": "MZ o pilotażu · 21.12.2026",
-      "tekst": "Korzyści: dostęp do „koordynatora opieki”",
+      "etykieta": "MZ na Facebooku · listopad 2026",
+      "tekst": "„W kwestii dostępu do leczenia (…) nic się nie zmieniło”",
       "podpis": "",
-      "kolor": "zielony"
+      "kolor": "niebieski"
     },
     {
-      "etykieta": "MZ o wznowieniu · ta sama odpowiedź",
-      "tekst": "„==Nie przewiduje się obecnie prostego przywrócenia==”",
+      "etykieta": "MZ, odpowiedź na wniosek · 18.11.2026",
+      "tekst": "Świadczenia z pilotażu „w dalszym ciągu finansowane przez NFZ”",
       "podpis": "",
-      "kolor": "czerwony"
+      "kolor": "niebieski"
     },
     {
-      "etykieta": "MZ o koordynatorach · ta sama odpowiedź",
-      "tekst": "„Nie jest możliwe wskazanie wiążącego terminu”",
+      "etykieta": "MZ, odpowiedź na zapytanie posła · 21.12.2026",
+      "tekst": "„==Zakończeniu uległ natomiast szczególny model== (…) obejmujący (…) odrębnie finansowaną funkcję koordynatora”",
       "podpis": "",
       "kolor": "czerwony"
     }
   ],
-  "pytanie": "Pacjenci z NF: 241 dni bez opieki koordynowanej",
-  "alt": "Trzy cytaty z jednej odpowiedzi Ministerstwa Zdrowia z 21 grudnia 2026 na zapytanie posła Marka Biernackiego nr 4255. O pilotażu: wyniki wskazały na korzyści związane z zapewnieniem pacjentom dostępu do „koordynatora opieki”. O wznowieniu: „nie przewiduje się obecnie prostego przywrócenia zakończonego programu pilotażowego”. O koordynatorach: „nie jest możliwe wskazanie wiążącego terminu”. Pacjenci z NF: 241 dni bez opieki koordynowanej."
+  "pytanie": "Trzy odpowiedzi Ministerstwa Zdrowia w sprawie pacjentów z NF",
+  "alt": "Trzy cytaty z odpowiedzi Ministerstwa Zdrowia w sprawie pacjentów z NF. Facebook MZ, listopad 2026: „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło”. Odpowiedź na wniosek o informację publiczną, 18 listopada 2026: świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. Odpowiedź na zapytanie posła Marka Biernackiego, 21 grudnia 2026: „Zakończeniu uległ natomiast szczególny model organizacji opieki, obejmujący między innymi odrębnie finansowaną funkcję koordynatora”."
 }

@@ -3,8 +3,8 @@ date: 2026-12-28 09:00:00 +0100
 title: "„Nie przewiduje się obecnie prostego przywrócenia”. Ministerstwo Zdrowia odpowiada na zapytanie posła Marka Biernackiego"
 description: "Poseł Marek Biernacki zapytał, czy można wznowić koordynowaną opiekę nad pacjentami z NF i czy można szybko wypracować rozwiązania wspierające rodziców. Ministerstwo Zdrowia odpowiada, że nie przewiduje przywrócenia pilotażu, a dla koordynatorów w ośrodkach eksperckich nie podaje terminu."
 image: /assets/grafiki/2026-12-28-odpowiedz-mz-na-zapytanie-4255.png
-grafika_alt: "Trzy cytaty z jednej odpowiedzi Ministerstwa Zdrowia z 21 grudnia 2026 na zapytanie posła Marka Biernackiego nr 4255. O pilotażu: wyniki wskazały na korzyści związane z zapewnieniem pacjentom dostępu do „koordynatora opieki”. O wznowieniu: „nie przewiduje się obecnie prostego przywrócenia zakończonego programu pilotażowego”. O koordynatorach: „nie jest możliwe wskazanie wiążącego terminu”. Pacjenci z NF: 241 dni bez opieki koordynowanej."
-tweet: "Poseł Marek Biernacki pytał MZ o wznowienie koordynowanej opieki nad dziećmi z NF. MZ: „nie przewiduje się obecnie prostego przywrócenia” pilotażu. Koordynatorzy? „Nie jest możliwe wskazanie wiążącego terminu”. 241 dni bez opieki. @MZ_GOV_PL #NF1 #ChorobyRzadkie"
+grafika_alt: "Trzy cytaty z odpowiedzi Ministerstwa Zdrowia w sprawie pacjentów z NF. Facebook MZ, listopad 2026: „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło”. Odpowiedź na wniosek o informację publiczną, 18 listopada 2026: świadczenia z pilotażu „są one w dalszym ciągu finansowane przez NFZ”. Odpowiedź na zapytanie posła Marka Biernackiego, 21 grudnia 2026: „Zakończeniu uległ natomiast szczególny model organizacji opieki, obejmujący między innymi odrębnie finansowaną funkcję koordynatora”."
+tweet: "MZ w listopadzie: dla pacjentów z NF „nic się nie zmieniło”. MZ 21.12 posłowi Markowi Biernackiemu: „Zakończeniu uległ natomiast szczególny model organizacji opieki” z koordynatorem. Przywrócenia pilotażu „nie przewiduje się obecnie”. @MZ_GOV_PL #NF1 #ChorobyRzadkie"
 fb: "Ministerstwo Zdrowia odpowiedziało na zapytanie posła Marka Biernackiego (nr 4255) w sprawie leczenia neurofibromatozy. Poseł zapytał, czy można wznowić dotychczasowe rozwiązania organizacyjne i czy można szybko wypracować rozwiązania wspierające rodziców. Odpowiedź z 21 grudnia podpisał wiceminister zdrowia Tomasz Maciejewski. Ministerstwo pisze, że „nie przewiduje się obecnie prostego przywrócenia zakończonego programu pilotażowego w jego dotychczasowej formule”. Przyznaje, że pilotaż dał pacjentom dostęp do „wyspecjalizowanych zespołów medycznych, koordynatora opieki oraz uporządkowanego procesu diagnostyczno-terapeutycznego”, a obecne produkty w ośrodkach eksperckich „nie odtwarzają pełnego modelu koordynacji”. Szpitale mogą organizować koordynację same, ale bez odrębnego finansowania. Zasady wyznaczania koordynatorów w ośrodkach eksperckich „wymagają jednak dalszych rozstrzygnięć”, a „na obecnym etapie nie jest możliwe wskazanie wiążącego terminu”. Ministerstwo Zdrowia kieruje minister Jolanta Sobierańska-Grenda. #NF1 #neurofibromatoza #ChorobyRzadkie"
 ---
 
@@ -79,6 +79,16 @@ Ministerstwo pisze, że zakończenie pilotażu „nie oznaczało utraty przez pa
 
 O to właśnie pytał poseł: „kto ma czuwać nad całością leczenia”.
 
+Wcześniej ministerstwo pisało o tym inaczej:
+
+| Data | Gdzie | Co napisało ministerstwo |
+|---|---|---|
+| listopad 2026 | Facebook MZ | „W kwestii dostępu do leczenia pacjentów z neurofibromatozami nic się nie zmieniło” ([omówienie]({% post_url 2026-11-03-porady-to-nie-opieka-odpowiedz-mz %})) |
+| 18.11.2026 | odpowiedź na wniosek o informację publiczną (ASG.0164.52.2026.DG) | świadczenia z pilotażu „znajdują się w wykazach świadczeń gwarantowanych, co oznacza, że są one w dalszym ciągu finansowane przez NFZ” |
+| 21.12.2026 | odpowiedź na zapytanie nr 4255 | „Zakończeniu uległ natomiast szczególny model organizacji opieki, obejmujący między innymi odrębnie finansowaną funkcję koordynatora oraz wspólny harmonogram badań i konsultacji” |
+
+**<mark>W listopadzie: „nic się nie zmieniło” i „w dalszym ciągu finansowane”. 21 grudnia: zakończył się model z odrębnie finansowanym koordynatorem.</mark>** Więcej takich zestawień: [sprzeczne odpowiedzi ministerstwa]({% post_url 2026-12-12-sprzeczne-odpowiedzi-mz %}).
+
 ## Ośrodki eksperckie: ustawa jest, zasad koordynacji jeszcze nie ma
 
 Ministerstwo powołuje się na rekomendację Prezesa AOTMiT, który „jednoznacznie wskazał na zasadność zapewnienia pacjentom z neurofibromatozami wielospecjalistycznej i koordynowanej opieki zdrowotnej w ramach jednolitego systemu OECR, po ustanowieniu odpowiednich podstaw prawnych, organizacyjnych i finansowych”. Stan tych podstaw na dziś:
@@ -114,6 +124,7 @@ Na interpelacje nr [21254](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=i
 - [Odpowiedź MZ z 21.12.2026 r. na zapytanie nr 4255, ASG.050.281.2026.EK (PDF, Sejm)](https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTE32HMZ/z04255-o1.pdf)
 - [Odpowiedź MZ z 9.12.2026 r. na interpelację nr 21128 (PDF, Sejm)](https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTE2NK76/i21128-o1.pdf)
 - [Odpowiedź MZ z 8.12.2026 r. na interpelację nr 21168 (PDF, Sejm)](https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTE2NK7B/i21168-o1.pdf)
+- [Odpowiedź MZ z 18.11.2026 r. na wniosek o informację publiczną (ASG.0164.52.2026.DG)](https://neurofibromatozy.pl/pliki/mz-odpowiedz-wniosek-18-11-2026.pdf)
 - [Odpowiedź MZ z 30.11.2026 r. na wniosek o informację publiczną (ASG.0164.49.2026.EK)](https://neurofibromatozy.pl/pliki/mz-odpowiedz-wniosek-30-11-2026.pdf)
 - Odpowiedź Centrali NFZ z 17.12.2026 r. na wniosek o informację publiczną (NFZ-DSOZ-WSKP.0143.10.2026)
 - [Sprawozdanie końcowe NFZ z 29.07.2026 r. (NFZ-DSOZ-WSKP.651.2.2026)](https://neurofibromatozy.pl/pliki/nfz-sprawozdanie-29-07-2026.pdf)
