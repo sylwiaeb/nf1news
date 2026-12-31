@@ -3,8 +3,8 @@
   "motyw": "ciemny",
   "elementy": [
     {"etykieta": "Posłowie z różnych klubów", "tekst": "11 pism do MZ w sprawie pacjentów z NF", "podpis": "10 interpelacji i 1 zapytanie, 29 posłów", "kolor": "niebieski"},
-    {"etykieta": "Ministerstwo Zdrowia · grudzień 2026", "tekst": "==Na 4 interpelacje: przedłużenie terminu==", "podpis": "21254, 21335, 21342, 21435 · bez podania nowej daty", "kolor": "pomaranczowy"},
-    {"etykieta": "Ministerstwo Zdrowia · 21.12.2026 · o koordynatorach", "tekst": "„nie jest możliwe wskazanie wiążącego terminu”", "podpis": "244 dni bez opieki koordynowanej dla pacjentów z NF", "kolor": "czerwony"}
+    {"etykieta": "Ministerstwo Zdrowia · odpowiedź z 21.12.2026", "tekst": "„nie przewiduje się obecnie prostego przywrócenia” pilotażu", "podpis": "MZ odpowiedziało na 5 z 11 pism", "kolor": "pomaranczowy"},
+    {"etykieta": "Ministerstwo Zdrowia · grudzień 2026", "tekst": "==Na 4 kolejne: przedłużenie terminu, bez nowej daty==", "podpis": "244 dni bez opieki koordynowanej dla pacjentów z NF", "kolor": "czerwony"}
   ],
-  "alt": "Zestawienie. Posłowie z różnych klubów wysłali do Ministerstwa Zdrowia 11 pism w sprawie pacjentów z NF: 10 interpelacji i 1 zapytanie, podpisało je 29 posłów. Na 4 interpelacje (21254, 21335, 21342, 21435) ministerstwo w grudniu 2026 przedłużyło termin odpowiedzi, bez podania nowej daty. 21 grudnia 2026 Ministerstwo Zdrowia napisało o koordynatorach: „nie jest możliwe wskazanie wiążącego terminu”. 244 dni bez opieki koordynowanej dla pacjentów z NF."
+  "alt": "Zestawienie. Posłowie z różnych klubów wysłali do Ministerstwa Zdrowia 11 pism w sprawie pacjentów z NF: 10 interpelacji i 1 zapytanie, podpisało je 29 posłów. MZ odpowiedziało na 5 z nich; w odpowiedzi z 21 grudnia 2026 pisze: „nie przewiduje się obecnie prostego przywrócenia” pilotażu. Na 4 kolejne interpelacje w grudniu 2026 przedłużyło termin odpowiedzi, bez podania nowej daty. 244 dni bez opieki koordynowanej dla pacjentów z NF."
 }
